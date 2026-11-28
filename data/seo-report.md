@@ -1,25 +1,25 @@
 ﻿# AIUNITES SEO Audit
-Generated: November 21, 2026
+Generated: November 28, 2026
 
 | Site | Score | Pages | Indexed | Issues | Top Problem |
 |------|-------|-------|---------|--------|-------------|
 | Gameatica | 202 | 52 | 19 | 101 | THIN_CONTENT |
-| AIUNITES | 101 | 29 | 10 | 58 |  |
-| COSMOS the OPERA | 82 | 33 | 1 | 39 | THIN_CONTENT |
-| InThisWorld | 76 | 19 | 6 | 36 | THIN_CONTENT |
-| Redomy | 66 | 15 | 11 | 33 | NO_H1 |
-| BodSpas | 23 | 7 | 2 | 11 | THIN_CONTENT |
-| AIByJob | 20 | 10 | 6 | 10 | THIN_CONTENT |
+| InThisWorld | 181 | 35 | 6 | 99 | NO_SCHEMA |
+| AIUNITES | 101 | 29 | 9 | 58 |  |
+| Redomy | 64 | 15 | 5 | 32 | NO_H1 |
+| COSMOS the OPERA | 23 | 33 | 1 | 16 |  |
+| AIByJob | 20 | 10 | 4 | 10 | THIN_CONTENT |
 | VoiceStry | 16 | 16 | 16 | 15 | LONG_DESC |
+| BodSpas | 13 | 7 | 2 | 7 | LONG_DESC |
 | VideoBate | 11 | 7 | 5 | 4 | LOW_CONTENT |
-| FurnishThings | 7 | 6 | 2 | 3 |  |
-| Cloudsion | 7 | 3 | 2 | 3 |  |
 | UptownIT | 4 | 2 | 2 | 2 | LONG_DESC |
-| ERPise | 4 | 3 | 2 | 4 |  |
-| ERPize | 3 | 6 | 3 | 3 |  |
+| Cloudsion | 4 | 3 | 2 | 2 |  |
+| ERPise | 4 | 3 | 1 | 4 |  |
+| ERPize | 3 | 6 | 4 | 3 |  |
 | AIZines | 2 | 3 | 3 | 2 | LONG_DESC |
-| AI YHWH | 1 | 2 | 1 | 1 | LONG_DESC |
+| FurnishThings | 2 | 6 | 2 | 1 |  |
 | AITSQL | 1 | 2 | 2 | 1 |  |
+| AI YHWH | 1 | 2 | 1 | 1 | LONG_DESC |
 | BizStry | 0 | 1 | 1 | 0 |  |
 
 ## Issues by Site
@@ -227,6 +227,175 @@ Generated: November 21, 2026
 - [CRITICAL] Thin content: ~112 words (min 300 for indexing)
 - [MEDIUM] Meta description too long (758 chars, max 165)
 
+### InThisWorld - Score 181
+
+**avatars.html** - https://inthisworld.com/studio/avatars.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~117 words (min 300 for indexing)
+
+**art.html** - https://inthisworld.com/studio/art.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~107 words (min 300 for indexing)
+
+**floor-plans.html** - https://inthisworld.com/studio/floor-plans.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~106 words (min 300 for indexing)
+
+**building-parts.html** - https://inthisworld.com/studio/building-parts.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [CRITICAL] Thin content: ~95 words (min 300 for indexing)
+- [MEDIUM] Title too long (67 chars, max 65)
+- [HIGH] Missing og:image meta tag
+
+**accessories.html** - https://inthisworld.com/studio/accessories.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~108 words (min 300 for indexing)
+
+**space-station.html** - https://inthisworld.com/rooms/space-station.html
+- [CRITICAL] Thin content: ~52 words (min 300 for indexing)
+
+**animations.html** - https://inthisworld.com/studio/animations.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [HIGH] Low word count: ~201 words (recommend 300+)
+
+**animated-objects.html** - https://inthisworld.com/studio/animated-objects.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~106 words (min 300 for indexing)
+
+**furnishings.html** - https://inthisworld.com/studio/furnishings.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~133 words (min 300 for indexing)
+
+**textures.html** - https://inthisworld.com/studio/textures.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~94 words (min 300 for indexing)
+
+**terrain.html** - https://inthisworld.com/studio/terrain.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~106 words (min 300 for indexing)
+
+**vehicles.html** - https://inthisworld.com/studio/vehicles.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~137 words (min 300 for indexing)
+
+**vehicles-gadgets.html** - https://inthisworld.com/studio/vehicles-gadgets.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [HIGH] Missing og:image meta tag
+
+**index.html** - https://inthisworld.com/studio/
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [HIGH] Missing og:image meta tag
+
+**holidays.html** - https://inthisworld.com/studio/holidays.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [HIGH] Low word count: ~229 words (recommend 300+)
+
+**structures.html** - https://inthisworld.com/studio/structures.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~149 words (min 300 for indexing)
+
+**projects.html** - https://inthisworld.com/studio/projects.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~107 words (min 300 for indexing)
+
+**living-room.html** - https://inthisworld.com/rooms/living-room.html
+- [CRITICAL] Thin content: ~51 words (min 300 for indexing)
+- [HIGH] Title too short (25 chars, min 30)
+
+**air-race.html** - https://inthisworld.com/games/air-race.html
+- [CRITICAL] Thin content: ~82 words (min 300 for indexing)
+- [MEDIUM] Multiple H1 tags found (2)
+
+**umm.html** - https://inthisworld.com/umm.html
+- [MEDIUM] Meta description too long (184 chars, max 165)
+
+**boat-race.html** - https://inthisworld.com/games/boat-race.html
+- [CRITICAL] Thin content: ~82 words (min 300 for indexing)
+- [MEDIUM] Multiple H1 tags found (2)
+
+**arena-fps.html** - https://inthisworld.com/games/arena-fps.html
+- [CRITICAL] Thin content: ~56 words (min 300 for indexing)
+- [HIGH] Title too short (23 chars, min 30)
+
+**community.html** - https://inthisworld.com/community.html
+- [CRITICAL] Thin content: ~59 words (min 300 for indexing)
+- [HIGH] Title too short (23 chars, min 30)
+
+**avatar-notation.html** - https://inthisworld.com/avatar-notation.html
+- [MEDIUM] Multiple H1 tags found (2)
+
+**mnn-avatar.html** - https://inthisworld.com/mnn-avatar.html
+- [CRITICAL] Thin content: ~72 words (min 300 for indexing)
+- [HIGH] Missing H1 heading
+
+**car-race.html** - https://inthisworld.com/games/car-race.html
+- [CRITICAL] Thin content: ~80 words (min 300 for indexing)
+- [MEDIUM] Multiple H1 tags found (2)
+
+**bedroom.html** - https://inthisworld.com/rooms/bedroom.html
+- [CRITICAL] Thin content: ~45 words (min 300 for indexing)
+- [HIGH] Title too short (21 chars, min 30)
+
+**world-explorer.html** - https://inthisworld.com/games/world-explorer.html
+- [CRITICAL] Thin content: ~44 words (min 300 for indexing)
+- [HIGH] Title too short (28 chars, min 30)
+
+**index.html** - https://inthisworld.com/rooms/
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [CRITICAL] Thin content: ~136 words (min 300 for indexing)
+
+**gym.html** - https://inthisworld.com/rooms/gym.html
+- [CRITICAL] Thin content: ~46 words (min 300 for indexing)
+- [HIGH] Title too short (17 chars, min 30)
+
+**pirate-battle.html** - https://inthisworld.com/games/pirate-battle.html
+- [CRITICAL] Thin content: ~77 words (min 300 for indexing)
+- [HIGH] Missing H1 heading
+
+**index.html** - https://inthisworld.com/games/
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] Multiple H1 tags found (2)
+- [HIGH] Low word count: ~284 words (recommend 300+)
+
+**space-trader.html** - https://inthisworld.com/games/space-trader.html
+- [CRITICAL] Thin content: ~61 words (min 300 for indexing)
+- [HIGH] Title too short (26 chars, min 30)
+
+**space-race.html** - https://inthisworld.com/games/space-race.html
+- [CRITICAL] Thin content: ~80 words (min 300 for indexing)
+- [MEDIUM] Multiple H1 tags found (2)
+
 ### AIUNITES - Score 101
 
 **legal.html** - https://aiunites.com/legal.html
@@ -337,164 +506,7 @@ Generated: November 21, 2026
 - [MEDIUM] Meta description too long (229 chars, max 165)
 - [MEDIUM] Title too long (120 chars, max 65)
 
-### COSMOS the OPERA - Score 82
-
-**ssaattbb-act3.html** - https://cosmostheopera.com/ssaattbb-act3.html
-- [CRITICAL] Thin content: ~16 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**ssaattbb-act2.html** - https://cosmostheopera.com/ssaattbb-act2.html
-- [CRITICAL] Thin content: ~16 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**ssaattbb-index.html** - https://cosmostheopera.com/ssaattbb-index.html
-- [HIGH] Low word count: ~266 words (recommend 300+)
-
-**sheet-music-audio-prototype.html** - https://cosmostheopera.com/sheet-music-audio-prototype.html
-- [CRITICAL] Thin content: ~19 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [MEDIUM] Title too long (68 chars, max 65)
-
-**ssaattbb-act1.html** - https://cosmostheopera.com/ssaattbb-act1.html
-- [CRITICAL] Thin content: ~15 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**sight-reading.html** - https://cosmostheopera.com/sight-reading.html
-- [HIGH] Low word count: ~277 words (recommend 300+)
-
-**vocal-gearshift.html** - https://cosmostheopera.com/vocal-gearshift.html
-- [MEDIUM] Meta description too long (176 chars, max 165)
-
-**vocal-bodybuilding.html** - https://cosmostheopera.com/vocal-bodybuilding.html
-- [MEDIUM] Meta description too long (193 chars, max 165)
-- [MEDIUM] Title too long (74 chars, max 65)
-
-**temp-act1-p2.html** - https://cosmostheopera.com/temp-act1-p2.html
-- [MEDIUM] Title too long (71 chars, max 65)
-
-**temp-act3-p2.html** - https://cosmostheopera.com/temp-act3-p2.html
-- [MEDIUM] Title too long (74 chars, max 65)
-
-**sheet-music-act3.html** - https://cosmostheopera.com/sheet-music-act3.html
-- [MEDIUM] Meta description too long (178 chars, max 165)
-
-**meditation.html** - https://cosmostheopera.com/meditation.html
-- [CRITICAL] Thin content: ~31 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [MEDIUM] Meta description too long (172 chars, max 165)
-
-**composition.html** - https://cosmostheopera.com/composition.html
-- [CRITICAL] Thin content: ~13 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**composer.html** - https://cosmostheopera.com/composer.html
-- [CRITICAL] Thin content: ~14 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**sheet-music-act2.html** - https://cosmostheopera.com/sheet-music-act2.html
-- [CRITICAL] Thin content: ~19 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**sheet-music-act3-p2.html** - https://cosmostheopera.com/sheet-music-act3-p2.html
-- [CRITICAL] Thin content: ~19 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [MEDIUM] Title too long (74 chars, max 65)
-
-**sheet-music-act3-p1.html** - https://cosmostheopera.com/sheet-music-act3-p1.html
-- [CRITICAL] Thin content: ~18 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**search.html** - https://cosmostheopera.com/search.html
-- [CRITICAL] Thin content: ~112 words (min 300 for indexing)
-- [HIGH] Title too short (25 chars, min 30)
-
-**pitch-trainer.html** - https://cosmostheopera.com/pitch-trainer.html
-- [CRITICAL] Thin content: ~152 words (min 300 for indexing)
-
-**sheet-music-act1-p2.html** - https://cosmostheopera.com/sheet-music-act1-p2.html
-- [CRITICAL] Thin content: ~18 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [MEDIUM] Title too long (72 chars, max 65)
-
-**sheet-music-act1-p1.html** - https://cosmostheopera.com/sheet-music-act1-p1.html
-- [CRITICAL] Thin content: ~18 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-### InThisWorld - Score 76
-
-**space-trader.html** - https://inthisworld.com/games/space-trader.html
-- [CRITICAL] Thin content: ~61 words (min 300 for indexing)
-- [HIGH] Title too short (26 chars, min 30)
-
-**world-explorer.html** - https://inthisworld.com/games/world-explorer.html
-- [CRITICAL] Thin content: ~44 words (min 300 for indexing)
-- [HIGH] Title too short (28 chars, min 30)
-
-**pirate-battle.html** - https://inthisworld.com/games/pirate-battle.html
-- [CRITICAL] Thin content: ~77 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**space-race.html** - https://inthisworld.com/games/space-race.html
-- [CRITICAL] Thin content: ~80 words (min 300 for indexing)
-- [MEDIUM] Multiple H1 tags found (2)
-
-**bedroom.html** - https://inthisworld.com/rooms/bedroom.html
-- [CRITICAL] Thin content: ~45 words (min 300 for indexing)
-- [HIGH] Title too short (21 chars, min 30)
-
-**living-room.html** - https://inthisworld.com/rooms/living-room.html
-- [CRITICAL] Thin content: ~51 words (min 300 for indexing)
-- [HIGH] Title too short (25 chars, min 30)
-
-**space-station.html** - https://inthisworld.com/rooms/space-station.html
-- [CRITICAL] Thin content: ~52 words (min 300 for indexing)
-
-**gym.html** - https://inthisworld.com/rooms/gym.html
-- [CRITICAL] Thin content: ~46 words (min 300 for indexing)
-- [HIGH] Title too short (17 chars, min 30)
-
-**index.html** - https://inthisworld.com/rooms/
-- [MEDIUM] Missing Google Analytics tag
-- [MEDIUM] No JSON-LD schema markup
-- [CRITICAL] Thin content: ~134 words (min 300 for indexing)
-
-**index.html** - https://inthisworld.com/games/
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [MEDIUM] Multiple H1 tags found (2)
-- [HIGH] Low word count: ~282 words (recommend 300+)
-
-**mnn-avatar.html** - https://inthisworld.com/mnn-avatar.html
-- [CRITICAL] Thin content: ~72 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-**avatar-notation.html** - https://inthisworld.com/avatar-notation.html
-- [MEDIUM] Multiple H1 tags found (2)
-
-**community.html** - https://inthisworld.com/community.html
-- [CRITICAL] Thin content: ~59 words (min 300 for indexing)
-- [HIGH] Title too short (23 chars, min 30)
-
-**umm.html** - https://inthisworld.com/umm.html
-- [MEDIUM] Meta description too long (184 chars, max 165)
-
-**boat-race.html** - https://inthisworld.com/games/boat-race.html
-- [CRITICAL] Thin content: ~82 words (min 300 for indexing)
-- [MEDIUM] Multiple H1 tags found (2)
-
-**car-race.html** - https://inthisworld.com/games/car-race.html
-- [CRITICAL] Thin content: ~80 words (min 300 for indexing)
-- [MEDIUM] Multiple H1 tags found (2)
-
-**air-race.html** - https://inthisworld.com/games/air-race.html
-- [CRITICAL] Thin content: ~82 words (min 300 for indexing)
-- [MEDIUM] Multiple H1 tags found (2)
-
-**arena-fps.html** - https://inthisworld.com/games/arena-fps.html
-- [CRITICAL] Thin content: ~56 words (min 300 for indexing)
-- [HIGH] Title too short (23 chars, min 30)
-
-### Redomy - Score 66
+### Redomy - Score 64
 
 **home-office-before.html** - https://redomy.com/rooms/home-office-before.html
 - [HIGH] Missing H1 heading
@@ -533,8 +545,7 @@ Generated: November 21, 2026
 - [HIGH] Missing H1 heading
 
 **room-visualizer.html** - https://redomy.com/room-visualizer.html
-- [CRITICAL] Thin content: ~9 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
+- [CRITICAL] Thin content: ~143 words (min 300 for indexing)
 - [MEDIUM] Meta description too long (174 chars, max 165)
 
 **index.html** - https://redomy.com/
@@ -557,28 +568,51 @@ Generated: November 21, 2026
 - [HIGH] Low word count: ~202 words (recommend 300+)
 - [HIGH] Missing H1 heading
 
-### BodSpas - Score 23
+### COSMOS the OPERA - Score 23
 
-**press.html** - https://bodspas.com/press.html
-- [CRITICAL] Thin content: ~12 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [MEDIUM] Meta description too long (227 chars, max 165)
+**ssaattbb-index.html** - https://cosmostheopera.com/ssaattbb-index.html
+- [HIGH] Low word count: ~266 words (recommend 300+)
 
-**scrapbook.html** - https://bodspas.com/scrapbook.html
-- [CRITICAL] Thin content: ~177 words (min 300 for indexing)
+**sheet-music-audio-prototype.html** - https://cosmostheopera.com/sheet-music-audio-prototype.html
+- [MEDIUM] Title too long (68 chars, max 65)
 
-**log.html** - https://bodspas.com/log.html
+**sight-reading.html** - https://cosmostheopera.com/sight-reading.html
+- [HIGH] Low word count: ~277 words (recommend 300+)
+
+**vocal-gearshift.html** - https://cosmostheopera.com/vocal-gearshift.html
+- [MEDIUM] Meta description too long (176 chars, max 165)
+
+**vocal-bodybuilding.html** - https://cosmostheopera.com/vocal-bodybuilding.html
+- [MEDIUM] Meta description too long (193 chars, max 165)
+- [MEDIUM] Title too long (74 chars, max 65)
+
+**temp-act1-p2.html** - https://cosmostheopera.com/temp-act1-p2.html
+- [MEDIUM] Title too long (71 chars, max 65)
+
+**temp-act3-p2.html** - https://cosmostheopera.com/temp-act3-p2.html
+- [MEDIUM] Title too long (74 chars, max 65)
+
+**sheet-music-act3.html** - https://cosmostheopera.com/sheet-music-act3.html
+- [MEDIUM] Meta description too long (178 chars, max 165)
+
+**meditation.html** - https://cosmostheopera.com/meditation.html
+- [MEDIUM] Meta description too long (172 chars, max 165)
+
+**composer.html** - https://cosmostheopera.com/composer.html
 - [MEDIUM] Multiple H1 tags found (2)
-- [HIGH] Title too short (13 chars, min 30)
 
-**bodwave-avatar.html** - https://bodspas.com/bodwave-avatar.html
-- [CRITICAL] Thin content: ~53 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
+**sheet-music-act3-p2.html** - https://cosmostheopera.com/sheet-music-act3-p2.html
+- [MEDIUM] Title too long (74 chars, max 65)
 
-**bodwave.html** - https://bodspas.com/bodwave.html
-- [CRITICAL] Thin content: ~8 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [MEDIUM] Meta description too long (226 chars, max 165)
+**search.html** - https://cosmostheopera.com/search.html
+- [CRITICAL] Thin content: ~112 words (min 300 for indexing)
+- [HIGH] Title too short (25 chars, min 30)
+
+**pitch-trainer.html** - https://cosmostheopera.com/pitch-trainer.html
+- [CRITICAL] Thin content: ~152 words (min 300 for indexing)
+
+**sheet-music-act1-p2.html** - https://cosmostheopera.com/sheet-music-act1-p2.html
+- [MEDIUM] Title too long (72 chars, max 65)
 
 ### AIByJob - Score 20
 
@@ -647,6 +681,25 @@ Generated: November 21, 2026
 **learn.html** - https://voicestry.com/learn.html
 - [MEDIUM] Title too long (68 chars, max 65)
 
+### BodSpas - Score 13
+
+**press.html** - https://bodspas.com/press.html
+- [MEDIUM] Meta description too long (227 chars, max 165)
+
+**scrapbook.html** - https://bodspas.com/scrapbook.html
+- [CRITICAL] Thin content: ~177 words (min 300 for indexing)
+
+**log.html** - https://bodspas.com/log.html
+- [MEDIUM] Multiple H1 tags found (2)
+- [HIGH] Title too short (13 chars, min 30)
+
+**bodwave-avatar.html** - https://bodspas.com/bodwave-avatar.html
+- [CRITICAL] Thin content: ~53 words (min 300 for indexing)
+- [HIGH] Missing H1 heading
+
+**bodwave.html** - https://bodspas.com/bodwave.html
+- [MEDIUM] Meta description too long (226 chars, max 165)
+
 ### VideoBate - Score 11
 
 **profile.html** - https://videobate.com/profile.html
@@ -661,22 +714,6 @@ Generated: November 21, 2026
 **leaderboard.html** - https://videobate.com/leaderboard.html
 - [CRITICAL] Thin content: ~40 words (min 300 for indexing)
 
-### FurnishThings - Score 7
-
-**index.html** - https://furnishthings.com/
-- [HIGH] Low word count: ~254 words (recommend 300+)
-
-**shoptemplate.html** - https://furnishthings.com/shoptemplate.html
-- [CRITICAL] Thin content: ~183 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-
-### Cloudsion - Score 7
-
-**help.html** - https://cloudsion.com/help.html
-- [CRITICAL] Thin content: ~6 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [HIGH] Title too short (16 chars, min 30)
-
 ### UptownIT - Score 4
 
 **managed-ai-publishing-service.html** - https://uptownit.com/managed-ai-publishing-service.html
@@ -684,6 +721,12 @@ Generated: November 21, 2026
 
 **index.html** - https://uptownit.com/
 - [CRITICAL] Thin content: ~125 words (min 300 for indexing)
+
+### Cloudsion - Score 4
+
+**help.html** - https://cloudsion.com/help.html
+- [HIGH] Low word count: ~276 words (recommend 300+)
+- [HIGH] Title too short (16 chars, min 30)
 
 ### ERPise - Score 4
 
@@ -714,15 +757,20 @@ Generated: November 21, 2026
 **index.html** - https://aizines.com/
 - [MEDIUM] Multiple H1 tags found (5)
 
-### AI YHWH - Score 1
+### FurnishThings - Score 2
 
-**qa.html** - https://aiyhwh.com/qa.html
-- [MEDIUM] Meta description too long (168 chars, max 165)
+**index.html** - https://furnishthings.com/
+- [HIGH] Low word count: ~254 words (recommend 300+)
 
 ### AITSQL - Score 1
 
 **audit.html** - https://aitsql.com/audit.html
 - [MEDIUM] Meta description too long (223 chars, max 165)
+
+### AI YHWH - Score 1
+
+**qa.html** - https://aiyhwh.com/qa.html
+- [MEDIUM] Meta description too long (168 chars, max 165)
 
 ---
 Generated by seo-audit.ps1 | AIUNITES LLC

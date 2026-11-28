@@ -1,16 +1,16 @@
 ﻿{
-    "generated":  "2026-11-21T07:01:18",
-    "generatedFmt":  "Nov 21, 2026 7:01AM",
-    "totalIssues":  326,
+    "generated":  "2026-11-28T07:02:25",
+    "generatedFmt":  "Nov 28, 2026 7:02AM",
+    "totalIssues":  358,
     "sites":  {
                   "aiunites.com":  {
                                        "name":  "AIUNITES",
                                        "domain":  "aiunites.com",
                                        "totalScore":  101,
                                        "pageCount":  29,
-                                       "indexed":  10,
+                                       "indexed":  9,
                                        "clicks":  0,
-                                       "impressions":  2,
+                                       "impressions":  3,
                                        "avgPosition":  1.5,
                                        "topQuery":  "gym",
                                        "pages":  [
@@ -570,17 +570,17 @@
                                                          "desc":  "Technical specification for MNN (Muscular Neuro Notation), VRN (Vocal Resonance Notation), and VNN (Vocal Neuro Notation). Open text formats for human movement, vocal production, and the cranial nerve pathways that execute them. Machine-parseable, human-readable, vendor-neutral."
                                                      }
                                                  ],
-                                       "auditDate":  "2026-11-21"
+                                       "auditDate":  "2026-11-28"
                                    },
                   "aibyjob.com":  {
                                       "name":  "AIByJob",
                                       "domain":  "aibyjob.com",
                                       "totalScore":  20,
                                       "pageCount":  10,
-                                      "indexed":  6,
+                                      "indexed":  4,
                                       "clicks":  0,
-                                      "impressions":  18,
-                                      "avgPosition":  30.8,
+                                      "impressions":  39,
+                                      "avgPosition":  21.5,
                                       "topQuery":  "ai agent templates for business",
                                       "pages":  [
                                                     {
@@ -608,8 +608,8 @@
                                                                            "msg":  "Multiple H1 tags found (7)"
                                                                        }
                                                                    ],
-                                                        "title":  "AIByJob — AI Agents for Careers \u0026 Professions | AIUNITES",
-                                                        "desc":  "Deploy AI agents built for your career — autonomous tools that work 24/7 to find leads, build your site, and grow your professional brand. Free to try."
+                                                        "title":  "AI Agent Templates for Business \u0026 Careers | AIByJob",
+                                                        "desc":  "Browse AI agent templates for business: sales, marketing, HR and developer agents that find leads and automate work 24/7. Free to try, no setup needed."
                                                     },
                                                     {
                                                         "file":  "ai-publishing-setup.html",
@@ -726,7 +726,7 @@
                                                         "desc":  "lead-qualification - AIByJob helps professionals find the right AI tools for their specific job role. Discover AI tools for marketing, legal,"
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-21"
+                                      "auditDate":  "2026-11-28"
                                   },
                   "aitsql.com":  {
                                      "name":  "AITSQL",
@@ -735,8 +735,8 @@
                                      "pageCount":  2,
                                      "indexed":  2,
                                      "clicks":  0,
-                                     "impressions":  17,
-                                     "avgPosition":  66.8,
+                                     "impressions":  25,
+                                     "avgPosition":  62.5,
                                      "topQuery":  "ai sql optimizer",
                                      "pages":  [
                                                    {
@@ -760,11 +760,11 @@
                                                        "issues":  [
 
                                                                   ],
-                                                       "title":  "SQL Query Tool \u0026 AI DBA for SQL Server | AITSQL",
-                                                       "desc":  "Advanced SQL Server query tool with AI-assisted helpers, audit scripts, and T-SQL automation built by a working DBA. Speed up tuning — free to try."
+                                                       "title":  "AI SQL Optimizer \u0026 Query Tool for SQL Server | AITSQL",
+                                                       "desc":  "AI SQL optimizer for SQL Server: tune slow T-SQL, read execution plans and fix indexes with scripts built by a working DBA. Faster queries, free to try."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-21"
+                                     "auditDate":  "2026-11-28"
                                  },
                   "aiyhwh.com":  {
                                      "name":  "AI YHWH",
@@ -773,7 +773,7 @@
                                      "pageCount":  2,
                                      "indexed":  1,
                                      "clicks":  1,
-                                     "impressions":  6,
+                                     "impressions":  3,
                                      "avgPosition":  1.3,
                                      "topQuery":  "yahweh ai",
                                      "pages":  [
@@ -802,7 +802,7 @@
                                                        "desc":  "Honest answers to the hardest biblical questions. Communion and cannibalism, the Trinity, hell, contradictions — answered with scholarly rigor and intellectual honesty."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-21"
+                                     "auditDate":  "2026-11-28"
                                  },
                   "aizines.com":  {
                                       "name":  "AIZines",
@@ -810,9 +810,9 @@
                                       "totalScore":  2,
                                       "pageCount":  3,
                                       "indexed":  3,
-                                      "clicks":  46,
-                                      "impressions":  185,
-                                      "avgPosition":  29.4,
+                                      "clicks":  41,
+                                      "impressions":  177,
+                                      "avgPosition":  16.2,
                                       "topQuery":  "aizine",
                                       "pages":  [
                                                     {
@@ -854,7 +854,7 @@
                                                         "desc":  "Write for AIZines — pitch or submit an article about AI, digital publishing, zines, or the creator economy. Get published, get your byline, and reach a growing AI-curious audience."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-21"
+                                      "auditDate":  "2026-11-28"
                                   },
                   "bizstry.com":  {
                                       "name":  "BizStry",
@@ -878,12 +878,12 @@
                                                         "desc":  "Form your LLC in minutes. BizStry makes starting a business simple with fast formation, registered agent services, and ongoing compliance support."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-21"
+                                      "auditDate":  "2026-11-28"
                                   },
                   "bodspas.com":  {
                                       "name":  "BodSpas",
                                       "domain":  "bodspas.com",
-                                      "totalScore":  23,
+                                      "totalScore":  13,
                                       "pageCount":  7,
                                       "indexed":  2,
                                       "clicks":  0,
@@ -913,22 +913,12 @@
                                                     {
                                                         "file":  "bodwave.html",
                                                         "url":  "https://bodspas.com/bodwave.html",
-                                                        "score":  6,
+                                                        "score":  1,
                                                         "issues":  [
                                                                        {
                                                                            "code":  "LONG_DESC",
                                                                            "sev":  1,
                                                                            "msg":  "Meta description too long (226 chars, max 165)"
-                                                                       },
-                                                                       {
-                                                                           "code":  "NO_H1",
-                                                                           "sev":  2,
-                                                                           "msg":  "Missing H1 heading"
-                                                                       },
-                                                                       {
-                                                                           "code":  "THIN_CONTENT",
-                                                                           "sev":  3,
-                                                                           "msg":  "Thin content: ~8 words (min 300 for indexing)"
                                                                        }
                                                                    ],
                                                         "title":  "BodWave — Mind-Neuro-Muscle Notation | BodSpas",
@@ -966,22 +956,12 @@
                                                     {
                                                         "file":  "press.html",
                                                         "url":  "https://bodspas.com/press.html",
-                                                        "score":  6,
+                                                        "score":  1,
                                                         "issues":  [
                                                                        {
                                                                            "code":  "LONG_DESC",
                                                                            "sev":  1,
                                                                            "msg":  "Meta description too long (227 chars, max 165)"
-                                                                       },
-                                                                       {
-                                                                           "code":  "NO_H1",
-                                                                           "sev":  2,
-                                                                           "msg":  "Missing H1 heading"
-                                                                       },
-                                                                       {
-                                                                           "code":  "THIN_CONTENT",
-                                                                           "sev":  3,
-                                                                           "msg":  "Thin content: ~12 words (min 300 for indexing)"
                                                                        }
                                                                    ],
                                                         "title":  "Press — MNN \u0026amp; BodWave: A New Muscle Notation System | BodSpas",
@@ -1012,12 +992,12 @@
                                                         "desc":  "Sports massage, Graston/IASTM technique, and soft tissue therapy for bodybuilders and athletes. Learn how to use spa recovery protocols to build muscle faster."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-21"
+                                      "auditDate":  "2026-11-28"
                                   },
                   "cloudsion.com":  {
                                         "name":  "Cloudsion",
                                         "domain":  "cloudsion.com",
-                                        "totalScore":  7,
+                                        "totalScore":  4,
                                         "pageCount":  3,
                                         "indexed":  2,
                                         "clicks":  0,
@@ -1028,7 +1008,7 @@
                                                       {
                                                           "file":  "help.html",
                                                           "url":  "https://cloudsion.com/help.html",
-                                                          "score":  7,
+                                                          "score":  4,
                                                           "issues":  [
                                                                          {
                                                                              "code":  "SHORT_TITLE",
@@ -1036,14 +1016,9 @@
                                                                              "msg":  "Title too short (16 chars, min 30)"
                                                                          },
                                                                          {
-                                                                             "code":  "NO_H1",
+                                                                             "code":  "LOW_CONTENT",
                                                                              "sev":  2,
-                                                                             "msg":  "Missing H1 heading"
-                                                                         },
-                                                                         {
-                                                                             "code":  "THIN_CONTENT",
-                                                                             "sev":  3,
-                                                                             "msg":  "Thin content: ~6 words (min 300 for indexing)"
+                                                                             "msg":  "Low word count: ~276 words (recommend 300+)"
                                                                          }
                                                                      ],
                                                           "title":  "help - Cloudsion",
@@ -1070,33 +1045,28 @@
                                                           "desc":  "A complete, ready-to-deploy AI web publishing system. Run it on your own machine or subscribe to our hosted cloud platform. White-label available."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-21"
+                                        "auditDate":  "2026-11-28"
                                     },
                   "cosmostheopera.com":  {
                                              "name":  "COSMOS the OPERA",
                                              "domain":  "cosmostheopera.com",
-                                             "totalScore":  82,
+                                             "totalScore":  23,
                                              "pageCount":  33,
                                              "indexed":  1,
                                              "clicks":  0,
-                                             "impressions":  12,
-                                             "avgPosition":  13.8,
+                                             "impressions":  14,
+                                             "avgPosition":  12.6,
                                              "topQuery":  "cosmic opera",
                                              "pages":  [
                                                            {
                                                                "file":  "composer.html",
                                                                "url":  "https://cosmostheopera.com/composer.html",
-                                                               "score":  5,
+                                                               "score":  1,
                                                                "issues":  [
                                                                               {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~14 words (min 300 for indexing)"
+                                                                                  "code":  "MULTI_H1",
+                                                                                  "sev":  1,
+                                                                                  "msg":  "Multiple H1 tags found (2)"
                                                                               }
                                                                           ],
                                                                "title":  "Music Composer Tool - COSMOS the OPERA",
@@ -1105,18 +1075,9 @@
                                                            {
                                                                "file":  "composition.html",
                                                                "url":  "https://cosmostheopera.com/composition.html",
-                                                               "score":  5,
+                                                               "score":  0,
                                                                "issues":  [
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~13 words (min 300 for indexing)"
-                                                                              }
+
                                                                           ],
                                                                "title":  "AI Composition Guide - COSMOS the OPERA",
                                                                "desc":  "Complete AI composition and orchestration guide for COSMOS the OPERA - a trance opera with full orchestra, electronic elements, and cosmic soundscapes."
@@ -1164,22 +1125,12 @@
                                                            {
                                                                "file":  "meditation.html",
                                                                "url":  "https://cosmostheopera.com/meditation.html",
-                                                               "score":  6,
+                                                               "score":  1,
                                                                "issues":  [
                                                                               {
                                                                                   "code":  "LONG_DESC",
                                                                                   "sev":  1,
                                                                                   "msg":  "Meta description too long (172 chars, max 165)"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~31 words (min 300 for indexing)"
                                                                               }
                                                                           ],
                                                                "title":  "BE FREE — A Meditation | COSMOS the OPERA",
@@ -1231,18 +1182,9 @@
                                                            {
                                                                "file":  "sheet-music-act1-p1.html",
                                                                "url":  "https://cosmostheopera.com/sheet-music-act1-p1.html",
-                                                               "score":  5,
+                                                               "score":  0,
                                                                "issues":  [
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~18 words (min 300 for indexing)"
-                                                                              }
+
                                                                           ],
                                                                "title":  "Act I Part 1: Do You See, Look - Sheet Music | COSMOS the OPERA",
                                                                "desc":  "sheet-music-act1-p1 - COSMOS the OPERA is an original opera project featuring personified cosmic beings. Experience a unique blend of classica"
@@ -1250,22 +1192,12 @@
                                                            {
                                                                "file":  "sheet-music-act1-p2.html",
                                                                "url":  "https://cosmostheopera.com/sheet-music-act1-p2.html",
-                                                               "score":  6,
+                                                               "score":  1,
                                                                "issues":  [
                                                                               {
                                                                                   "code":  "LONG_TITLE",
                                                                                   "sev":  1,
                                                                                   "msg":  "Title too long (72 chars, max 65)"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~18 words (min 300 for indexing)"
                                                                               }
                                                                           ],
                                                                "title":  "Act I Part 2: A Window, I Sing, We Come - Sheet Music | COSMOS the OPERA",
@@ -1284,18 +1216,9 @@
                                                            {
                                                                "file":  "sheet-music-act2.html",
                                                                "url":  "https://cosmostheopera.com/sheet-music-act2.html",
-                                                               "score":  5,
+                                                               "score":  0,
                                                                "issues":  [
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~19 words (min 300 for indexing)"
-                                                                              }
+
                                                                           ],
                                                                "title":  "Act II: What Are We, What Is - Sheet Music | COSMOS the OPERA",
                                                                "desc":  "sheet-music-act2 - COSMOS the OPERA is an original opera project featuring personified cosmic beings. Experience a unique blend of classica"
@@ -1303,18 +1226,9 @@
                                                            {
                                                                "file":  "sheet-music-act3-p1.html",
                                                                "url":  "https://cosmostheopera.com/sheet-music-act3-p1.html",
-                                                               "score":  5,
+                                                               "score":  0,
                                                                "issues":  [
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~18 words (min 300 for indexing)"
-                                                                              }
+
                                                                           ],
                                                                "title":  "Act III Part 1: Believe, Truth - Sheet Music | COSMOS the OPERA",
                                                                "desc":  "sheet-music-act3-p1 - COSMOS the OPERA is an original opera project featuring personified cosmic beings. Experience a unique blend of classica"
@@ -1322,22 +1236,12 @@
                                                            {
                                                                "file":  "sheet-music-act3-p2.html",
                                                                "url":  "https://cosmostheopera.com/sheet-music-act3-p2.html",
-                                                               "score":  6,
+                                                               "score":  1,
                                                                "issues":  [
                                                                               {
                                                                                   "code":  "LONG_TITLE",
                                                                                   "sev":  1,
                                                                                   "msg":  "Title too long (74 chars, max 65)"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~19 words (min 300 for indexing)"
                                                                               }
                                                                           ],
                                                                "title":  "Act III Part 2: Transcend, Return, COSMOS - Sheet Music | COSMOS the OPERA",
@@ -1360,22 +1264,12 @@
                                                            {
                                                                "file":  "sheet-music-audio-prototype.html",
                                                                "url":  "https://cosmostheopera.com/sheet-music-audio-prototype.html",
-                                                               "score":  6,
+                                                               "score":  1,
                                                                "issues":  [
                                                                               {
                                                                                   "code":  "LONG_TITLE",
                                                                                   "sev":  1,
                                                                                   "msg":  "Title too long (68 chars, max 65)"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~19 words (min 300 for indexing)"
                                                                               }
                                                                           ],
                                                                "title":  "Act I Part 1: Do You See - Sheet Music with Audio | COSMOS the OPERA",
@@ -1408,18 +1302,9 @@
                                                            {
                                                                "file":  "ssaattbb-act1.html",
                                                                "url":  "https://cosmostheopera.com/ssaattbb-act1.html",
-                                                               "score":  5,
+                                                               "score":  0,
                                                                "issues":  [
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~15 words (min 300 for indexing)"
-                                                                              }
+
                                                                           ],
                                                                "title":  "Act I: We Come - SSAATTBB Score | COSMOS the OPERA",
                                                                "desc":  "ssaattbb-act1 - COSMOS the OPERA is an original opera project featuring personified cosmic beings. Experience a unique blend of classica"
@@ -1427,18 +1312,9 @@
                                                            {
                                                                "file":  "ssaattbb-act2.html",
                                                                "url":  "https://cosmostheopera.com/ssaattbb-act2.html",
-                                                               "score":  5,
+                                                               "score":  0,
                                                                "issues":  [
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~16 words (min 300 for indexing)"
-                                                                              }
+
                                                                           ],
                                                                "title":  "Act II: Into - SSAATTBB Score | COSMOS the OPERA",
                                                                "desc":  "ssaattbb-act2 - COSMOS the OPERA is an original opera project featuring personified cosmic beings. Experience a unique blend of classica"
@@ -1446,18 +1322,9 @@
                                                            {
                                                                "file":  "ssaattbb-act3.html",
                                                                "url":  "https://cosmostheopera.com/ssaattbb-act3.html",
-                                                               "score":  5,
+                                                               "score":  0,
                                                                "issues":  [
-                                                                              {
-                                                                                  "code":  "NO_H1",
-                                                                                  "sev":  2,
-                                                                                  "msg":  "Missing H1 heading"
-                                                                              },
-                                                                              {
-                                                                                  "code":  "THIN_CONTENT",
-                                                                                  "sev":  3,
-                                                                                  "msg":  "Thin content: ~16 words (min 300 for indexing)"
-                                                                              }
+
                                                                           ],
                                                                "title":  "Act III: We Return - SSAATTBB Score | COSMOS the OPERA",
                                                                "desc":  "Act III SSAATTBB orchestral score for COSMOS the OPERA - Grand Finale with audio playback."
@@ -1588,17 +1455,17 @@
                                                                "desc":  "COSMOS the OPERA - The complete prose poetry, presented as word art. Original words by Tom Sans, 2002-2026."
                                                            }
                                                        ],
-                                             "auditDate":  "2026-11-21"
+                                             "auditDate":  "2026-11-28"
                                          },
                   "erpise.com":  {
                                      "name":  "ERPise",
                                      "domain":  "erpise.com",
                                      "totalScore":  4,
                                      "pageCount":  3,
-                                     "indexed":  2,
+                                     "indexed":  1,
                                      "clicks":  0,
-                                     "impressions":  5,
-                                     "avgPosition":  1.4,
+                                     "impressions":  6,
+                                     "avgPosition":  26.2,
                                      "topQuery":  "erpise",
                                      "pages":  [
                                                    {
@@ -1650,18 +1517,18 @@
                                                        "desc":  "ERP consulting for continuing education and higher ed — Banner, Jenzabar, SIS, SQL reporting, and IPEDS compliance. Modernize your student data systems."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-21"
+                                     "auditDate":  "2026-11-28"
                                  },
                   "erpize.com":  {
                                      "name":  "ERPize",
                                      "domain":  "erpize.com",
                                      "totalScore":  3,
                                      "pageCount":  6,
-                                     "indexed":  3,
+                                     "indexed":  4,
                                      "clicks":  0,
-                                     "impressions":  47,
-                                     "avgPosition":  51.8,
-                                     "topQuery":  "best higher education erp",
+                                     "impressions":  44,
+                                     "avgPosition":  45.9,
+                                     "topQuery":  "best education erp suites for mid-size colleges managing 3000-plus students without legacy system chaos",
                                      "pages":  [
                                                    {
                                                        "file":  "audit-entity-mapping.html",
@@ -1736,12 +1603,12 @@
                                                        "desc":  "Write for ERPize — pitch or submit an article about ERP, SIS, SQL, compliance, automation, or higher education technology. Get published and build your professional profile."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-21"
+                                     "auditDate":  "2026-11-28"
                                  },
                   "furnishthings.com":  {
                                             "name":  "FurnishThings",
                                             "domain":  "furnishthings.com",
-                                            "totalScore":  7,
+                                            "totalScore":  2,
                                             "pageCount":  6,
                                             "indexed":  2,
                                             "clicks":  0,
@@ -1806,24 +1673,15 @@
                                                           {
                                                               "file":  "shoptemplate.html",
                                                               "url":  "https://furnishthings.com/shoptemplate.html",
-                                                              "score":  5,
+                                                              "score":  0,
                                                               "issues":  [
-                                                                             {
-                                                                                 "code":  "NO_H1",
-                                                                                 "sev":  2,
-                                                                                 "msg":  "Missing H1 heading"
-                                                                             },
-                                                                             {
-                                                                                 "code":  "THIN_CONTENT",
-                                                                                 "sev":  3,
-                                                                                 "msg":  "Thin content: ~183 words (min 300 for indexing)"
-                                                                             }
+
                                                                          ],
                                                               "title":  "FurnishThings — Modular Furniture That Grows With You",
                                                               "desc":  "Plan your life in phases. Modular, foldable furniture designed to ship flat and grow with you from dorm to first home. Not just a store — a system."
                                                           }
                                                       ],
-                                            "auditDate":  "2026-11-21"
+                                            "auditDate":  "2026-11-28"
                                         },
                   "gameatica.com":  {
                                         "name":  "Gameatica",
@@ -1831,10 +1689,10 @@
                                         "totalScore":  202,
                                         "pageCount":  52,
                                         "indexed":  19,
-                                        "clicks":  0,
-                                        "impressions":  59,
-                                        "avgPosition":  28.4,
-                                        "topQuery":  "1028 game",
+                                        "clicks":  1,
+                                        "impressions":  64,
+                                        "avgPosition":  25.3,
+                                        "topQuery":  "best browser games",
                                         "pages":  [
                                                       {
                                                           "file":  "compare.html",
@@ -2812,17 +2670,17 @@
                                                           "desc":  "Word Roots teaches the Latin and Greek building blocks that make up a huge proportion of academic English vocabulary. When you know that bio means life, graph means write, and logy means the study of - you can decode biology, biography, bibliography, and dozens of other words instantly. A root is shown on screen. Select its correct meaning then identify a word that uses it. Progress through increasingly rare roots as your score builds. Some rounds reverse the challenge, showing a definition and asking you to identify the root. Vocabulary researchers estimate that learning 20 to 30 key Latin and Greek roots can help you decode over 10,000 English words. This game targets the highest-frequency roots found in SAT and GRE vocabulary lists, academic textbooks, and professional writing."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-21"
+                                        "auditDate":  "2026-11-28"
                                     },
                   "inthisworld.com":  {
                                           "name":  "InThisWorld",
                                           "domain":  "inthisworld.com",
-                                          "totalScore":  76,
-                                          "pageCount":  19,
+                                          "totalScore":  181,
+                                          "pageCount":  35,
                                           "indexed":  6,
-                                          "clicks":  26,
-                                          "impressions":  213,
-                                          "avgPosition":  7.8,
+                                          "clicks":  27,
+                                          "impressions":  174,
+                                          "avgPosition":  5,
                                           "topQuery":  "inthisworld",
                                           "pages":  [
                                                         {
@@ -2990,7 +2848,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~282 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~284 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3128,7 +2986,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~134 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~136 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3176,16 +3034,475 @@
                                                                        ],
                                                             "title":  "Space Station Lounge — InThisWorld",
                                                             "desc":  "space-station - InThisWorld is a virtual world sandbox with 3D browser games, virtual chat rooms, and interactive experiences. Explore,"
+                                                        },
+                                                        {
+                                                            "file":  "accessories.html",
+                                                            "url":  "https://inthisworld.com/studio/accessories.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~108 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Second Life HUDs, Signs \u0026amp; Wearable Gadgets | Accessories",
+                                                            "desc":  "Worn HUDs, light-bulb signs and gadgets for Second Life and OpenSim avatars: camera controls, particle effects and more, made in our studio."
+                                                        },
+                                                        {
+                                                            "file":  "animated-objects.html",
+                                                            "url":  "https://inthisworld.com/studio/animated-objects.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~106 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Animesh Creatures \u0026amp; Characters for Second Life",
+                                                            "desc":  "Animesh creatures and characters for Second Life and OpenSim, shaped in the Body Creator and set moving with our own animations."
+                                                        },
+                                                        {
+                                                            "file":  "animations.html",
+                                                            "url":  "https://inthisworld.com/studio/animations.html",
+                                                            "score":  6,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "LOW_CONTENT",
+                                                                               "sev":  2,
+                                                                               "msg":  "Low word count: ~201 words (recommend 300+)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Second Life Driving Animations for Big Avatars",
+                                                            "desc":  "A reclined driving pose that fits a tall avatar in a low sports car, with left, middle and right steering grips, worked out on a 10 cm seat grid."
+                                                        },
+                                                        {
+                                                            "file":  "art.html",
+                                                            "url":  "https://inthisworld.com/studio/art.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~107 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Art, Signs \u0026amp; Pictures for Second Life Builds | Art Studio",
+                                                            "desc":  "Framed pictures, wall art and light-bulb marquee signs for Second Life and OpenSim homes, stores and galleries, from the InThisWorld studio."
+                                                        },
+                                                        {
+                                                            "file":  "avatars.html",
+                                                            "url":  "https://inthisworld.com/studio/avatars.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~117 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Avatar Body Creator for Second Life \u0026amp; OpenSim",
+                                                            "desc":  "Shape and pose avatars in the browser with the Body Creator, from face details to full body, for Second Life and OpenSim grids."
+                                                        },
+                                                        {
+                                                            "file":  "building-parts.html",
+                                                            "url":  "https://inthisworld.com/studio/building-parts.html",
+                                                            "score":  8,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "LONG_TITLE",
+                                                                               "sev":  1,
+                                                                               "msg":  "Title too long (67 chars, max 65)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~95 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Prim Building Parts: Doors, Windows \u0026amp; Stairs | SL \u0026amp; OpenSim",
+                                                            "desc":  "Prim doors, window walls, stairs, arches, columns, railings and roof wedges to snap together for Second Life and OpenSim builds."
+                                                        },
+                                                        {
+                                                            "file":  "floor-plans.html",
+                                                            "url":  "https://inthisworld.com/studio/floor-plans.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~106 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Floor Plan Maker for Second Life \u0026amp; OpenSim Homes",
+                                                            "desc":  "Lay out rooms, stairs and glass walls on a 1 m grid, then raise the plan into a prim building for Second Life or OpenSim. See our split-level home."
+                                                        },
+                                                        {
+                                                            "file":  "furnishings.html",
+                                                            "url":  "https://inthisworld.com/studio/furnishings.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~133 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Prim Furniture for Second Life \u0026amp; OpenSim | Furnishings",
+                                                            "desc":  "Low-prim sofas, tables, plants, lighting and artwork for homes and stores in Second Life and OpenSim grids, designed and fitted in the studio."
+                                                        },
+                                                        {
+                                                            "file":  "holidays.html",
+                                                            "url":  "https://inthisworld.com/studio/holidays.html",
+                                                            "score":  6,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "LOW_CONTENT",
+                                                                               "sev":  2,
+                                                                               "msg":  "Low word count: ~229 words (recommend 300+)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Holiday Decorations Calendar for Our Second Life Home",
+                                                            "desc":  "Our Second Life home decorates itself: each holiday set rezzes one to two weeks before the day and clears after. See the year at a glance."
+                                                        },
+                                                        {
+                                                            "file":  "index.html",
+                                                            "url":  "https://inthisworld.com/studio/",
+                                                            "score":  4,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "InThisWorld Studios: Second Life \u0026amp; OpenSim Creation Tools",
+                                                            "desc":  "Design prim buildings, floor plans, furniture, vehicles, avatars and terrain in the browser, then build them in Second Life, OSgrid, Kitely and other grids."
+                                                        },
+                                                        {
+                                                            "file":  "projects.html",
+                                                            "url":  "https://inthisworld.com/studio/projects.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~107 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Second Life Build Projects \u0026amp; Version History | InThisWorld",
+                                                            "desc":  "Every InThisWorld build in progress, from the Wedge Runner to the split-level home and skate park, with versions, history and pictures."
+                                                        },
+                                                        {
+                                                            "file":  "structures.html",
+                                                            "url":  "https://inthisworld.com/studio/structures.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~149 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Prim Buildings for Second Life \u0026amp; OpenSim | Structures Studio",
+                                                            "desc":  "Design prim houses, towers and city blocks in the browser and build them prim by prim in Second Life or OpenSim grids like OSgrid and Kitely."
+                                                        },
+                                                        {
+                                                            "file":  "terrain.html",
+                                                            "url":  "https://inthisworld.com/studio/terrain.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~106 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Terrain Shaping for Second Life Parcels | Terrain Studio",
+                                                            "desc":  "Plan hills, ski runs, driveways and roads for your Second Life or OpenSim parcel, then shape the land in-world from the plan."
+                                                        },
+                                                        {
+                                                            "file":  "textures.html",
+                                                            "url":  "https://inthisworld.com/studio/textures.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~94 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Textures for Second Life \u0026amp; OpenSim Prim Builds",
+                                                            "desc":  "Our texture library for prim builds: vehicle panels, sci-fi hulls, brick, water, curtains, track and grid textures, tried on shapes before upload."
+                                                        },
+                                                        {
+                                                            "file":  "vehicles-gadgets.html",
+                                                            "url":  "https://inthisworld.com/studio/vehicles-gadgets.html",
+                                                            "score":  4,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Second Life Car Lift, Camera HUD \u0026amp; Vehicle Tools",
+                                                            "desc":  "Shop tools for Second Life vehicle builders: a two-post car lift, a camera HUD with top and under views, a one-tap vehicle remote and a car studio."
+                                                        },
+                                                        {
+                                                            "file":  "vehicles.html",
+                                                            "url":  "https://inthisworld.com/studio/vehicles.html",
+                                                            "score":  7,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "sev":  2,
+                                                                               "msg":  "Missing og:image meta tag"
+                                                                           },
+                                                                           {
+                                                                               "code":  "THIN_CONTENT",
+                                                                               "sev":  3,
+                                                                               "msg":  "Thin content: ~137 words (min 300 for indexing)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Morphing Prim Vehicles for Second Life \u0026amp; OpenSim",
+                                                            "desc":  "The Wedge Runner: one prim vehicle that becomes car, boat, foil, sub, plane and space jet, plus car lifts, a camera HUD and a car studio to test it."
                                                         }
                                                     ],
-                                          "auditDate":  "2026-11-21"
+                                          "auditDate":  "2026-11-28"
                                       },
                   "redomy.com":  {
                                      "name":  "Redomy",
                                      "domain":  "redomy.com",
-                                     "totalScore":  66,
+                                     "totalScore":  64,
                                      "pageCount":  15,
-                                     "indexed":  11,
+                                     "indexed":  5,
                                      "clicks":  0,
                                      "impressions":  2,
                                      "avgPosition":  57.5,
@@ -3218,7 +3535,7 @@
                                                    {
                                                        "file":  "room-visualizer.html",
                                                        "url":  "https://redomy.com/room-visualizer.html",
-                                                       "score":  6,
+                                                       "score":  4,
                                                        "issues":  [
                                                                       {
                                                                           "code":  "LONG_DESC",
@@ -3226,14 +3543,9 @@
                                                                           "msg":  "Meta description too long (174 chars, max 165)"
                                                                       },
                                                                       {
-                                                                          "code":  "NO_H1",
-                                                                          "sev":  2,
-                                                                          "msg":  "Missing H1 heading"
-                                                                      },
-                                                                      {
                                                                           "code":  "THIN_CONTENT",
                                                                           "sev":  3,
-                                                                          "msg":  "Thin content: ~9 words (min 300 for indexing)"
+                                                                          "msg":  "Thin content: ~143 words (min 300 for indexing)"
                                                                       }
                                                                   ],
                                                        "title":  "Room Visualizer — AI 3D Room Builder | Redomy",
@@ -3493,7 +3805,7 @@
                                                        "desc":  "Walk through a 3D living room and get renovation tips for sofa, fireplace, TV wall, lighting and more. Plan your living room remodel with Redomy."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-21"
+                                     "auditDate":  "2026-11-28"
                                  },
                   "uptownit.com":  {
                                        "name":  "UptownIT",
@@ -3503,7 +3815,7 @@
                                        "indexed":  2,
                                        "clicks":  0,
                                        "impressions":  2,
-                                       "avgPosition":  19.5,
+                                       "avgPosition":  13.5,
                                        "topQuery":  "i built an app using claude code and want to share it publicly — what\u0027s the fastest way to deploy it with a custom domain?",
                                        "pages":  [
                                                      {
@@ -3535,7 +3847,7 @@
                                                          "desc":  "Add AI-powered web publishing to your managed IT service catalog. Deploy for clients using Windows infrastructure — Task Scheduler, PowerShell, GitHub. A new billable managed service for MSPs and IT departments."
                                                      }
                                                  ],
-                                       "auditDate":  "2026-11-21"
+                                       "auditDate":  "2026-11-28"
                                    },
                   "videobate.com":  {
                                         "name":  "VideoBate",
@@ -3544,8 +3856,8 @@
                                         "pageCount":  7,
                                         "indexed":  5,
                                         "clicks":  0,
-                                        "impressions":  18,
-                                        "avgPosition":  31.1,
+                                        "impressions":  19,
+                                        "avgPosition":  34.8,
                                         "topQuery":  "nirvana fallacy",
                                         "pages":  [
                                                       {
@@ -3635,7 +3947,7 @@
                                                           "desc":  "reset-password - VideoBate is a live video debate platform. Host and participate in structured video debates, discussions, and argumentat"
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-21"
+                                        "auditDate":  "2026-11-28"
                                     },
                   "voicestry.com":  {
                                         "name":  "VoiceStry",
@@ -3643,9 +3955,9 @@
                                         "totalScore":  16,
                                         "pageCount":  16,
                                         "indexed":  16,
-                                        "clicks":  7,
-                                        "impressions":  128,
-                                        "avgPosition":  35.7,
+                                        "clicks":  8,
+                                        "impressions":  57,
+                                        "avgPosition":  16.3,
                                         "topQuery":  "voice resonance analyzer",
                                         "pages":  [
                                                       {
@@ -3873,7 +4185,7 @@
                                                           "desc":  "The world\u0027s first Vocal Resonance Notation system — 75+ symbols across 8 notation systems for encoding vocal resonance, phonation, breath, formants, vibrato, and timbral color."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-21"
+                                        "auditDate":  "2026-11-28"
                                     }
               }
 }
