@@ -1,12 +1,12 @@
 ﻿# AIUNITES SEO Audit
-Generated: November 28, 2026
+Generated: December 5, 2026
 
 | Site | Score | Pages | Indexed | Issues | Top Problem |
 |------|-------|-------|---------|--------|-------------|
-| Gameatica | 202 | 52 | 19 | 101 | THIN_CONTENT |
-| InThisWorld | 181 | 35 | 6 | 99 | NO_SCHEMA |
-| AIUNITES | 101 | 29 | 9 | 58 |  |
-| Redomy | 64 | 15 | 5 | 32 | NO_H1 |
+| Gameatica | 202 | 52 | 18 | 101 | THIN_CONTENT |
+| InThisWorld | 184 | 39 | 5 | 107 | NO_SCHEMA |
+| AIUNITES | 101 | 29 | 10 | 58 |  |
+| Redomy | 64 | 15 | 4 | 32 | NO_H1 |
 | COSMOS the OPERA | 23 | 33 | 1 | 16 |  |
 | AIByJob | 20 | 10 | 4 | 10 | THIN_CONTENT |
 | VoiceStry | 16 | 16 | 16 | 15 | LONG_DESC |
@@ -227,82 +227,19 @@ Generated: November 28, 2026
 - [CRITICAL] Thin content: ~112 words (min 300 for indexing)
 - [MEDIUM] Meta description too long (758 chars, max 165)
 
-### InThisWorld - Score 181
-
-**avatars.html** - https://inthisworld.com/studio/avatars.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~117 words (min 300 for indexing)
-
-**art.html** - https://inthisworld.com/studio/art.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~107 words (min 300 for indexing)
-
-**floor-plans.html** - https://inthisworld.com/studio/floor-plans.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~106 words (min 300 for indexing)
-
-**building-parts.html** - https://inthisworld.com/studio/building-parts.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [CRITICAL] Thin content: ~95 words (min 300 for indexing)
-- [MEDIUM] Title too long (67 chars, max 65)
-- [HIGH] Missing og:image meta tag
-
-**accessories.html** - https://inthisworld.com/studio/accessories.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~108 words (min 300 for indexing)
-
-**space-station.html** - https://inthisworld.com/rooms/space-station.html
-- [CRITICAL] Thin content: ~52 words (min 300 for indexing)
-
-**animations.html** - https://inthisworld.com/studio/animations.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [HIGH] Low word count: ~201 words (recommend 300+)
-
-**animated-objects.html** - https://inthisworld.com/studio/animated-objects.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~106 words (min 300 for indexing)
+### InThisWorld - Score 184
 
 **furnishings.html** - https://inthisworld.com/studio/furnishings.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~133 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~142 words (min 300 for indexing)
 
-**textures.html** - https://inthisworld.com/studio/textures.html
+**floor-plans.html** - https://inthisworld.com/studio/floor-plans.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~94 words (min 300 for indexing)
-
-**terrain.html** - https://inthisworld.com/studio/terrain.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~106 words (min 300 for indexing)
-
-**vehicles.html** - https://inthisworld.com/studio/vehicles.html
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~137 words (min 300 for indexing)
-
-**vehicles-gadgets.html** - https://inthisworld.com/studio/vehicles-gadgets.html
-- [MEDIUM] Missing Google Analytics tag
-- [MEDIUM] No JSON-LD schema markup
-- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~115 words (min 300 for indexing)
 
 **index.html** - https://inthisworld.com/studio/
 - [MEDIUM] Missing Google Analytics tag
@@ -313,38 +250,114 @@ Generated: November 28, 2026
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [HIGH] Low word count: ~229 words (recommend 300+)
+- [HIGH] Low word count: ~238 words (recommend 300+)
 
-**structures.html** - https://inthisworld.com/studio/structures.html
+**building-parts.html** - https://inthisworld.com/studio/building-parts.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [CRITICAL] Thin content: ~104 words (min 300 for indexing)
+- [MEDIUM] Title too long (67 chars, max 65)
+- [HIGH] Missing og:image meta tag
+
+**animations.html** - https://inthisworld.com/studio/animations.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [HIGH] Low word count: ~210 words (recommend 300+)
+
+**animated-objects.html** - https://inthisworld.com/studio/animated-objects.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~115 words (min 300 for indexing)
+
+**avatars.html** - https://inthisworld.com/studio/avatars.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+
+**art.html** - https://inthisworld.com/studio/art.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~116 words (min 300 for indexing)
+
+**media.html** - https://inthisworld.com/studio/media.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [HIGH] Low word count: ~210 words (recommend 300+)
+
+**vehicles-gadgets.html** - https://inthisworld.com/studio/vehicles-gadgets.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [HIGH] Missing og:image meta tag
+
+**textures.html** - https://inthisworld.com/studio/textures.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~103 words (min 300 for indexing)
+
+**wedge-runner.html** - https://inthisworld.com/studio/wedge-runner.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Title too long (67 chars, max 65)
+
+**vehicles.html** - https://inthisworld.com/studio/vehicles.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
 - [CRITICAL] Thin content: ~149 words (min 300 for indexing)
 
-**projects.html** - https://inthisworld.com/studio/projects.html
+**terrain.html** - https://inthisworld.com/studio/terrain.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~107 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~115 words (min 300 for indexing)
 
-**living-room.html** - https://inthisworld.com/rooms/living-room.html
-- [CRITICAL] Thin content: ~51 words (min 300 for indexing)
-- [HIGH] Title too short (25 chars, min 30)
+**primseum2.html** - https://inthisworld.com/studio/primseum2.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Title too long (67 chars, max 65)
+
+**participate.html** - https://inthisworld.com/studio/participate.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [HIGH] Low word count: ~263 words (recommend 300+)
+
+**structures.html** - https://inthisworld.com/studio/structures.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [HIGH] Low word count: ~291 words (recommend 300+)
+
+**projects.html** - https://inthisworld.com/studio/projects.html
+- [MEDIUM] Missing Google Analytics tag
+- [MEDIUM] No JSON-LD schema markup
+- [HIGH] Missing og:image meta tag
+
+**accessories.html** - https://inthisworld.com/studio/accessories.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
+- [HIGH] Missing og:image meta tag
+- [CRITICAL] Thin content: ~117 words (min 300 for indexing)
+
+**arena-fps.html** - https://inthisworld.com/games/arena-fps.html
+- [CRITICAL] Thin content: ~56 words (min 300 for indexing)
+- [HIGH] Title too short (23 chars, min 30)
 
 **air-race.html** - https://inthisworld.com/games/air-race.html
 - [CRITICAL] Thin content: ~82 words (min 300 for indexing)
 - [MEDIUM] Multiple H1 tags found (2)
 
-**umm.html** - https://inthisworld.com/umm.html
-- [MEDIUM] Meta description too long (184 chars, max 165)
+**car-race.html** - https://inthisworld.com/games/car-race.html
+- [CRITICAL] Thin content: ~80 words (min 300 for indexing)
+- [MEDIUM] Multiple H1 tags found (2)
 
 **boat-race.html** - https://inthisworld.com/games/boat-race.html
 - [CRITICAL] Thin content: ~82 words (min 300 for indexing)
 - [MEDIUM] Multiple H1 tags found (2)
 
-**arena-fps.html** - https://inthisworld.com/games/arena-fps.html
-- [CRITICAL] Thin content: ~56 words (min 300 for indexing)
-- [HIGH] Title too short (23 chars, min 30)
+**umm.html** - https://inthisworld.com/umm.html
+- [MEDIUM] Meta description too long (184 chars, max 165)
 
 **community.html** - https://inthisworld.com/community.html
 - [CRITICAL] Thin content: ~59 words (min 300 for indexing)
@@ -357,17 +370,11 @@ Generated: November 28, 2026
 - [CRITICAL] Thin content: ~72 words (min 300 for indexing)
 - [HIGH] Missing H1 heading
 
-**car-race.html** - https://inthisworld.com/games/car-race.html
-- [CRITICAL] Thin content: ~80 words (min 300 for indexing)
+**index.html** - https://inthisworld.com/games/
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Missing Google Analytics tag
 - [MEDIUM] Multiple H1 tags found (2)
-
-**bedroom.html** - https://inthisworld.com/rooms/bedroom.html
-- [CRITICAL] Thin content: ~45 words (min 300 for indexing)
-- [HIGH] Title too short (21 chars, min 30)
-
-**world-explorer.html** - https://inthisworld.com/games/world-explorer.html
-- [CRITICAL] Thin content: ~44 words (min 300 for indexing)
-- [HIGH] Title too short (28 chars, min 30)
+- [HIGH] Low word count: ~284 words (recommend 300+)
 
 **index.html** - https://inthisworld.com/rooms/
 - [MEDIUM] Missing Google Analytics tag
@@ -378,23 +385,32 @@ Generated: November 28, 2026
 - [CRITICAL] Thin content: ~46 words (min 300 for indexing)
 - [HIGH] Title too short (17 chars, min 30)
 
-**pirate-battle.html** - https://inthisworld.com/games/pirate-battle.html
-- [CRITICAL] Thin content: ~77 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
+**space-station.html** - https://inthisworld.com/rooms/space-station.html
+- [CRITICAL] Thin content: ~52 words (min 300 for indexing)
 
-**index.html** - https://inthisworld.com/games/
-- [MEDIUM] No JSON-LD schema markup
-- [MEDIUM] Missing Google Analytics tag
-- [MEDIUM] Multiple H1 tags found (2)
-- [HIGH] Low word count: ~284 words (recommend 300+)
+**living-room.html** - https://inthisworld.com/rooms/living-room.html
+- [CRITICAL] Thin content: ~51 words (min 300 for indexing)
+- [HIGH] Title too short (25 chars, min 30)
 
-**space-trader.html** - https://inthisworld.com/games/space-trader.html
-- [CRITICAL] Thin content: ~61 words (min 300 for indexing)
-- [HIGH] Title too short (26 chars, min 30)
+**bedroom.html** - https://inthisworld.com/rooms/bedroom.html
+- [CRITICAL] Thin content: ~45 words (min 300 for indexing)
+- [HIGH] Title too short (21 chars, min 30)
 
 **space-race.html** - https://inthisworld.com/games/space-race.html
 - [CRITICAL] Thin content: ~80 words (min 300 for indexing)
 - [MEDIUM] Multiple H1 tags found (2)
+
+**pirate-battle.html** - https://inthisworld.com/games/pirate-battle.html
+- [CRITICAL] Thin content: ~77 words (min 300 for indexing)
+- [HIGH] Missing H1 heading
+
+**world-explorer.html** - https://inthisworld.com/games/world-explorer.html
+- [CRITICAL] Thin content: ~44 words (min 300 for indexing)
+- [HIGH] Title too short (28 chars, min 30)
+
+**space-trader.html** - https://inthisworld.com/games/space-trader.html
+- [CRITICAL] Thin content: ~61 words (min 300 for indexing)
+- [HIGH] Title too short (26 chars, min 30)
 
 ### AIUNITES - Score 101
 

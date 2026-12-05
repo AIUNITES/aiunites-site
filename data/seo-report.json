@@ -1,17 +1,17 @@
 ﻿{
-    "generated":  "2026-11-28T07:02:25",
-    "generatedFmt":  "Nov 28, 2026 7:02AM",
-    "totalIssues":  358,
+    "generated":  "2026-12-05T07:01:52",
+    "generatedFmt":  "Dec 5, 2026 7:01AM",
+    "totalIssues":  366,
     "sites":  {
                   "aiunites.com":  {
                                        "name":  "AIUNITES",
                                        "domain":  "aiunites.com",
                                        "totalScore":  101,
                                        "pageCount":  29,
-                                       "indexed":  9,
+                                       "indexed":  10,
                                        "clicks":  0,
-                                       "impressions":  3,
-                                       "avgPosition":  1.5,
+                                       "impressions":  6,
+                                       "avgPosition":  5.8,
                                        "topQuery":  "gym",
                                        "pages":  [
                                                      {
@@ -570,7 +570,7 @@
                                                          "desc":  "Technical specification for MNN (Muscular Neuro Notation), VRN (Vocal Resonance Notation), and VNN (Vocal Neuro Notation). Open text formats for human movement, vocal production, and the cranial nerve pathways that execute them. Machine-parseable, human-readable, vendor-neutral."
                                                      }
                                                  ],
-                                       "auditDate":  "2026-11-28"
+                                       "auditDate":  "2026-12-05"
                                    },
                   "aibyjob.com":  {
                                       "name":  "AIByJob",
@@ -579,9 +579,9 @@
                                       "pageCount":  10,
                                       "indexed":  4,
                                       "clicks":  0,
-                                      "impressions":  39,
-                                      "avgPosition":  21.5,
-                                      "topQuery":  "ai agent templates for business",
+                                      "impressions":  55,
+                                      "avgPosition":  35.6,
+                                      "topQuery":  "ai agent brief template",
                                       "pages":  [
                                                     {
                                                         "file":  "help.html",
@@ -726,7 +726,7 @@
                                                         "desc":  "lead-qualification - AIByJob helps professionals find the right AI tools for their specific job role. Discover AI tools for marketing, legal,"
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-28"
+                                      "auditDate":  "2026-12-05"
                                   },
                   "aitsql.com":  {
                                      "name":  "AITSQL",
@@ -735,8 +735,8 @@
                                      "pageCount":  2,
                                      "indexed":  2,
                                      "clicks":  0,
-                                     "impressions":  25,
-                                     "avgPosition":  62.5,
+                                     "impressions":  31,
+                                     "avgPosition":  63.4,
                                      "topQuery":  "ai sql optimizer",
                                      "pages":  [
                                                    {
@@ -764,7 +764,7 @@
                                                        "desc":  "AI SQL optimizer for SQL Server: tune slow T-SQL, read execution plans and fix indexes with scripts built by a working DBA. Faster queries, free to try."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-28"
+                                     "auditDate":  "2026-12-05"
                                  },
                   "aiyhwh.com":  {
                                      "name":  "AI YHWH",
@@ -772,9 +772,9 @@
                                      "totalScore":  1,
                                      "pageCount":  2,
                                      "indexed":  1,
-                                     "clicks":  1,
-                                     "impressions":  3,
-                                     "avgPosition":  1.3,
+                                     "clicks":  0,
+                                     "impressions":  2,
+                                     "avgPosition":  1.5,
                                      "topQuery":  "yahweh ai",
                                      "pages":  [
                                                    {
@@ -802,7 +802,7 @@
                                                        "desc":  "Honest answers to the hardest biblical questions. Communion and cannibalism, the Trinity, hell, contradictions — answered with scholarly rigor and intellectual honesty."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-28"
+                                     "auditDate":  "2026-12-05"
                                  },
                   "aizines.com":  {
                                       "name":  "AIZines",
@@ -810,9 +810,9 @@
                                       "totalScore":  2,
                                       "pageCount":  3,
                                       "indexed":  3,
-                                      "clicks":  41,
-                                      "impressions":  177,
-                                      "avgPosition":  16.2,
+                                      "clicks":  37,
+                                      "impressions":  158,
+                                      "avgPosition":  16,
                                       "topQuery":  "aizine",
                                       "pages":  [
                                                     {
@@ -854,7 +854,7 @@
                                                         "desc":  "Write for AIZines — pitch or submit an article about AI, digital publishing, zines, or the creator economy. Get published, get your byline, and reach a growing AI-curious audience."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-28"
+                                      "auditDate":  "2026-12-05"
                                   },
                   "bizstry.com":  {
                                       "name":  "BizStry",
@@ -863,9 +863,9 @@
                                       "pageCount":  1,
                                       "indexed":  1,
                                       "clicks":  0,
-                                      "impressions":  0,
-                                      "avgPosition":  0,
-                                      "topQuery":  "",
+                                      "impressions":  1,
+                                      "avgPosition":  1,
+                                      "topQuery":  "bizstry",
                                       "pages":  [
                                                     {
                                                         "file":  "index.html",
@@ -878,7 +878,7 @@
                                                         "desc":  "Form your LLC in minutes. BizStry makes starting a business simple with fast formation, registered agent services, and ongoing compliance support."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-28"
+                                      "auditDate":  "2026-12-05"
                                   },
                   "bodspas.com":  {
                                       "name":  "BodSpas",
@@ -992,7 +992,7 @@
                                                         "desc":  "Sports massage, Graston/IASTM technique, and soft tissue therapy for bodybuilders and athletes. Learn how to use spa recovery protocols to build muscle faster."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-11-28"
+                                      "auditDate":  "2026-12-05"
                                   },
                   "cloudsion.com":  {
                                         "name":  "Cloudsion",
@@ -1001,8 +1001,8 @@
                                         "pageCount":  3,
                                         "indexed":  2,
                                         "clicks":  0,
-                                        "impressions":  1,
-                                        "avgPosition":  8,
+                                        "impressions":  3,
+                                        "avgPosition":  4,
                                         "topQuery":  "cloudsing",
                                         "pages":  [
                                                       {
@@ -1045,7 +1045,7 @@
                                                           "desc":  "A complete, ready-to-deploy AI web publishing system. Run it on your own machine or subscribe to our hosted cloud platform. White-label available."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-28"
+                                        "auditDate":  "2026-12-05"
                                     },
                   "cosmostheopera.com":  {
                                              "name":  "COSMOS the OPERA",
@@ -1055,7 +1055,7 @@
                                              "indexed":  1,
                                              "clicks":  0,
                                              "impressions":  14,
-                                             "avgPosition":  12.6,
+                                             "avgPosition":  11.6,
                                              "topQuery":  "cosmic opera",
                                              "pages":  [
                                                            {
@@ -1109,8 +1109,8 @@
                                                                "issues":  [
 
                                                                           ],
-                                                               "title":  "COSMOS the OPERA — A Cosmic Trance Opera in Space \u0026amp; Sound",
-                                                               "desc":  "Experience COSMOS the OPERA — a trance opera where the Sun, Twin, Light and Universe sing across space and time. Watch, listen, and explore the cosmos."
+                                                               "title":  "COSMOS the OPERA — A Cosmic Opera of Trance, Space \u0026amp; Sound",
+                                                               "desc":  "COSMOS the OPERA is a cosmic opera in trance music: the Sun, Twin, Light and Universe sing across space and time. Watch, listen and explore the cosmos."
                                                            },
                                                            {
                                                                "file":  "lyrics.html",
@@ -1455,7 +1455,7 @@
                                                                "desc":  "COSMOS the OPERA - The complete prose poetry, presented as word art. Original words by Tom Sans, 2002-2026."
                                                            }
                                                        ],
-                                             "auditDate":  "2026-11-28"
+                                             "auditDate":  "2026-12-05"
                                          },
                   "erpise.com":  {
                                      "name":  "ERPise",
@@ -1464,9 +1464,9 @@
                                      "pageCount":  3,
                                      "indexed":  1,
                                      "clicks":  0,
-                                     "impressions":  6,
-                                     "avgPosition":  26.2,
-                                     "topQuery":  "erpise",
+                                     "impressions":  13,
+                                     "avgPosition":  31.3,
+                                     "topQuery":  "education erp consulting",
                                      "pages":  [
                                                    {
                                                        "file":  "index-consulting.html",
@@ -1513,11 +1513,11 @@
                                                        "issues":  [
 
                                                                   ],
-                                                       "title":  "Continuing Ed ERP Systems \u0026 SIS Consulting | ERPise",
-                                                       "desc":  "ERP consulting for continuing education and higher ed — Banner, Jenzabar, SIS, SQL reporting, and IPEDS compliance. Modernize your student data systems."
+                                                       "title":  "ERPise — ERP \u0026 SIS Consulting for Continuing \u0026 Higher Ed",
+                                                       "desc":  "ERPise is ERP and SIS consulting for continuing education and higher ed: Banner, Jenzabar, SQL reporting and IPEDS compliance. Modernize your data."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-28"
+                                     "auditDate":  "2026-12-05"
                                  },
                   "erpize.com":  {
                                      "name":  "ERPize",
@@ -1526,9 +1526,9 @@
                                      "pageCount":  6,
                                      "indexed":  4,
                                      "clicks":  0,
-                                     "impressions":  44,
-                                     "avgPosition":  45.9,
-                                     "topQuery":  "best education erp suites for mid-size colleges managing 3000-plus students without legacy system chaos",
+                                     "impressions":  14,
+                                     "avgPosition":  21,
+                                     "topQuery":  "alternatieven voor oracle peoplesoft voor universiteit — moderne cloud-erp",
                                      "pages":  [
                                                    {
                                                        "file":  "audit-entity-mapping.html",
@@ -1603,7 +1603,7 @@
                                                        "desc":  "Write for ERPize — pitch or submit an article about ERP, SIS, SQL, compliance, automation, or higher education technology. Get published and build your professional profile."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-28"
+                                     "auditDate":  "2026-12-05"
                                  },
                   "furnishthings.com":  {
                                             "name":  "FurnishThings",
@@ -1612,8 +1612,8 @@
                                             "pageCount":  6,
                                             "indexed":  2,
                                             "clicks":  0,
-                                            "impressions":  2,
-                                            "avgPosition":  14,
+                                            "impressions":  3,
+                                            "avgPosition":  11.7,
                                             "topQuery":  "furnishing",
                                             "pages":  [
                                                           {
@@ -1681,17 +1681,17 @@
                                                               "desc":  "Plan your life in phases. Modular, foldable furniture designed to ship flat and grow with you from dorm to first home. Not just a store — a system."
                                                           }
                                                       ],
-                                            "auditDate":  "2026-11-28"
+                                            "auditDate":  "2026-12-05"
                                         },
                   "gameatica.com":  {
                                         "name":  "Gameatica",
                                         "domain":  "gameatica.com",
                                         "totalScore":  202,
                                         "pageCount":  52,
-                                        "indexed":  19,
+                                        "indexed":  18,
                                         "clicks":  1,
-                                        "impressions":  64,
-                                        "avgPosition":  25.3,
+                                        "impressions":  72,
+                                        "avgPosition":  23.5,
                                         "topQuery":  "best browser games",
                                         "pages":  [
                                                       {
@@ -2670,17 +2670,17 @@
                                                           "desc":  "Word Roots teaches the Latin and Greek building blocks that make up a huge proportion of academic English vocabulary. When you know that bio means life, graph means write, and logy means the study of - you can decode biology, biography, bibliography, and dozens of other words instantly. A root is shown on screen. Select its correct meaning then identify a word that uses it. Progress through increasingly rare roots as your score builds. Some rounds reverse the challenge, showing a definition and asking you to identify the root. Vocabulary researchers estimate that learning 20 to 30 key Latin and Greek roots can help you decode over 10,000 English words. This game targets the highest-frequency roots found in SAT and GRE vocabulary lists, academic textbooks, and professional writing."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-28"
+                                        "auditDate":  "2026-12-05"
                                     },
                   "inthisworld.com":  {
                                           "name":  "InThisWorld",
                                           "domain":  "inthisworld.com",
-                                          "totalScore":  181,
-                                          "pageCount":  35,
-                                          "indexed":  6,
-                                          "clicks":  27,
-                                          "impressions":  174,
-                                          "avgPosition":  5,
+                                          "totalScore":  184,
+                                          "pageCount":  39,
+                                          "indexed":  5,
+                                          "clicks":  50,
+                                          "impressions":  248,
+                                          "avgPosition":  8.4,
                                           "topQuery":  "inthisworld",
                                           "pages":  [
                                                         {
@@ -3048,7 +3048,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~108 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~117 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3077,7 +3077,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~106 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~115 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3106,7 +3106,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~201 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~210 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3135,7 +3135,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~107 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~116 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3154,18 +3154,8 @@
                                                         {
                                                             "file":  "avatars.html",
                                                             "url":  "https://inthisworld.com/studio/avatars.html",
-                                                            "score":  7,
+                                                            "score":  2,
                                                             "issues":  [
-                                                                           {
-                                                                               "code":  "NO_OG_IMAGE",
-                                                                               "sev":  2,
-                                                                               "msg":  "Missing og:image meta tag"
-                                                                           },
-                                                                           {
-                                                                               "code":  "THIN_CONTENT",
-                                                                               "sev":  3,
-                                                                               "msg":  "Thin content: ~117 words (min 300 for indexing)"
-                                                                           },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
                                                                                "sev":  1,
@@ -3198,7 +3188,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~95 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~104 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3227,7 +3217,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~106 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~115 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3256,7 +3246,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~133 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~142 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3285,7 +3275,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~229 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~238 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3326,19 +3316,86 @@
                                                             "desc":  "Design prim buildings, floor plans, furniture, vehicles, avatars and terrain in the browser, then build them in Second Life, OSgrid, Kitely and other grids."
                                                         },
                                                         {
+                                                            "file":  "media.html",
+                                                            "url":  "https://inthisworld.com/studio/media.html",
+                                                            "score":  4,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "LOW_CONTENT",
+                                                                               "sev":  2,
+                                                                               "msg":  "Low word count: ~210 words (recommend 300+)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Media: InThisWorld Studio in the press | InThisWorld",
+                                                            "desc":  "Press coverage of the InThisWorld Studio, plus pictures and facts for writers covering Second Life and OpenSim building tools."
+                                                        },
+                                                        {
+                                                            "file":  "participate.html",
+                                                            "url":  "https://inthisworld.com/studio/participate.html",
+                                                            "score":  4,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "LOW_CONTENT",
+                                                                               "sev":  2,
+                                                                               "msg":  "Low word count: ~263 words (recommend 300+)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Participate: Vote on the InThisWorld Studio | InThisWorld",
+                                                            "desc":  "Vote on what the InThisWorld Studio builds next and how it works, send a design idea, or offer an OpenSim region for testing."
+                                                        },
+                                                        {
+                                                            "file":  "primseum2.html",
+                                                            "url":  "https://inthisworld.com/studio/primseum2.html",
+                                                            "score":  3,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "LONG_TITLE",
+                                                                               "sev":  1,
+                                                                               "msg":  "Title too long (67 chars, max 65)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Primseum2: a furnished generated house in Second Life | InThisWorld",
+                                                            "desc":  "Our split-level furnished home at Ulrichs in Second Life, made with the InThisWorld studios: three floors, 368 pieces, holiday decor by date."
+                                                        },
+                                                        {
                                                             "file":  "projects.html",
                                                             "url":  "https://inthisworld.com/studio/projects.html",
-                                                            "score":  7,
+                                                            "score":  4,
                                                             "issues":  [
                                                                            {
                                                                                "code":  "NO_OG_IMAGE",
                                                                                "sev":  2,
                                                                                "msg":  "Missing og:image meta tag"
-                                                                           },
-                                                                           {
-                                                                               "code":  "THIN_CONTENT",
-                                                                               "sev":  3,
-                                                                               "msg":  "Thin content: ~107 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3357,17 +3414,12 @@
                                                         {
                                                             "file":  "structures.html",
                                                             "url":  "https://inthisworld.com/studio/structures.html",
-                                                            "score":  7,
+                                                            "score":  4,
                                                             "issues":  [
                                                                            {
-                                                                               "code":  "NO_OG_IMAGE",
+                                                                               "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Missing og:image meta tag"
-                                                                           },
-                                                                           {
-                                                                               "code":  "THIN_CONTENT",
-                                                                               "sev":  3,
-                                                                               "msg":  "Thin content: ~149 words (min 300 for indexing)"
+                                                                               "msg":  "Low word count: ~291 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3396,7 +3448,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~106 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~115 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3425,7 +3477,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~94 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~103 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3478,7 +3530,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~137 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~149 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3493,20 +3545,44 @@
                                                                        ],
                                                             "title":  "Morphing Prim Vehicles for Second Life \u0026amp; OpenSim",
                                                             "desc":  "The Wedge Runner: one prim vehicle that becomes car, boat, foil, sub, plane and space jet, plus car lifts, a camera HUD and a car studio to test it."
+                                                        },
+                                                        {
+                                                            "file":  "wedge-runner.html",
+                                                            "url":  "https://inthisworld.com/studio/wedge-runner.html",
+                                                            "score":  3,
+                                                            "issues":  [
+                                                                           {
+                                                                               "code":  "LONG_TITLE",
+                                                                               "sev":  1,
+                                                                               "msg":  "Title too long (67 chars, max 65)"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_SCHEMA",
+                                                                               "sev":  1,
+                                                                               "msg":  "No JSON-LD schema markup"
+                                                                           },
+                                                                           {
+                                                                               "code":  "NO_GA4",
+                                                                               "sev":  1,
+                                                                               "msg":  "Missing Google Analytics tag"
+                                                                           }
+                                                                       ],
+                                                            "title":  "Wedge Runner: a morphing prim vehicle for Second Life | InThisWorld",
+                                                            "desc":  "One prim vehicle that changes into a car, boat, hydrofoil, sub, hover car, plane and space jet, made with the InThisWorld Vehicles studio."
                                                         }
                                                     ],
-                                          "auditDate":  "2026-11-28"
+                                          "auditDate":  "2026-12-05"
                                       },
                   "redomy.com":  {
                                      "name":  "Redomy",
                                      "domain":  "redomy.com",
                                      "totalScore":  64,
                                      "pageCount":  15,
-                                     "indexed":  5,
+                                     "indexed":  4,
                                      "clicks":  0,
-                                     "impressions":  2,
-                                     "avgPosition":  57.5,
-                                     "topQuery":  "room renovation",
+                                     "impressions":  4,
+                                     "avgPosition":  8,
+                                     "topQuery":  "redomybk",
                                      "pages":  [
                                                    {
                                                        "file":  "ai-room-builder.html",
@@ -3805,7 +3881,7 @@
                                                        "desc":  "Walk through a 3D living room and get renovation tips for sofa, fireplace, TV wall, lighting and more. Plan your living room remodel with Redomy."
                                                    }
                                                ],
-                                     "auditDate":  "2026-11-28"
+                                     "auditDate":  "2026-12-05"
                                  },
                   "uptownit.com":  {
                                        "name":  "UptownIT",
@@ -3814,9 +3890,9 @@
                                        "pageCount":  2,
                                        "indexed":  2,
                                        "clicks":  0,
-                                       "impressions":  2,
-                                       "avgPosition":  13.5,
-                                       "topQuery":  "i built an app using claude code and want to share it publicly — what\u0027s the fastest way to deploy it with a custom domain?",
+                                       "impressions":  8,
+                                       "avgPosition":  22.3,
+                                       "topQuery":  "business it solutions uptown",
                                        "pages":  [
                                                      {
                                                          "file":  "index.html",
@@ -3847,7 +3923,7 @@
                                                          "desc":  "Add AI-powered web publishing to your managed IT service catalog. Deploy for clients using Windows infrastructure — Task Scheduler, PowerShell, GitHub. A new billable managed service for MSPs and IT departments."
                                                      }
                                                  ],
-                                       "auditDate":  "2026-11-28"
+                                       "auditDate":  "2026-12-05"
                                    },
                   "videobate.com":  {
                                         "name":  "VideoBate",
@@ -3855,10 +3931,10 @@
                                         "totalScore":  11,
                                         "pageCount":  7,
                                         "indexed":  5,
-                                        "clicks":  0,
-                                        "impressions":  19,
-                                        "avgPosition":  34.8,
-                                        "topQuery":  "nirvana fallacy",
+                                        "clicks":  1,
+                                        "impressions":  23,
+                                        "avgPosition":  42.6,
+                                        "topQuery":  "videobate",
                                         "pages":  [
                                                       {
                                                           "file":  "compare.html",
@@ -3947,7 +4023,7 @@
                                                           "desc":  "reset-password - VideoBate is a live video debate platform. Host and participate in structured video debates, discussions, and argumentat"
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-28"
+                                        "auditDate":  "2026-12-05"
                                     },
                   "voicestry.com":  {
                                         "name":  "VoiceStry",
@@ -3955,9 +4031,9 @@
                                         "totalScore":  16,
                                         "pageCount":  16,
                                         "indexed":  16,
-                                        "clicks":  8,
-                                        "impressions":  57,
-                                        "avgPosition":  16.3,
+                                        "clicks":  15,
+                                        "impressions":  219,
+                                        "avgPosition":  9.8,
                                         "topQuery":  "voice resonance analyzer",
                                         "pages":  [
                                                       {
@@ -4185,7 +4261,7 @@
                                                           "desc":  "The world\u0027s first Vocal Resonance Notation system — 75+ symbols across 8 notation systems for encoding vocal resonance, phonation, breath, formants, vibrato, and timbral color."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-11-28"
+                                        "auditDate":  "2026-12-05"
                                     }
               }
 }
