@@ -17,8 +17,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>AIUNITES Notation &mdash; Uniting the World's Separate Notations, with AI</title>
-  <meta name="description" content="AIUNITES Notation is one plain-text language for what people and things are doing: body, face, voice, vehicles, buildings. Middleware like MIDI, readable by AI.">
-  <meta name="keywords" content="AIUNITES Notation, movement notation, MNN, FNN, VRN, VNN, VMN, BEN, ENS, HMN, VWN, middleware, MIDI for movement, avatar animation, Second Life, OpenSim, glTF, OpenUSD, BVH, FACS, AI converters">
+  <meta name="description" content="One plain-text language for how bodies, faces, voices and things move. Joins clinical, motion-capture, FACS, voice and 3D formats; 72-99.8% smaller than JSON or mocap.">
+  <meta name="keywords" content="AIUNITES Notation, movement notation, HMN-MNN, FNN, VRN, VNN, VMN, BEN, ENS, HMN, VWN, middleware, MIDI for movement, joint angles, ISB, range of motion, FACS, BVH, VRM, motion capture, voice science, source-filter, avatar animation, glTF, OpenUSD">
   <meta name="author" content="AIUNITES LLC">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aiunites.com/notation.html">
@@ -26,14 +26,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aiunites.com/notation.html">
   <meta property="og:title" content="AIUNITES Notation &mdash; Uniting the World's Separate Notations, with AI">
-  <meta property="og:description" content="One plain-text language for what people and things are doing. Body, face, voice, vehicles, buildings. Few people see it; every tool speaks it.">
+  <meta property="og:description" content="One plain-text language for how bodies, faces, voices and things move. One short line both people and AI can read.">
   <meta property="og:site_name" content="AIUNITES">
   <meta property="og:image" content="https://aiunites.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AIUNITES Notation &mdash; Uniting the World's Separate Notations, with AI">
-  <meta name="twitter:description" content="One plain-text language for what people and things are doing. Middleware like MIDI, readable by AI.">
+  <meta name="twitter:description" content="One plain-text language for how bodies, faces, voices and things move. One short line both people and AI can read.">
   <meta name="twitter:image" content="https://aiunites.com/images/og-image.png">
 
   <script type="application/ld+json">
@@ -42,7 +42,7 @@
     "@type": "WebPage",
     "name": "AIUNITES Notation",
     "url": "https://aiunites.com/notation.html",
-    "description": "One plain-text language for what people and things are doing: body, face, voice, vehicles, buildings.",
+    "description": "One plain-text language for how bodies, faces, voices and things move.",
     "publisher": { "@type": "Organization", "name": "AIUNITES LLC", "url": "https://aiunites.com/" }
   }
   </script>
@@ -55,11 +55,11 @@
 
   <style>
     .an-page { padding-top: calc(var(--webring-height) + 6rem); padding-bottom: 4rem; }
-    .an-hero { text-align: center; max-width: 860px; margin: 0 auto 3.5rem; }
+    .an-hero { text-align: center; max-width: 900px; margin: 0 auto 3rem; }
     .an-eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
-    .an-hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); font-weight: 800; line-height: 1.1; margin-bottom: 1.25rem; }
-    .an-tagline { font-size: clamp(1.1rem, 2.6vw, 1.4rem); font-weight: 600; color: var(--white); margin-bottom: 1.25rem; }
+    .an-hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.15; margin-bottom: 1.25rem; }
     .an-lead { color: var(--gray-light); font-size: 1.05rem; line-height: 1.75; }
+    .an-lead strong { color: var(--white); white-space: nowrap; }
     .an-actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin-top: 2rem; }
     .an-btn { display: inline-block; padding: .75rem 1.4rem; border-radius: var(--radius-sm); font-weight: 600; font-size: .95rem; text-decoration: none; transition: var(--transition); }
     .an-btn-primary { background: var(--gradient); color: var(--white); }
@@ -67,9 +67,23 @@
     .an-btn-outline { border: 1px solid rgba(99,102,241,.5); color: var(--white); }
     .an-btn-outline:hover { background: rgba(99,102,241,.12); }
 
+    .an-callout { max-width: 820px; margin: 1.75rem auto 0; padding: 1rem 1.25rem; border-left: 3px solid var(--accent); background: rgba(6,182,212,.07); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; text-align: left; color: var(--gray-light); font-size: .98rem; line-height: 1.65; }
+    .an-callout strong { color: var(--white); }
+
     .an-section { margin: 0 auto 3.5rem; max-width: 1100px; }
     .an-section h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); font-weight: 700; margin-bottom: .75rem; }
+    .an-section h3.an-sub { font-size: 1.1rem; margin: 1.75rem 0 .75rem; }
     .an-section > p { color: var(--gray-light); line-height: 1.75; max-width: 820px; margin-bottom: 1.25rem; }
+    .an-section > p strong { color: var(--white); }
+    .an-section code { font-family: 'JetBrains Mono', monospace; font-size: .85em; color: #c4b5fd; }
+
+    .an-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+    .an-field { background: var(--dark-light); border: 1px solid rgba(99,102,241,.2); border-radius: var(--radius-md); padding: 1rem 1.15rem; }
+    .an-field h3 { font-size: .98rem; margin-bottom: .35rem; }
+    .an-field p { color: var(--gray-light); font-size: .88rem; line-height: 1.55; margin: 0; }
+    .an-field .an-tag { font-family: 'JetBrains Mono', monospace; font-size: .75rem; color: #a78bfa; margin-left: .35rem; font-weight: 600; }
+    .an-today { margin-top: 1.25rem; padding: .9rem 1.15rem; border: 1px solid rgba(16,185,129,.35); background: rgba(16,185,129,.07); border-radius: var(--radius-md); color: var(--gray-light); font-size: .93rem; line-height: 1.6; }
+    .an-today strong { color: #34d399; }
 
     .an-sample { font-family: 'JetBrains Mono', monospace; font-size: .88rem; background: var(--dark-light); border: 1px solid rgba(99,102,241,.25); border-radius: var(--radius-md); padding: 1rem 1.25rem; color: #c4b5fd; overflow-x: auto; white-space: pre; line-height: 1.7; }
     .an-sample .c { color: var(--gray); }
@@ -88,20 +102,25 @@
     .an-status { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: .2rem .5rem; border-radius: 999px; white-space: nowrap; }
     .an-pub { background: rgba(16,185,129,.15); color: #34d399; }
     .an-draft { background: rgba(245,158,11,.15); color: #fbbf24; }
+    .an-model { background: rgba(139,92,246,.18); color: #c4b5fd; }
     .an-next { background: rgba(148,163,184,.15); color: #cbd5e1; }
     .an-legend { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .82rem; color: var(--gray-light); margin-top: 1rem; }
 
     .an-grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .an-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
     .an-card { background: var(--dark-light); border: 1px solid rgba(99,102,241,.2); border-radius: var(--radius-md); padding: 1.25rem; }
     .an-card h3 { font-size: 1rem; margin-bottom: .5rem; }
     .an-card p { color: var(--gray-light); font-size: .9rem; line-height: 1.65; }
+    .an-card p + p { margin-top: .6rem; }
     .an-card a { color: var(--primary); text-decoration: none; font-size: .88rem; font-weight: 600; }
     .an-card a:hover { text-decoration: underline; }
 
     .an-compare { width: 100%; border-collapse: collapse; font-size: .92rem; }
     .an-compare th, .an-compare td { text-align: left; padding: .7rem .8rem; border-bottom: 1px solid rgba(255,255,255,.07); vertical-align: top; }
     .an-compare th { color: var(--gray-light); font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
+    .an-compare td { color: var(--gray-light); }
     .an-compare td:first-child { color: var(--white); font-weight: 600; white-space: nowrap; }
+    .an-prior td:first-child { white-space: normal; min-width: 9rem; }
     .an-table-wrap { overflow-x: auto; background: var(--dark-light); border: 1px solid rgba(99,102,241,.2); border-radius: var(--radius-md); }
 
     .an-badge { display: inline-flex; align-items: center; gap: .5rem; padding: .45rem .9rem; border-radius: 999px; border: 1px solid rgba(139,92,246,.6); background: rgba(139,92,246,.12); color: #ddd6fe; font-size: .85rem; font-weight: 600; text-decoration: none; }
@@ -117,6 +136,7 @@
     @media (max-width: 600px) {
       .an-spec { flex-wrap: wrap; }
       .an-status { order: 3; margin-left: 3.95rem; }
+      .an-fields, .an-grid2 { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -171,14 +191,46 @@
 
     <!-- Hero -->
     <section class="an-hero">
-      <div class="an-eyebrow">The AIUNITES open standard</div>
-      <h1><span class="gradient-text">AIUNITES Notation</span></h1>
-      <p class="an-tagline">Uniting the world's separate notations, with AI.</p>
-      <p class="an-lead">Physical therapy, motion capture, game animation, singing, Second Life, vehicles and buildings each describe what is happening in their own private language, and none of them can read the others. AIUNITES Notation is one plain-text language for what a person or an object is doing &mdash; moving, holding a pose, speaking, driving, opening a door &mdash; that people, programs and AI can all read and write.</p>
+      <div class="an-eyebrow">AIUNITES Notation &middot; Uniting the world's separate notations, with AI</div>
+      <h1>One plain-text language for how <span class="gradient-text">bodies, faces, voices and things move</span></h1>
+      <p class="an-lead">AIUNITES Notation joins notations that were never connected: clinical joint-angle records, motion-capture labs, facial coding (FACS), voice science, robotics, and 3D worlds. One short line both people and AI can read. It's <strong>72&ndash;84% smaller</strong> than the same data in JSON and <strong>96&ndash;99.8% smaller</strong> than motion-capture files. Each format needs one converter to the hub instead of one to every other format.</p>
+      <p class="an-callout"><strong>Less to read means less to compute.</strong> A movement that takes 46,000 characters as motion capture takes about 100 in AIUNITES Notation, so AI tools spend less time, money and energy on each request.</p>
       <div class="an-actions">
         <a href="notation-studio.html" class="an-btn an-btn-primary">Open the Notation Studio</a>
         <a href="#family" class="an-btn an-btn-outline">See the notation family</a>
       </div>
+    </section>
+
+    <!-- Where it applies -->
+    <section class="an-section" id="fields">
+      <h2>Where it applies</h2>
+      <div class="an-fields">
+        <div class="an-field">
+          <h3>Medicine and rehab <span class="an-tag">HMN-MNN</span></h3>
+          <p>Joint angles on ISB standards, range-of-motion checks, muscle activation, nerve levels.</p>
+        </div>
+        <div class="an-field">
+          <h3>Sports and fitness <span class="an-tag">HMN-MNN</span></h3>
+          <p>Lifts, form, compensations, gym logs.</p>
+        </div>
+        <div class="an-field">
+          <h3>Psychology and face research <span class="an-tag">FNN</span></h3>
+          <p>Facial muscle coding that converts to and from FACS.</p>
+        </div>
+        <div class="an-field">
+          <h3>Voice and singing <span class="an-tag">VRN</span></h3>
+          <p>Phonation, resonance and breath.</p>
+        </div>
+        <div class="an-field">
+          <h3>Robotics and motion capture <span class="an-tag">HMN-MNN</span></h3>
+          <p>Poses and movements to and from BVH files.</p>
+        </div>
+        <div class="an-field">
+          <h3>Virtual worlds, games and animation <span class="an-tag">VMN &middot; BEN &middot; ENS</span></h3>
+          <p>Avatars, vehicles, buildings, environments.</p>
+        </div>
+      </div>
+      <p class="an-today"><strong>Working today:</strong> converters for BVH motion capture, VRM avatars and FACS facial coding; a reference validator with 61 public test cases; live in the Body Creator and Structures studios.</p>
     </section>
 
     <!-- Sample -->
@@ -186,9 +238,18 @@
       <h2>One line, any tool</h2>
       <p>A single string carries the state of a scene. A person on a bench press, their face, and the room they are in all sit side by side in the same notation. The 3D geometry stays in the formats built for it, such as glTF and OpenUSD; AIUNITES Notation is the state layer that sits on top.</p>
       <div class="an-sample"><span class="c">// a person (HMN): body, face</span>
-@MOV(Push.H) @ACT(Pec.S:3, Dlt.A:1) @FNN(Brow.Lwr:2)
+@MOV(Push.H) @ACT(Pec.S:3, Dlt.A:1) @FNN(Corr:2)
 <span class="c">// a thing (VWN): vehicle, building, environment</span>
 @VMN(Car) @OBJ(Door:Locked) @ENS(Weather:Rain)</div>
+      <p style="margin-top:1rem">That scene is about 100 characters. The same scene written as JSON takes 359 characters minified and 617 formatted.</p>
+
+      <h3 class="an-sub">The precise layer: angles and timing</h3>
+      <p><code>@MOV</code> and <code>@ACT</code> are the short form. Underneath, joint angles are written in degrees on the ISB joint coordinate axes &mdash; the same axes clinicians use for goniometry &mdash; and a movement carries its timing and easing between poses.</p>
+      <div class="an-sample"><span class="c">// left shoulder: 25&deg; internal rotation, 90&deg; flexion, 10&deg; abduction</span>
+@JNT(L.Sh:IR=25,Flex=90,Abd=10)
+<span class="c">// an elbow curl: straight, bent to 130&deg; in 400 ms, back down in 600 ms</span>
+@JNT(L.El:Flex=0) ~400ms.ease-bio >> @JNT(L.El:Flex=130) ~600ms.ease-bio >> @JNT(L.El:Flex=0)</div>
+      <p style="margin-top:1rem">Angles are checked against each joint's normal range of motion: the validator flags a pose like <code>@JNT(L.El:Flex=200)</code> (an elbow bent 200&deg;), and the Studio flags impossible poses as you build them.</p>
     </section>
 
     <!-- Family -->
@@ -201,10 +262,10 @@
           <h3>HMN &mdash; Human Movement Notation</h3>
           <div class="an-fam-sub">People: what a body, a face or a voice is doing.</div>
 
-          <div class="an-spec"><div class="an-code">MNN</div><div class="an-spec-body"><strong>Muscular Neuro Notation</strong> <span>&mdash; body: muscles, nerves, joints, resistance.</span> <a href="spec.html">Spec</a></div><div class="an-status an-pub">Published</div></div>
-          <div class="an-spec"><div class="an-code">FNN</div><div class="an-spec-body"><strong>Facial Neuro Notation</strong> <span>&mdash; face: 31 muscles, expressions, FACS mapping.</span> <a href="notation-studio.html">Try it in the Studio</a></div><div class="an-status an-pub">Published</div></div>
-          <div class="an-spec"><div class="an-code">VRN</div><div class="an-spec-body"><strong>Voice Resonance Notation</strong> <span>&mdash; voice: resonance, breath, register.</span> <a href="https://aiunites.github.io/voicestry-site/vrn-method.html">VoiceStry</a></div><div class="an-status an-pub">Published</div></div>
-          <div class="an-spec"><div class="an-code">VNN</div><div class="an-spec-body"><strong>Voice Neural Notation</strong> <span>&mdash; the nerves and brain regions behind each sound.</span> <a href="https://aiunites.github.io/voicestry-site/ai-neuro.html">Preview</a></div><div class="an-status an-draft">Draft</div></div>
+          <div class="an-spec"><div class="an-code">HMN-MNN</div><div class="an-spec-body"><strong>Muscular Neuro Notation</strong> <span>&mdash; body: muscles, nerves, joint angles, resistance.</span> <a href="spec.html">Spec</a></div><div class="an-status an-pub">Published</div></div>
+          <div class="an-spec"><div class="an-code">FNN</div><div class="an-spec-body"><strong>Facial Neuro Notation</strong> <span>&mdash; face: 31 primary facial muscles in five regions (43 counting left and right sides separately), expressions, conversion to and from FACS.</span> <a href="notation-studio.html">Try it in the Studio</a></div><div class="an-status an-pub">Published</div></div>
+          <div class="an-spec"><div class="an-code">VRN</div><div class="an-spec-body"><strong>Voice Resonance Notation</strong> <span>&mdash; voice as source, filter and drive: vocal folds, vocal tract, breath. Measurable from a recording.</span> <a href="#voice">More</a></div><div class="an-status an-pub">Published</div></div>
+          <div class="an-spec"><div class="an-code">VNN</div><div class="an-spec-body"><strong>Voice Neural Notation</strong> <span>&mdash; an anatomical teaching model of the nerves and muscles involved in each sound. A model, not a measurement.</span> <a href="https://aiunites.github.io/voicestry-site/ai-neuro.html">Preview</a></div><div class="an-status an-model">Model &middot; Draft</div></div>
           <div class="an-spec"><div class="an-code">GNN</div><div class="an-spec-body"><strong>Gait Neuro Notation</strong> <span>&mdash; walking and running: step cycle, cadence, asymmetry.</span></div><div class="an-status an-next">Next</div></div>
           <div class="an-spec"><div class="an-code">HNN</div><div class="an-spec-body"><strong>Hand Neuro Notation</strong> <span>&mdash; fingers: 27 bones, fine motor, signing.</span></div><div class="an-status an-next">Next</div></div>
           <div class="an-spec"><div class="an-code">BNN</div><div class="an-spec-body"><strong>Breath Notation</strong> <span>&mdash; diaphragm, breath phase and volume.</span></div><div class="an-status an-next">Next</div></div>
@@ -214,18 +275,32 @@
           <h3>VWN &mdash; Virtual World Notation</h3>
           <div class="an-fam-sub">Things: what a vehicle, building, object or place is doing.</div>
 
-          <div class="an-spec"><div class="an-code">VMN</div><div class="an-spec-body"><strong>Vehicle Motion Notation</strong> <span>&mdash; cars, boats, aircraft, subs, spacecraft; with a Second Life (LSL) bridge.</span> <a href="https://aiunites.github.io/inthisworld-site/umm.html">Examples</a></div><div class="an-status an-pub">Published</div></div>
-          <div class="an-spec"><div class="an-code">BEN</div><div class="an-spec-body"><strong>Building &amp; Environment Notation</strong> <span>&mdash; structures, doors, locks, lights, physics.</span> <a href="notation-studio.html">Try it in the Studio</a></div><div class="an-status an-pub">Published</div></div>
-          <div class="an-spec"><div class="an-code">ENS</div><div class="an-spec-body"><strong>Environment State Notation</strong> <span>&mdash; sky, sun, weather, wind, time of day.</span> <a href="notation-studio.html">Try it in the Studio</a></div><div class="an-status an-pub">Published</div></div>
+          <div class="an-spec"><div class="an-code">VMN</div><div class="an-spec-body"><strong>Vehicle Motion Notation</strong> <span>&mdash; cars, boats, aircraft, subs, spacecraft; with a Second Life (LSL) bridge.</span> <a href="https://aiunites.github.io/inthisworld-site/umm.html">Examples</a></div><div class="an-status an-draft">Draft</div></div>
+          <div class="an-spec"><div class="an-code">BEN</div><div class="an-spec-body"><strong>Building &amp; Environment Notation</strong> <span>&mdash; structures, doors, locks, lights, physics.</span> <a href="notation-studio.html">Try it in the Studio</a></div><div class="an-status an-draft">Draft</div></div>
+          <div class="an-spec"><div class="an-code">ENS</div><div class="an-spec-body"><strong>Environment State Notation</strong> <span>&mdash; sky, sun, weather, wind, time of day.</span> <a href="notation-studio.html">Try it in the Studio</a></div><div class="an-status an-draft">Draft</div></div>
           <div class="an-spec"><div class="an-code">OBJ</div><div class="an-spec-body"><strong>Object definitions</strong> <span>&mdash; a whole object and its named parts, portable between Second Life, OpenSim and other grids.</span> <a href="https://aiunites.github.io/inthisworld-site/avatar-notation.html">InThisWorld</a></div><div class="an-status an-draft">Draft</div></div>
         </div>
       </div>
 
       <div class="an-legend">
-        <span><span class="an-status an-pub">Published</span> spec written and usable</span>
-        <span><span class="an-status an-draft">Draft</span> being written and tested</span>
+        <span><span class="an-status an-pub">Published</span> spec published and usable</span>
+        <span><span class="an-status an-draft">Draft</span> spec written, being tested before publication</span>
+        <span><span class="an-status an-model">Model</span> a teaching model, not a measurement</span>
         <span><span class="an-status an-next">Next</span> next in line</span>
       </div>
+    </section>
+
+    <!-- Voice -->
+    <section class="an-section" id="voice">
+      <h2>Voice: source, filter and drive</h2>
+      <p>VRN is built on the <strong>source-filter model</strong> of voice production (Fant; Titze), with breath as the third layer: the <strong>source</strong> is what the vocal folds are doing, the <strong>filter</strong> is how the throat, tongue, jaw and lips shape the sound, and the <strong>drive</strong> is the breath that powers it.</p>
+      <div class="an-sample"><span class="c">// classical soprano high C: source, filter, drive</span>
+@VF(modal) @Hz(1047) @Reg(head) @Squil
+@Lx(low) @SP(raised) @Tg(high.back) @Jw(50) @Lp(0.4) @Zy
+@F(1:1000,2:3200,3:3400)
+@BP(85) @D(:3) @App</div>
+      <p style="margin-top:1rem">The source and filter values can be measured from a recording: pitch (<code>@Hz</code>), vibrato rate and extent (<code>@Vib</code>), formants (<code>@F</code>), and breathiness through standard acoustic measures such as the harmonics-to-noise ratio (HNR) and cepstral peak prominence (CPP).</p>
+      <p><strong>VNN is different.</strong> It is an anatomical, educational model of which nerves and muscles are involved in a sound in principle &mdash; useful for teaching and for linking a sound to its anatomy. It does not claim to measure nerve activity: that takes needle EMG or brain imaging.</p>
     </section>
 
     <!-- Objects and parts -->
@@ -259,22 +334,57 @@
       <a class="an-badge" href="notation.html">&#9670; speaks <b>AIUNITES Notation</b></a>
     </section>
 
-    <!-- Why AI -->
-    <section class="an-section">
-      <h2>Why AI</h2>
-      <p>Uniting all these notations has always been too big a job to do by hand: every pair of formats needs its own converter, and every converter needs someone who knows both sides. Two things change that.</p>
-      <div class="an-grid3">
+    <!-- Prior art -->
+    <section class="an-section" id="prior-art">
+      <h2>What already exists</h2>
+      <p>Many good notations already cover one piece each. AIUNITES Notation does not replace them; it gives them a shared plain-text hub. Here is how it relates to each.</p>
+
+      <h3 class="an-sub">Movement, face, bodies and things</h3>
+      <div class="an-table-wrap">
+        <table class="an-compare an-prior">
+          <thead><tr><th>Standard</th><th>What it covers</th><th>How AIUNITES Notation relates</th></tr></thead>
+          <tbody>
+            <tr><td>BML / FML</td><td>XML markup for virtual agents: gestures, gaze, speech timing (BML) and intent (FML). The closest academic match.</td><td>Similar goal for agents; adds muscle, nerve and joint-angle detail, vehicles and objects, in one plain-text line.</td></tr>
+            <tr><td>Labanotation, Benesh</td><td>Graphical scores for dance and movement.</td><td>Covers similar ground as machine-readable text instead of drawn symbols.</td></tr>
+            <tr><td>FACS</td><td>Facial Action Coding System: observers code facial action units.</td><td>FNN names the muscles themselves and converts to and from FACS action units.</td></tr>
+            <tr><td>ISB joint coordinate standards</td><td>Agreed axes and sign conventions for joint angles.</td><td>HMN-MNN joint angles (<code>@JNT</code>) use the ISB axes.</td></tr>
+            <tr><td>HL7 FHIR, SNOMED CT</td><td>Exchanging clinical records; clinical terms and codes.</td><td>A notation string can travel inside a clinical record; SNOMED names conditions, the notation describes the movement.</td></tr>
+            <tr><td>BVH</td><td>Motion-capture files: a skeleton and per-frame joint rotations.</td><td>Converts both ways; a second of movement shrinks from about 46,000 characters to about 100.</td></tr>
+            <tr><td>VRM / VRMA, glTF, OpenUSD</td><td>Avatars, animations, 3D scenes and their geometry.</td><td>Geometry stays there; the notation is the state layer on top. Converts to and from VRM animation.</td></tr>
+            <tr><td>DIS / HLA</td><td>Simulation standards for sharing vehicle and entity state in training simulators.</td><td>VMN is a lighter, readable text form of vehicle state for games and virtual worlds.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="an-sub">Voice</h3>
+      <div class="an-table-wrap">
+        <table class="an-compare an-prior">
+          <thead><tr><th>Standard</th><th>What it covers</th><th>How AIUNITES Notation relates</th></tr></thead>
+          <tbody>
+            <tr><td>IPA, X-SAMPA</td><td>Which speech sounds are made.</td><td>VRN describes how the voice makes them: folds, tract shape, breath.</td></tr>
+            <tr><td>ToBI</td><td>Intonation and prosody in speech.</td><td>Complements it; VRN adds pitch, vibrato and formants as numbers.</td></tr>
+            <tr><td>SSML</td><td>Markup that tells speech synthesizers what to say and how.</td><td>VRN can describe voice quality that SSML does not carry.</td></tr>
+            <tr><td>MusicXML</td><td>Sheet music: notes, rhythm, lyrics.</td><td>Carries the score; VRN carries how each note is sung.</td></tr>
+            <tr><td>Estill Voice Training</td><td>A teaching system for vocal technique.</td><td>VRN describes similar physiology in its own neutral terms; it does not copy that system.</td></tr>
+            <tr><td>GRBAS, CAPE-V</td><td>Clinical ratings of voice quality by a listener.</td><td>Ratings by ear; VRN records the measurable settings behind the sound.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Why now? Why AI? -->
+    <section class="an-section" id="why-ai">
+      <h2>Why now? Why AI?</h2>
+      <p>Laban, Benesh, BVH, FACS and dozens of clinical and 3D formats each solved one piece. Nobody joined them, because every pair of formats needed its own hand-built translator: 10 formats means 45 translators. AI changes that. With one plain-text hub, each format needs one bridge, and AI helps write and maintain the bridges. AI can also turn plain speech (&ldquo;a heavy bench press with a furrowed brow&rdquo;) into notation a machine can run.</p>
+      <div class="an-grid2">
         <div class="an-card">
-          <h3>Plain text AI can read and write</h3>
-          <p>Each string is short, human-readable text. An AI model can read a scene, explain it, or write a new one from a sentence, with no binary format in the way.</p>
+          <h3>What AI does</h3>
+          <p>The fuzzy work: reading natural language, video and messy logs, and drafting converters.</p>
         </div>
         <div class="an-card">
-          <h3>AI-built converters</h3>
-          <p>AI helps write and test the bridges between the separate formats: BVH motion capture, Second Life animations, VRM and glTF avatars, FACS face coding and the LSL vehicle settings.</p>
-        </div>
-        <div class="an-card">
-          <h3>One hub instead of many pairs</h3>
-          <p>Each format only needs one bridge, to AIUNITES Notation, instead of one bridge to every other format. That is what makes the job small enough to finish.</p>
+          <h3>What AI doesn't do</h3>
+          <p>Plain, deterministic code does the rest. The published converters, range-of-motion checks and validator give the same output for the same string every time, with no guessing. A notation string means the same thing on every platform, whoever or whatever wrote it.</p>
+          <p>The converters working today (HMN-MNN to and from BVH, HMN-MNN to and from VRM, FNN to and from FACS) contain no AI: they are ordinary code with round-trip tests. The reference validator is the same, checked against its 61 public conformance test cases.</p>
         </div>
       </div>
     </section>
@@ -295,8 +405,8 @@
         </div>
         <div class="an-card">
           <h3>Specifications</h3>
-          <p>The full HMN specification, plus the MNN, VRN and VNN reference.</p>
-          <a href="hmn-spec.html">HMN spec &rarr;</a> &nbsp; <a href="spec.html">MNN / VRN / VNN &rarr;</a>
+          <p>The full HMN specification, plus the HMN-MNN, VRN and VNN reference.</p>
+          <a href="hmn-spec.html">HMN spec &rarr;</a> &nbsp; <a href="spec.html">HMN-MNN / VRN / VNN &rarr;</a>
         </div>
         <div class="an-card">
           <h3>The Movement Babel Problem</h3>
@@ -305,7 +415,7 @@
         </div>
         <div class="an-card">
           <h3>Human Movement (HMN)</h3>
-          <p>The overview of the people family: MNN, VRN and VNN.</p>
+          <p>The overview of the people family: HMN-MNN, VRN and VNN.</p>
           <a href="movement.html">HMN overview &rarr;</a>
         </div>
         <div class="an-card">
@@ -320,7 +430,7 @@
 
   <footer class="notation-footer">
     <div class="container">
-      <p>&copy; 2026 AIUNITES LLC. AIUNITES Notation and its protocols are original works of AIUNITES LLC.</p>
+      <p>&copy; 2026 AIUNITES LLC. AIUNITES Notation and its protocols are original works of AIUNITES LLC. Other standards named on this page belong to their owners.</p>
       <p><a href="index.html">&larr; Home</a> &middot; <a href="network.html">Network</a> &middot; <a href="press.html">Articles</a> &middot; <a href="legal.html">Legal</a></p>
     </div>
   </footer>

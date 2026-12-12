@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -187,9 +187,9 @@
 
       <h2>HMN: A Proposal for Common Ground</h2>
 
-      <p>Human Movement Notation (HMN) is AIUNITES's attempt to build a notation family that satisfies these requirements. It consists of three related sub-notations: MNN (Muscular Neuro Notation) for body movement, VRN (Voice Resonance Notation) for vocal production, and VNN (Voice Neural Notation) for AI voice synthesis.</p>
+      <p>Human Movement Notation (HMN) is AIUNITES's attempt to build a notation family that satisfies these requirements. It consists of three related sub-notations: HMN-MNN (Muscular Neuro Notation) for body movement, VRN (Voice Resonance Notation) for vocal production, and VNN (Voice Neural Notation) for AI voice synthesis.</p>
 
-      <p>MNN specifically addresses the movement Babel problem by building a notation vocabulary that bridges the physiological detail of EMG and clinical assessment with the practical usability of a training log format, and the machine-parseability required for software implementations.</p>
+      <p>HMN-MNN specifically addresses the movement Babel problem by building a notation vocabulary that bridges the physiological detail of EMG and clinical assessment with the practical usability of a training log format, and the machine-parseability required for software implementations.</p>
 
       <p>The notation uses a bracket-based structure where different aspects of a movement can be specified independently. A complete record can include muscle activation levels, joint positions, resistance vectors, loading parameters, and compensation flags — or it can include only the elements that are known, with the rest simply omitted. The grammar is designed so that a parser can handle partial records without failing.</p>
 
@@ -207,15 +207,15 @@
 
       <p>Solving the Movement Babel Problem doesn't require every field to converge on a single way of working. Motion capture researchers will continue to use C3D for the precision it provides. Game animators will continue to use BVH and FBX. Clinical systems will continue to run on HL7 FHIR.</p>
 
-      <p>What a common notation enables is a translation layer — a format that any of these systems can write to and read from, without any of them needing to abandon their primary workflow. Movement data that exists in MNN format can be consumed by a rehabilitation platform, a fitness app, an AI coaching system, and a virtual world avatar platform, all without custom integration between each pair of systems.</p>
+      <p>What a common notation enables is a translation layer — a format that any of these systems can write to and read from, without any of them needing to abandon their primary workflow. Movement data that exists in HMN-MNN format can be consumed by a rehabilitation platform, a fitness app, an AI coaching system, and a virtual world avatar platform, all without custom integration between each pair of systems.</p>
 
       <p>The web didn't replace every document format. It created a common layer that connected them. A movement notation standard has the potential to do the same thing for the fragmented landscape of human movement data — not by forcing everyone to speak one language, but by giving them a shared vocabulary for the things they all need to say about the same subject.</p>
 
       <div class="article-cta">
         <h3>Explore the HMN Specification</h3>
-        <p>The full Human Movement Notation specification — including MNN, VRN, and worked examples across use cases — is freely available and open for implementation.</p>
+        <p>The full Human Movement Notation specification — including HMN-MNN, VRN, and worked examples across use cases — is freely available and open for implementation.</p>
         <a href="hmn-spec.html" class="btn btn-primary" style="margin-right:1rem">Read the HMN Spec →</a>
-        <a href="builder.html" class="btn btn-outline">Try the MNN Builder →</a>
+        <a href="builder.html" class="btn btn-outline">Try the HMN-MNN Builder →</a>
       </div>
 
       <div class="article-nav">

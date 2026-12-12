@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -120,7 +120,7 @@
       <div class="mw-prose">
         <p>Because all AIUNITES sites share a common database and data format conventions, data can flow between sites without conversion. Your identity is the same everywhere. Your preferences travel with you. Site-specific data uses consistent key naming patterns so tools can find and operate on data across the network.</p>
         <p><strong>localStorage key pattern:</strong> Every site prefixes its keys with a consistent identifier. User data uses <code>[prefix]_users</code> and <code>[prefix]_currentUser</code>. Site-specific data follows the same convention. This makes it possible to build cross-site tools that know where to find things.</p>
-        <p><strong>Notation as portable data:</strong> MNN strings and VRN strings are plain text stored in standard fields. A workout logged on BodSpas produces an MNN string that InThisWorld could read to pose an avatar, or that a future analytics tool could parse for trend analysis. The notation <em>is</em> the data interchange format.</p>
+        <p><strong>Notation as portable data:</strong> HMN-MNN strings and VRN strings are plain text stored in standard fields. A workout logged on BodSpas produces an HMN-MNN string that InThisWorld could read to pose an avatar, or that a future analytics tool could parse for trend analysis. The notation <em>is</em> the data interchange format.</p>
       </div>
     </section>
 
@@ -145,7 +145,7 @@
           <tr><td>Shared Database</td><td>SQLite (app.db)</td><td>AIUNITES-database-sync/data/</td></tr>
           <tr><td>Database Sync</td><td>GitHub</td><td>AIUNITES-database-sync repo</td></tr>
           <tr><td>Export Format</td><td>JSON</td><td>User's download folder</td></tr>
-          <tr><td>Notation Data</td><td>MNN / VRN (plain text)</td><td>Stored in localStorage + CloudDB</td></tr>
+          <tr><td>Notation Data</td><td>HMN-MNN / VRN (plain text)</td><td>Stored in localStorage + CloudDB</td></tr>
         </tbody>
       </table>
 

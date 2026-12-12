@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -9,25 +9,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Primary Meta Tags -->
-  <title>MNN, VRN & VNN Notation Specification | AIUNITES — Movement, Voice & Neural Protocols</title>
-  <meta name="description" content="Technical specification for MNN (Muscular Neuro Notation), VRN (Vocal Resonance Notation), and VNN (Vocal Neuro Notation). Open text formats for human movement, vocal production, and the cranial nerve pathways that execute them. Machine-parseable, human-readable, vendor-neutral.">
-  <meta name="keywords" content="MNN, Muscular Neuro Notation, VRN, Vocal Resonance Notation, VNN, Vocal Neuro Notation, human movement notation, movement specification, vocal production parameters, voice synthesis, cranial nerves singing, vagus nerve voice, recurrent laryngeal nerve, exercise notation, avatar posing, BODWAVE, muscle activation notation, nerve mapping, formant targets, larynx position, vocal neurology, AIUNITES">
+  <title>HMN-MNN, VRN & VNN Notation Specification | AIUNITES — Movement, Voice & Neural Protocols</title>
+  <meta name="description" content="Technical specification for HMN-MNN (Muscular Neuro Notation), VRN (Vocal Resonance Notation), and VNN (Vocal Neuro Notation). Open text formats for human movement, vocal production, and the cranial nerve pathways that execute them. Machine-parseable, human-readable, vendor-neutral.">
+  <meta name="keywords" content="HMN-MNN, Muscular Neuro Notation, VRN, Vocal Resonance Notation, VNN, Vocal Neuro Notation, human movement notation, movement specification, vocal production parameters, voice synthesis, cranial nerves singing, vagus nerve voice, recurrent laryngeal nerve, exercise notation, avatar posing, BODWAVE, muscle activation notation, nerve mapping, formant targets, larynx position, vocal neurology, AIUNITES">
   <meta name="author" content="AIUNITES LLC">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aiunites.com/spec.html">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
-  <meta property="og:title" content="MNN, VRN & VNN Specification — Open Notation for Movement, Voice & Neural Control">
-  <meta property="og:description" content="Technical spec for three open protocols: MNN for human movement, VRN for vocal production, and VNN for the cranial nerve pathways that execute vocal technique.">
+  <meta property="og:title" content="HMN-MNN, VRN & VNN Specification — Open Notation for Movement, Voice & Neural Control">
+  <meta property="og:description" content="Technical spec for three open protocols: HMN-MNN for human movement, VRN for vocal production, and VNN for the cranial nerve pathways that execute vocal technique.">
   <meta property="og:url" content="https://aiunites.github.io/aiunites-site/spec.html">
   <meta property="og:image" content="https://aiunites.github.io/aiunites-site/images/og-image.png">
   <meta property="og:site_name" content="AIUNITES">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MNN, VRN & VNN Notation Specification">
-  <meta name="twitter:description" content="Three open protocols: movement (MNN), voice (VRN), and neural control (VNN). Machine-parseable, human-readable, no vendor lock-in.">
+  <meta name="twitter:title" content="HMN-MNN, VRN & VNN Notation Specification">
+  <meta name="twitter:description" content="Three open protocols: movement (HMN-MNN), voice (VRN), and neural control (VNN). Machine-parseable, human-readable, no vendor lock-in.">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -311,11 +311,11 @@
     <!-- Hero -->
     <section class="mw-hero">
       <h1>Notation<br><span class="gradient-text">Specification</span></h1>
-      <p class="subtitle">Three open protocols for describing what the human body does. MNN captures physical movement — muscle, nerve, joint, vector. VRN captures vocal production — larynx, tongue, breath, resonance. VNN maps the neural control behind VRN — cranial nerves, motor cortex, brainstem circuits. All are plain text, machine-parseable, and vendor-neutral.</p>
+      <p class="subtitle">Three open protocols for describing what the human body does. HMN-MNN captures physical movement — muscle, nerve, joint, vector. VRN captures vocal production — larynx, tongue, breath, resonance. VNN maps the neural control behind VRN — cranial nerves, motor cortex, brainstem circuits. All are plain text, machine-parseable, and vendor-neutral.</p>
 
       <div class="mw-stat-row">
         <div class="mw-stat"><span class="stat-value">3</span><span class="stat-label">Protocols</span></div>
-        <div class="mw-stat"><span class="stat-value">MNN</span><span class="stat-label">Movement</span></div>
+        <div class="mw-stat"><span class="stat-value">HMN-MNN</span><span class="stat-label">Movement</span></div>
         <div class="mw-stat"><span class="stat-value">VRN</span><span class="stat-label">Voice</span></div>
         <div class="mw-stat"><span class="stat-value">VNN</span><span class="stat-label">Neural</span></div>
       </div>
@@ -325,13 +325,13 @@
     <div class="spec-toc">
       <h3>Specification Contents</h3>
       <ol>
-        <li><a href="#mnn-overview">MNN — Muscular Neuro Notation</a></li>
-        <li><a href="#mnn-string">MNN String Format</a></li>
+        <li><a href="#mnn-overview">HMN-MNN — Muscular Neuro Notation</a></li>
+        <li><a href="#mnn-string">HMN-MNN String Format</a></li>
         <li><a href="#mnn-contraction">Contraction Layer</a></li>
         <li><a href="#mnn-nerve">Nerve & Innervation Layer</a></li>
         <li><a href="#mnn-position">Position & Joint Layer</a></li>
         <li><a href="#mnn-vector">Vector & Resistance Layer</a></li>
-        <li><a href="#mnn-consumers">MNN Consumer Sites</a></li>
+        <li><a href="#mnn-consumers">HMN-MNN Consumer Sites</a></li>
         <li><a href="#mnn-prior-art">Prior Art</a></li>
         <li><a href="#mnn-surface">Avatar Surface Layer</a></li>
         <li><a href="#vrn-overview">VRN — Vocal Resonance Notation</a></li>
@@ -353,26 +353,26 @@
     <!-- ============================================================ -->
 
     <div class="spec-divider" id="mnn-overview">
-      <h2>🏋️ MNN — Muscular Neuro Notation</h2>
+      <h2>🏋️ HMN-MNN — Muscular Neuro Notation</h2>
       <p>An open text format for describing human physical movement. Captures muscle activation, nerve pathways, joint positions, and resistance vectors in a single string.</p>
     </div>
 
     <!-- MNN String Format -->
     <section class="spec-layer" id="mnn-string">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §1</span>
+        <span class="spec-layer-num">HMN-MNN §1</span>
         <h2>String Format</h2>
       </div>
       <div class="spec-prose">
-        <p>An MNN string is a single line of text composed of tagged segments. Each segment is wrapped in brackets and prefixed with a tag identifier. The segments can appear in any order — parsers identify them by tag, not position. A minimal MNN string needs only a movement tag and a contraction tag. All other segments are optional and additive.</p>
+        <p>An HMN-MNN string is a single line of text composed of tagged segments. Each segment is wrapped in brackets and prefixed with a tag identifier. The segments can appear in any order — parsers identify them by tag, not position. A minimal HMN-MNN string needs only a movement tag and a contraction tag. All other segments are optional and additive.</p>
 
-        <p>The notation is designed to be <strong>human-authored</strong>. Unlike motion capture formats (BVH, C3D) that are machine-generated time-series data, MNN is written by a person describing what they did, what they felt, or what they want a system to reproduce. It is closer to musical notation than to a data dump.</p>
+        <p>The notation is designed to be <strong>human-authored</strong>. Unlike motion capture formats (BVH, C3D) that are machine-generated time-series data, HMN-MNN is written by a person describing what they did, what they felt, or what they want a system to reproduce. It is closer to musical notation than to a data dump.</p>
       </div>
 
       <div class="mnn-showcase">
         <span class="tag-move">{Push.H}</span> <span class="tag-con">[Con:Pec.S+++, Dlt.A+]</span> <span class="tag-nerve">→ MedPec/Axil</span><br>
         <span class="tag-pos">[Pos:L.Sh(IR:25,Flex:90)]</span> <span class="tag-vec">[Vec:H:Mid,A:0°,Src:Cable]</span>
-        <span class="tag-label">Complete MNN string — movement, contraction, nerve, position, vector</span>
+        <span class="tag-label">Complete HMN-MNN string — movement, contraction, nerve, position, vector</span>
       </div>
 
       <div class="spec-schema">
@@ -390,7 +390,7 @@
     <!-- Contraction Layer -->
     <section class="spec-layer" id="mnn-contraction">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §2</span>
+        <span class="spec-layer-num">HMN-MNN §2</span>
         <h2>Contraction Layer</h2>
       </div>
       <div class="spec-prose">
@@ -428,13 +428,13 @@
     <!-- Nerve Layer -->
     <section class="spec-layer" id="mnn-nerve">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §3</span>
+        <span class="spec-layer-num">HMN-MNN §3</span>
         <h2>Nerve & Innervation Layer</h2>
       </div>
       <div class="spec-prose">
         <p>The nerve segment records which peripheral nerves are responsible for the movement. This is optional for general fitness logging but critical for <strong>rehabilitation and clinical documentation</strong>. A physical therapist tracking a patient with a brachial plexus injury needs to know which nerve pathways are being loaded, not just which muscles are moving.</p>
 
-        <p>Nerve annotations also enable tracking of <strong>nerve flare-ups alongside sets</strong>. If a user reports radiculopathy or paresthesia during a specific movement, the MNN string captures both the movement pattern and the affected nerve — creating a record that a clinician can use for treatment planning.</p>
+        <p>Nerve annotations also enable tracking of <strong>nerve flare-ups alongside sets</strong>. If a user reports radiculopathy or paresthesia during a specific movement, the HMN-MNN string captures both the movement pattern and the affected nerve — creating a record that a clinician can use for treatment planning.</p>
       </div>
 
       <table class="spec-param-table">
@@ -456,13 +456,13 @@
     <!-- Position Layer -->
     <section class="spec-layer" id="mnn-position">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §4</span>
+        <span class="spec-layer-num">HMN-MNN §4</span>
         <h2>Position & Joint Layer</h2>
       </div>
       <div class="spec-prose">
         <p>The position segment describes the orientation of joints during the movement. Joints are referenced by abbreviated names, and rotations are expressed in degrees using standard anatomical terms: <strong>flexion/extension</strong>, <strong>abduction/adduction</strong>, <strong>internal rotation/external rotation</strong>.</p>
 
-        <p>This is the layer that makes MNN work across domains. The same position data that a trainer uses to describe a cable fly angle is the data that <strong>InThisWorld uses to pose an avatar</strong>. Position values map directly to Euler rotations in a 3D engine — the translation from <code>[Pos:L.Sh(IR:25,Flex:90)]</code> to <code>llEuler2Rot()</code> is mechanical, not interpretive.</p>
+        <p>This is the layer that makes HMN-MNN work across domains. The same position data that a trainer uses to describe a cable fly angle is the data that <strong>InThisWorld uses to pose an avatar</strong>. Position values map directly to Euler rotations in a 3D engine — the translation from <code>[Pos:L.Sh(IR:25,Flex:90)]</code> to <code>llEuler2Rot()</code> is mechanical, not interpretive.</p>
       </div>
 
       <div class="spec-schema">
@@ -500,11 +500,11 @@
     <!-- Vector Layer -->
     <section class="spec-layer" id="mnn-vector">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §5</span>
+        <span class="spec-layer-num">HMN-MNN §5</span>
         <h2>Vector & Resistance Layer</h2>
       </div>
       <div class="spec-prose">
-        <p>The vector segment describes where the resistance comes from, at what height, and at what angle. This is the layer that makes MNN work for <strong>cable rigs, robotic rehabilitation, and remote-controlled equipment</strong>. A BODWAVE-compatible cable system can read a vector segment and set its pulley to the correct height and angle to reproduce the prescribed movement pattern.</p>
+        <p>The vector segment describes where the resistance comes from, at what height, and at what angle. This is the layer that makes HMN-MNN work for <strong>cable rigs, robotic rehabilitation, and remote-controlled equipment</strong>. A BODWAVE-compatible cable system can read a vector segment and set its pulley to the correct height and angle to reproduce the prescribed movement pattern.</p>
 
         <p>The distinction between a high cable fly, a mid cable fly, and a low cable fly isn't just about the name — it's about the <strong>line of resistance relative to the muscle's force vector</strong>. The vector segment captures this precisely. A system that knows the height, angle, and source can reproduce the resistance profile on any compatible equipment.</p>
       </div>
@@ -527,11 +527,11 @@
     <!-- MNN Consumer Sites -->
     <section class="spec-layer" id="mnn-consumers">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §6</span>
+        <span class="spec-layer-num">HMN-MNN §6</span>
         <h2>Consumer Sites</h2>
       </div>
       <div class="spec-prose">
-        <p>MNN is consumed by three AIUNITES sites, each using a different subset of the notation:</p>
+        <p>HMN-MNN is consumed by three AIUNITES sites, each using a different subset of the notation:</p>
       </div>
 
       <div class="mw-grid">
@@ -539,19 +539,19 @@
           <div class="card-icon">🏋️</div>
           <h3>BodSpas</h3>
           <span class="card-tag">BODWAVE Movement Layer</span>
-          <p>Full MNN support including Avatar Surface Layer (<code>[Morph:]</code>, <code>[Body:]</code>). Workout logging with contraction, nerve, position, and vector data. The MNN Builder lets users construct strings visually. Tracks nerve flare-ups alongside training loads. Drives BODWAVE-compatible cable equipment.</p>
+          <p>Full HMN-MNN support including Avatar Surface Layer (<code>[Morph:]</code>, <code>[Body:]</code>). Workout logging with contraction, nerve, position, and vector data. The HMN-MNN Builder lets users construct strings visually. Tracks nerve flare-ups alongside training loads. Drives BODWAVE-compatible cable equipment.</p>
         </div>
         <div class="mw-card">
           <div class="card-icon">🌍</div>
           <h3>InThisWorld</h3>
           <span class="card-tag">inthisworld.com</span>
-          <p>Consumes the Position layer. Translates joint angles from MNN strings into avatar pose data via Three.js. The same string that logs a shoulder press in BodSpas can position an avatar's arm in InThisWorld. Bridges to LSL (Linden Scripting Language) for Second Life / OpenSim.</p>
+          <p>Consumes the Position layer. Translates joint angles from HMN-MNN strings into avatar pose data via Three.js. The same string that logs a shoulder press in BodSpas can position an avatar's arm in InThisWorld. Bridges to LSL (Linden Scripting Language) for Second Life / OpenSim.</p>
         </div>
         <div class="mw-card">
           <div class="card-icon">🎮</div>
           <h3>Gameatica</h3>
           <span class="card-tag">Educational Reference</span>
-          <p>References MNN muscle and nerve structures in anatomy-related educational games. Students interact with the same naming conventions used in the clinical notation.</p>
+          <p>References HMN-MNN muscle and nerve structures in anatomy-related educational games. Students interact with the same naming conventions used in the clinical notation.</p>
         </div>
       </div>
     </section>
@@ -559,11 +559,11 @@
     <!-- Prior Art -->
     <section class="spec-layer" id="mnn-prior-art">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §7</span>
+        <span class="spec-layer-num">HMN-MNN §7</span>
         <h2>Prior Art</h2>
       </div>
       <div class="spec-prose">
-        <p>Existing standards each capture one layer of movement data. MNN combines all of them into a single string. This is not a criticism of prior work — each system was designed for a specific domain. MNN's contribution is the <strong>integration layer</strong> that makes movement data portable across domains.</p>
+        <p>Existing standards each capture one layer of movement data. HMN-MNN combines all of them into a single string. This is not a criticism of prior work — each system was designed for a specific domain. HMN-MNN's contribution is the <strong>integration layer</strong> that makes movement data portable across domains.</p>
       </div>
 
       <table class="spec-param-table">
@@ -574,7 +574,7 @@
           <tr><td>Muscle activity</td><td>EMG + SENIAM</td><td>Voltage waveforms</td><td>No symbol table, no nerve mapping</td></tr>
           <tr><td>Exercise dose</td><td>ACSM FITT / NSCA</td><td>Sets × reps × load</td><td>No joint position, no targeting</td></tr>
           <tr><td>Choreography</td><td>Labanotation</td><td>Spatial path, effort quality</td><td>No nerve, no muscle, no vector</td></tr>
-          <tr><td><strong>All of the above</strong></td><td><strong>MNN</strong></td><td><strong>Muscle + nerve + joint + vector + compensation</strong></td><td><strong>—</strong></td></tr>
+          <tr><td><strong>All of the above</strong></td><td><strong>HMN-MNN</strong></td><td><strong>Muscle + nerve + joint + vector + compensation</strong></td><td><strong>—</strong></td></tr>
         </tbody>
       </table>
     </section>
@@ -583,12 +583,12 @@
     <!-- Avatar Surface Layer -->
     <section class="spec-layer" id="mnn-surface">
       <div class="spec-layer-header">
-        <span class="spec-layer-num">MNN §8</span>
+        <span class="spec-layer-num">HMN-MNN §8</span>
         <h2>Avatar Surface Layer</h2>
       </div>
       <div class="spec-prose">
         <p><code>[Con:]</code> and <code>[Pos:]</code> are sufficient to drive a skeleton — joint angles position the bones, activation levels say which muscles are working. But they leave a gap for avatar rendering: <strong>what does the surface of the body actually look like?</strong></p>
-        <p>Three things matter for avatars that don't matter for gym logs, cable rigs, or clinical records: morph target weights, isometric contractions, and body composition baseline. The Avatar Surface Layer adds two optional tags that cover all three without changing anything about existing MNN strings.</p>
+        <p>Three things matter for avatars that don't matter for gym logs, cable rigs, or clinical records: morph target weights, isometric contractions, and body composition baseline. The Avatar Surface Layer adds two optional tags that cover all three without changing anything about existing HMN-MNN strings.</p>
       </div>
 
       <div class="spec-schema">
@@ -950,7 +950,7 @@
         <h2>Antagonist Balance Notation</h2>
       </div>
       <div class="spec-prose">
-        <p>Vocal production depends on muscle <em>pairs</em> that oppose each other. The balance point between them determines the sound. This is the vocal equivalent of MNN's agonist/antagonist pairing — and it's where most vocal problems live. VNN uses a <strong>ratio notation</strong> to express the balance between antagonist pairs.</p>
+        <p>Vocal production depends on muscle <em>pairs</em> that oppose each other. The balance point between them determines the sound. This is the vocal equivalent of HMN-MNN's agonist/antagonist pairing — and it's where most vocal problems live. VNN uses a <strong>ratio notation</strong> to express the balance between antagonist pairs.</p>
       </div>
 
       <table class="spec-param-table">
@@ -987,7 +987,7 @@
         <h2>Clinical Status Codes</h2>
       </div>
       <div class="spec-prose">
-        <p>For ENTs, speech-language pathologists, and vocal therapists. These codes document pathology, track recovery, and identify compensation patterns — the vocal equivalent of MNN's clinical layer.</p>
+        <p>For ENTs, speech-language pathologists, and vocal therapists. These codes document pathology, track recovery, and identify compensation patterns — the vocal equivalent of HMN-MNN's clinical layer.</p>
       </div>
 
       <table class="spec-param-table">
@@ -1024,7 +1024,7 @@
       <div class="spec-prose" style="margin-top:1.5rem">
         <p>The spec above covers the core VNN framework. The <strong>full VNN reference</strong> — including all Level 2 articulatory position codes (tongue, larynx height, jaw, palate), the complete vibrato/squillo/timbral color mappings, the emotional brain pathway (periaqueductal gray), vagus nerve and wellbeing research, and VNN as a neural training framework — lives on VoiceStry:</p>
         <p style="margin-top:.75rem"><a href="https://aiunites.github.io/voicestry-site/ai-neuro.html" style="color:var(--primary);font-weight:600;font-size:1.05rem">Read the full VNN reference on VoiceStry →</a></p>
-        <p style="margin-top:.75rem;font-size:.85rem;color:var(--gray)">Spec versions: MNN v1.6.0 · HMN v1.2.0 · March 18, 2026</p>
+        <p style="margin-top:.75rem;font-size:.85rem;color:var(--gray)">Spec versions: HMN-MNN v1.6.0 · HMN v1.2.0 · March 18, 2026</p>
       </div>
     </section>
 
@@ -1039,7 +1039,7 @@
         <h2>Design Principles</h2>
       </div>
       <div class="spec-prose">
-        <p>MNN and VRN share the same design philosophy. These aren't accidental similarities — they're deliberate constraints that make both notations work across contexts.</p>
+        <p>HMN-MNN and VRN share the same design philosophy. These aren't accidental similarities — they're deliberate constraints that make both notations work across contexts.</p>
       </div>
 
       <div class="mw-grid">
@@ -1051,12 +1051,12 @@
         <div class="mw-card">
           <div class="card-icon">🤖</div>
           <h3>Machine-Parseable</h3>
-          <p>Both notations use consistent syntax with tagged segments and structured key-value pairs. Any programming language with basic string parsing can read them. MNN has a formal EBNF grammar.</p>
+          <p>Both notations use consistent syntax with tagged segments and structured key-value pairs. Any programming language with basic string parsing can read them. HMN-MNN has a formal EBNF grammar.</p>
         </div>
         <div class="mw-card">
           <div class="card-icon">👤</div>
           <h3>Human-Authored</h3>
-          <p>Unlike motion capture or EMG data (machine-generated), both notations are designed to be written by a person. A trainer writes MNN. A vocal coach writes VRN. The notation serves the human, not the sensor.</p>
+          <p>Unlike motion capture or EMG data (machine-generated), both notations are designed to be written by a person. A trainer writes HMN-MNN. A vocal coach writes VRN. The notation serves the human, not the sensor.</p>
         </div>
         <div class="mw-card">
           <div class="card-icon">🔀</div>
@@ -1066,7 +1066,7 @@
         <div class="mw-card">
           <div class="card-icon">🌐</div>
           <h3>Cross-Domain by Design</h3>
-          <p>MNN works in a gym, a game engine, and a cable rig. VRN works in a voice lesson, an opera score, and an AI synthesis pipeline. The same notation, different consumers. That's the point.</p>
+          <p>HMN-MNN works in a gym, a game engine, and a cable rig. VRN works in a voice lesson, an opera score, and an AI synthesis pipeline. The same notation, different consumers. That's the point.</p>
         </div>
       </div>
     </section>
@@ -1074,9 +1074,9 @@
     <!-- CTA -->
     <section class="mw-cta">
       <h2>Try the Notation</h2>
-      <p>Build an MNN string, train your voice, explore the neural mapping, or browse the network.</p>
+      <p>Build an HMN-MNN string, train your voice, explore the neural mapping, or browse the network.</p>
       <div class="mw-cta-links">
-        <a href="https://aiunites.github.io/bodspas-site/log.html" class="mw-btn-primary">MNN Builder →</a>
+        <a href="https://aiunites.github.io/bodspas-site/log.html" class="mw-btn-primary">HMN-MNN Builder →</a>
         <a href="https://aiunites.github.io/voicestry-site/" class="mw-btn-outline">VoiceStry (VRN) →</a>
         <a href="https://aiunites.github.io/voicestry-site/ai-neuro.html" class="mw-btn-outline">Full VNN Reference →</a>
         <a href="movement.html" class="mw-btn-outline">← Movement</a>
@@ -1088,7 +1088,7 @@
 
   <footer class="mw-footer">
     <div class="container">
-      <p>© 2026 AIUNITES LLC. MNN and VRN are open notation protocols developed by AIUNITES.</p>
+      <p>© 2026 AIUNITES LLC. HMN-MNN and VRN are open notation protocols developed by AIUNITES.</p>
       <p><a href="index.html">← Home</a> · <a href="network.html">Network</a> · <a href="movement.html">Movement</a> · <a href="identity.html">Identity</a> · <a href="data.html">Data</a> · <a href="legal.html">Legal</a></p>
     </div>
   </footer>

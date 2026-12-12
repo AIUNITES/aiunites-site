@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -17,15 +17,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <title>HMN — Human Movement Notation | AIUNITES</title>
-  <meta name="description" content="HMN (Human Movement Notation) is the AIUNITES family of open protocols for encoding human movement as plain text. MNN for body movement, VRN for voice, VNN for AI synthesis. Write once, use everywhere.">
-  <meta name="keywords" content="MNN, Muscular Neuro Notation, VRN, Voice Resonance Notation, human movement notation, exercise notation, avatar control, LSL, Second Life, virtual world, BODWAVE, AIUNITES">
+  <meta name="description" content="HMN (Human Movement Notation) is the AIUNITES family of open protocols for encoding human movement as plain text. HMN-MNN for body movement, VRN for voice, VNN for AI synthesis. Write once, use everywhere.">
+  <meta name="keywords" content="HMN-MNN, Muscular Neuro Notation, VRN, Voice Resonance Notation, human movement notation, exercise notation, avatar control, LSL, Second Life, virtual world, BODWAVE, AIUNITES">
   <meta name="author" content="AIUNITES LLC">
   <link rel="canonical" href="https://aiunites.com/movement.html">
   
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aiunites.com/movement.html">
   <meta property="og:title" content="AIUNITES Notation Standards — Write Once, Use Everywhere">
-  <meta property="og:description" content="MNN: the first notation combining muscle activation, nerve routing, joint position, and resistance vectors in a single human-readable, machine-parseable string.">
+  <meta property="og:description" content="HMN-MNN: the first notation combining muscle activation, nerve routing, joint position, and resistance vectors in a single human-readable, machine-parseable string.">
   <meta property="og:site_name" content="AIUNITES">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -491,7 +491,7 @@
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;max-width:800px;margin:0 auto 2.5rem;text-align:left;">
         <div style="background:var(--dark-light);border:1px solid rgba(99,102,241,.3);border-radius:12px;padding:1.5rem;">
           <div style="font-size:1.5rem;margin-bottom:.5rem;">💪</div>
-          <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--primary);margin-bottom:.25rem;">MNN &mdash; Muscular Neuro Notation</div>
+          <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--primary);margin-bottom:.25rem;">HMN-MNN &mdash; Muscular Neuro Notation</div>
           <div style="font-weight:700;font-size:1rem;margin-bottom:.5rem;">BODWAVE&trade; product line</div>
           <div style="font-size:.85rem;color:var(--gray-light);line-height:1.6;">The body. Muscles, nerves, joints, resistance vectors, compensation. LOD 1–4, ~149 muscles. <strong style="color:var(--white);">v2.0.0</strong></div>
           <div style="margin-top:.75rem;font-size:.78rem;"><a href="spec.html" style="color:var(--primary);">Read spec →</a></div>
@@ -515,7 +515,7 @@
       <div class="mnn-showcase">
         <span class="tag-move">@MOV(Push.H)</span> <span class="tag-con">@ACT(Pec.S:3, Dlt.A:1)</span> <span class="tag-nerve">>> MedPec/Axil</span><br>
         <span class="tag-pos">@JNT(L.Sh:IR=25,Flex=90)</span> <span class="tag-vec">@VEC(Ht=Mid,Ang=0°,Src=Cable)</span>
-        <span class="tag-label">One MNN v2.0 string (HMN protocol) — readable by humans, parseable by machines, executable by avatars and cable rigs</span>
+        <span class="tag-label">One HMN-MNN v2.0 string (HMN protocol) — readable by humans, parseable by machines, executable by avatars and cable rigs</span>
       </div>
     </section>
 
@@ -532,7 +532,7 @@
     <!-- Three Domains -->
     <section class="domains">
       <h2>Three Domains, One Notation</h2>
-      <p class="section-sub">MNN is a notation for human movement — not just exercise. The same string works across all three.</p>
+      <p class="section-sub">HMN-MNN is a notation for human movement — not just exercise. The same string works across all three.</p>
       <div class="domain-grid">
         <div class="domain-card">
           <div class="domain-icon">🏋️</div>
@@ -593,7 +593,7 @@
           <p>Game engines use skeleton data with no concept of which muscles fired or why. The movement looks right but carries no physiological meaning.</p>
         </div>
         <div class="why-card">
-          <h3><span class="icon">📖</span> MNN's Answer</h3>
+          <h3><span class="icon">📖</span> HMN-MNN's Answer</h3>
           <p>The string you write in the gym is the same string a game engine executes. Your data. Your format. Portable.</p>
         </div>
       </div>
@@ -602,7 +602,7 @@
     <!-- Joint Taxonomy -->
     <section class="joint-taxonomy">
       <h2>Joint Taxonomy</h2>
-      <p class="section-sub">MNN models the body as a tree of joints rooted at the pelvis. Every joint has a symbol, defined degrees of freedom, and physiological range limits. The same taxonomy is used in the gym, in the avatar rig, and in the cable controller.</p>
+      <p class="section-sub">HMN-MNN models the body as a tree of joints rooted at the pelvis. Every joint has a symbol, defined degrees of freedom, and physiological range limits. The same taxonomy is used in the gym, in the avatar rig, and in the cable controller.</p>
 
       <pre class="chain-tree"><span class="tree-root">Pelvis (root)</span>
 <span class="tree-axial">├── Spine
@@ -663,12 +663,12 @@
           </tbody>
         </table>
       </div>
-      <p class="joint-note">~139 DOF full body · ~25 DOF for typical exercise & rehab use · ~149 muscles LOD 1–4 · Full spec: <a href="spec.html" style="color:var(--primary)">MNN Spec v2.0 →</a></p>
+      <p class="joint-note">~139 DOF full body · ~25 DOF for typical exercise & rehab use · ~149 muscles LOD 1–4 · Full spec: <a href="spec.html" style="color:var(--primary)">HMN-MNN Spec v2.0 →</a></p>
     </section>
 
     <!-- Transition Notation -->
     <section class="why-section" id="transitions">
-      <h2>MNN v2.0 — Transition Notation</h2>
+      <h2>HMN-MNN v2.0 — Transition Notation</h2>
       <p class="section-sub" style="max-width:760px;margin-left:auto;margin-right:auto;">Static poses are snapshots. A living avatar needs duration, easing, and sequencing. Transition notation is the layer that maps to what the cerebellum actually does — timing and smoothing movement between intended states.</p>
 
       <!-- Operator explainer -->
@@ -743,7 +743,7 @@
       <div style="margin-top:2rem;background:rgba(99,102,241,.06);border:1px solid rgba(99,102,241,.15);border-radius:var(--radius-md);padding:1.5rem 2rem;max-width:700px;margin-left:auto;margin-right:auto;">
         <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--primary);margin-bottom:1rem;">Neural ↔ Notation Mapping</div>
         <table style="width:100%;font-size:.82rem;border-collapse:collapse;">
-          <thead><tr style="color:var(--gray-light);"><th style="text-align:left;padding:.4rem .6rem;font-weight:600;">Neural layer</th><th style="text-align:left;padding:.4rem .6rem;font-weight:600;">Role</th><th style="text-align:left;padding:.4rem .6rem;font-weight:600;">MNN equivalent</th></tr></thead>
+          <thead><tr style="color:var(--gray-light);"><th style="text-align:left;padding:.4rem .6rem;font-weight:600;">Neural layer</th><th style="text-align:left;padding:.4rem .6rem;font-weight:600;">Role</th><th style="text-align:left;padding:.4rem .6rem;font-weight:600;">HMN-MNN equivalent</th></tr></thead>
           <tbody>
             <tr style="border-top:1px solid rgba(255,255,255,.05);"><td style="padding:.5rem .6rem;color:var(--gray-light);">Motor cortex</td><td style="padding:.5rem .6rem;color:var(--gray-light);">Target joint angle</td><td style="padding:.5rem .6rem;font-family:'JetBrains Mono',monospace;color:#fbbf24;font-size:.78rem;">@JNT() pair</td></tr>
             <tr style="border-top:1px solid rgba(255,255,255,.05);"><td style="padding:.5rem .6rem;color:var(--gray-light);">Cerebellum</td><td style="padding:.5rem .6rem;color:var(--gray-light);">Timing &amp; smoothing</td><td style="padding:.5rem .6rem;font-family:'JetBrains Mono',monospace;color:#f472b6;font-size:.78rem;">~Nms.ease-bio</td></tr>
@@ -754,7 +754,7 @@
       </div>
 
       <div style="text-align:center;margin-top:1.5rem;">
-        <a href="https://aiunites.github.io/inthisworld-site/mnn-avatar.html" style="display:inline-flex;align-items:center;gap:8px;color:#00e5ff;text-decoration:none;font-weight:600;font-size:.9rem;border:1px solid rgba(0,229,255,.3);padding:8px 18px;border-radius:6px;">&#127917; Try MNN Avatar Viewer &rarr;</a>
+        <a href="https://aiunites.github.io/inthisworld-site/mnn-avatar.html" style="display:inline-flex;align-items:center;gap:8px;color:#00e5ff;text-decoration:none;font-weight:600;font-size:.9rem;border:1px solid rgba(0,229,255,.3);padding:8px 18px;border-radius:6px;">&#127917; Try HMN-MNN Avatar Viewer &rarr;</a>
         <span style="margin:0 12px;color:var(--gray);">|</span>
         <a href="hmn-spec.html" style="color:var(--primary);font-weight:600;font-size:.9rem;">Full HMN Spec v2.0 &rarr;</a>
       </div>
@@ -762,8 +762,8 @@
 
     <!-- Avatar Surface Layer -->
     <section class="why-section" id="avatar-surface">
-      <h2>MNN v2.0 — Avatar Surface Layer</h2>
-      <p class="section-sub" style="max-width:760px;margin-left:auto;margin-right:auto;">Transition notation drives skeleton and timing. The Surface Layer drives what the body looks like — morph targets, muscle definition, body composition. Two optional tags, backward compatible with every existing MNN string.</p>
+      <h2>HMN-MNN v2.0 — Avatar Surface Layer</h2>
+      <p class="section-sub" style="max-width:760px;margin-left:auto;margin-right:auto;">Transition notation drives skeleton and timing. The Surface Layer drives what the body looks like — morph targets, muscle definition, body composition. Two optional tags, backward compatible with every existing HMN-MNN string.</p>
 
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-bottom:2rem;">
         <div class="why-card">
@@ -784,7 +784,7 @@
         </div>
         <div class="why-card">
           <h3><span class="icon">&#128200;</span> Default mapping</h3>
-          <p>For standard contractions, no <code style="color:#818cf8;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">[Morph:]</code> is needed. The activation level maps directly to a morph weight: <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:1</code>→ 0.25, <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:2</code>→ 0.50, <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:3</code>→ 0.75, <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:4</code>→ 1.00. The morph target identifier is the MNN muscle symbol. An LOD 1 engine that receives <code style="color:#818cf8;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">[Morph:Bic.Long:0.9]</code> falls back to the parent <code>Bic</code> target.</p>
+          <p>For standard contractions, no <code style="color:#818cf8;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">[Morph:]</code> is needed. The activation level maps directly to a morph weight: <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:1</code>→ 0.25, <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:2</code>→ 0.50, <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:3</code>→ 0.75, <code style="color:#34d399;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">:4</code>→ 1.00. The morph target identifier is the HMN-MNN muscle symbol. An LOD 1 engine that receives <code style="color:#818cf8;background:rgba(0,0,0,.3);padding:1px 4px;border-radius:3px;">[Morph:Bic.Long:0.9]</code> falls back to the parent <code>Bic</code> target.</p>
         </div>
       </div>
 
@@ -886,7 +886,7 @@
             <td style="text-align:center;color:#22c55e">✓</td>
           </tr>
           <tr style="background:rgba(99,102,241,.1);">
-            <td><strong>MNN (HMN)</strong></td>
+            <td><strong>HMN-MNN (HMN)</strong></td>
             <td style="color:var(--gray-light)"><strong>Universal body</strong></td>
             <td style="text-align:center;color:#22c55e"><strong>✓</strong></td>
             <td style="text-align:center;color:#22c55e"><strong>✓</strong></td>
@@ -902,12 +902,12 @@
     <!-- CTA -->
     <section class="notation-cta">
       <h2>Build a Notation String</h2>
-      <p>The HMN Builder lets you assemble an MNN string interactively — pick muscles, set joint angles, choose a movement pattern. Copy the result into a gym log, game engine, or cable rig.</p>
+      <p>The HMN Builder lets you assemble an HMN-MNN string interactively — pick muscles, set joint angles, choose a movement pattern. Copy the result into a gym log, game engine, or cable rig.</p>
       <div class="cta-links">
         <a href="notation-studio.html" class="btn-primary">&#9670; Notation Studio &rarr;</a>
         <a href="builder.html" class="btn-outline">HMN Builder &rarr;</a>
         <a href="hmn-spec.html" class="btn-outline">HMN Spec v2.0 →</a>
-        <a href="spec.html" class="btn-outline">MNN Spec v2.0</a>
+        <a href="spec.html" class="btn-outline">HMN-MNN Spec v2.0</a>
         <a href="https://aiunites.github.io/bodspas-site/log.html" class="btn-outline">BodSpas Log →</a>
         <a href="https://aiunites.github.io/voicestry-site/" class="btn-outline">VoiceStry →</a>
       </div>
@@ -918,7 +918,7 @@
   <!-- Footer -->
   <footer class="notation-footer">
     <div class="container">
-      <p>© 2026 AIUNITES LLC. MNN and VRN are open middleware protocols developed by AIUNITES.</p>
+      <p>© 2026 AIUNITES LLC. HMN-MNN and VRN are open middleware protocols developed by AIUNITES.</p>
       <p><a href="index.html">← Home</a> · <a href="network.html">Network</a> · <a href="identity.html">Identity</a> · <a href="data.html">Data</a> · <a href="legal.html">Legal</a></p>
     </div>
   </footer>

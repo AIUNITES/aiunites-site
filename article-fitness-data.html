@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Your Fitness Data Belongs to You — But It Doesn't Yet | AIUNITES</title>
   <meta name="description" content="Every gym machine you use generates data about your body. But that data is trapped in proprietary firmware, vendor-locked apps, and siloed systems. Here's why that's a problem — and what open notation can do about it.">
-  <meta name="keywords" content="fitness data ownership, open exercise data, movement notation, MNN, gym equipment data, wearable data portability, BODWAVE, AIUNITES">
+  <meta name="keywords" content="fitness data ownership, open exercise data, movement notation, HMN-MNN, gym equipment data, wearable data portability, BODWAVE, AIUNITES">
   <meta name="author" content="AIUNITES LLC">
   <link rel="canonical" href="https://aiunites.com/article-fitness-data.html">
   <meta property="og:type" content="article">
@@ -229,11 +229,11 @@
 
       <p>A movement notation standard built on the same principle would let your cable machine's firmware write a standard movement record, your wearable's app export in the same format, your physical therapist's assessment software produce a compatible file, and your AI coaching tool ingest all of it without custom integration work for each data source.</p>
 
-      <h2>What MNN Looks Like in Practice</h2>
+      <h2>What HMN-MNN Looks Like in Practice</h2>
 
-      <p>This is the problem that motivated the development of MNN — Muscular Neuro Notation — within the AIUNITES project. MNN is a plain-text notation format for human movement that attempts to encode the information that actually matters: which muscles are active, how active, at what joint positions, against what resistance vectors, and with what compensation patterns.</p>
+      <p>This is the problem that motivated the development of HMN-MNN — Muscular Neuro Notation — within the AIUNITES project. HMN-MNN is a plain-text notation format for human movement that attempts to encode the information that actually matters: which muscles are active, how active, at what joint positions, against what resistance vectors, and with what compensation patterns.</p>
 
-      <p>A single MNN string for a cable row looks like this:</p>
+      <p>A single HMN-MNN string for a cable row looks like this:</p>
 
       <div class="code-example">{Pull.H} [Con:[Rho:+++,Mid:++][Bic:+][Para:+]] [Pos:[Sh:Flex45,El:Flex90]] [Vec:H:Mid,A:0,Src:Cable] [Load:60kg,TUT:3-1-3]</div>
 
@@ -244,7 +244,7 @@
       <h3>What makes it different from existing formats</h3>
       <p>Existing movement data formats tend to be either too specialized or too general. Motion capture formats like C3D are precise but describe kinematics (where body segments are in space) rather than the physiological and training context that matters for coaching and rehabilitation. General-purpose health data formats like HL7 FHIR can technically represent exercise data but weren't designed for it and don't have the vocabulary to express meaningful details like muscle activation levels or resistance vector angles.</p>
 
-      <p>MNN is designed specifically for the intersection of training, rehabilitation, and digital representation of human movement. It was built to be rich enough to carry the information that coaches, clinicians, and AI systems actually need, while remaining simple enough to be written by hand, read without a special viewer, and parsed with a straightforward grammar.</p>
+      <p>HMN-MNN is designed specifically for the intersection of training, rehabilitation, and digital representation of human movement. It was built to be rich enough to carry the information that coaches, clinicians, and AI systems actually need, while remaining simple enough to be written by hand, read without a special viewer, and parsed with a straightforward grammar.</p>
 
       <h2>Data Portability as a Design Principle</h2>
 
@@ -260,16 +260,16 @@
 
       <p>Open standards succeed when they reach critical adoption mass — when enough implementations exist that the cost of not supporting the standard becomes higher than the cost of implementing it. Getting there requires the standard to be genuinely useful, freely available, and easy to implement.</p>
 
-      <p>MNN is designed with all three constraints in mind. The full specification is publicly available. The format is plain text with a defined grammar, not a binary format requiring a special library. The notation is designed to be writable by humans as well as machines — a trainer who learns MNN can write movement records by hand in a text file, and those records are immediately compatible with any software that implements the parser.</p>
+      <p>HMN-MNN is designed with all three constraints in mind. The full specification is publicly available. The format is plain text with a defined grammar, not a binary format requiring a special library. The notation is designed to be writable by humans as well as machines — a trainer who learns HMN-MNN can write movement records by hand in a text file, and those records are immediately compatible with any software that implements the parser.</p>
 
       <p>The goal is not to replace existing fitness data systems. It is to give those systems a common language for the parts of their data that describe human movement — so that a cable machine, a clinical assessment tool, a training log, and an AI coaching platform can all speak fluently about the same body moving through the same exercises, without any of them needing a custom integration with any of the others.</p>
 
       <p>Your fitness data belongs to you. Getting it to actually behave that way is an engineering problem with a clear solution — and open notation is the core of that solution.</p>
 
       <div class="article-cta">
-        <h3>Read the MNN Specification</h3>
+        <h3>Read the HMN-MNN Specification</h3>
         <p>The full Muscular Neuro Notation specification — including EBNF grammar, muscle symbol tables, and worked examples — is freely available.</p>
-        <a href="movement.html" class="btn btn-primary" style="margin-right:1rem">Explore HMN &amp; MNN →</a>
+        <a href="movement.html" class="btn btn-primary" style="margin-right:1rem">Explore HMN &amp; HMN-MNN →</a>
         <a href="spec.html" class="btn btn-outline">Read the Spec →</a>
       </div>
 
