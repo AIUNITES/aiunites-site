@@ -56,7 +56,16 @@
       <a href="index.html" class="nav-logo"><span class="logo-icon">&#9670;</span><span class="logo-text">AI<span class="logo-accent">UNITES</span></span></a>
       <div class="nav-links" id="nav-links">
         <a href="network.html">Network</a>
-        <a href="movement.html">Movement</a>
+        <div class="nav-more" id="nav-movement" style="position:relative">
+          <button class="nav-more-btn" id="nav-movement-btn" aria-expanded="false">Notation &#9660;</button>
+          <div class="nav-more-drop" id="nav-movement-drop">
+            <a href="notation.html" style="color:#a78bfa;font-weight:600">&#9670; AIUNITES Notation</a>
+            <a href="notation-studio.html">Notation Studio</a>
+            <a href="builder.html">HMN Builder</a>
+            <a href="hmn-spec.html">Specifications</a>
+            <a href="movement.html">Human Movement (HMN)</a>
+          </div>
+        </div>
         <a href="press.html" style="color:var(--primary)">Articles</a>
         <a href="consulting.html">Consulting</a>
         <a href="index.html#contact" class="nav-cta">Contact</a>
@@ -138,7 +147,7 @@
 
       <p>The unification matters because the underlying problems are structurally similar. The voice is, in physiological terms, a particular kind of muscular activity. The diaphragm, intercostals, abdominal wall, larynx, soft palate, and articulators are all muscles being controlled by the singer in coordinated patterns. A notation that captures coordinated muscular activity for the limbs and trunk has substantial overlap with one that captures coordinated muscular activity for vocal production. Designing the two notations under a shared umbrella makes that overlap explicit and reuses the design work.</p>
 
-      <p>It also produces a tooling benefit. A notation editor that supports HMN can support VRN with relatively little additional work. The <a href="notation-studio.html">UMN Studio</a> demonstrates this directly &mdash; a single editor surface that handles both movement and vocal notation, sharing parser infrastructure between them.</p>
+      <p>It also produces a tooling benefit. A notation editor that supports HMN can support VRN with relatively little additional work. The <a href="notation-studio.html">AIUNITES Notation Studio</a> demonstrates this directly &mdash; a single editor surface that handles both movement and vocal notation, sharing parser infrastructure between them.</p>
 
       <h2>What VRN Enables</h2>
 
@@ -174,7 +183,7 @@
         <h3>Read the VRN Specification</h3>
         <p>The full Vocal Resonance Notation specification &mdash; symbol tables, grammar, and worked examples across vocal traditions &mdash; is freely available alongside the broader HMN umbrella spec.</p>
         <a href="movement.html" class="btn btn-primary" style="margin-right:1rem">Explore VRN &amp; HMN &rarr;</a>
-        <a href="notation-studio.html" class="btn btn-outline">Try the UMN Studio &rarr;</a>
+        <a href="notation-studio.html" class="btn btn-outline">Try the Notation Studio &rarr;</a>
       </div>
 
       <div class="article-nav">

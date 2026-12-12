@@ -4,8 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="canonical" href="https://aiunites.com/notation-studio.html">
-<title>UMN Studio — Universal Movement Notation | AIUNITES</title>
-<meta name="description" content="Build MNN, FNN, VMN, and VRN notation strings interactively. UMN: Universal Movement Notation — one studio for every kind of movement.">
+<title>AIUNITES Notation Studio | Build Body, Face, Voice, Vehicle &amp; World Notation</title>
+<meta name="description" content="Build AIUNITES Notation strings interactively: MNN body, FNN face, VRN voice, VMN vehicles, BEN buildings and ENS environment, in one studio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aiunites.com/notation-studio.html">
+<meta property="og:title" content="AIUNITES Notation Studio">
+<meta property="og:description" content="Build body, face, voice, vehicle, building and environment notation in one studio. Part of AIUNITES Notation.">
+<meta property="og:image" content="https://aiunites.com/images/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
@@ -185,22 +190,9 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--t
 <button class="wb-arrow wb-right" id="wb-right" aria-label="Scroll webring right">&#8250;</button>
 <script>(function(){var IS_LOCAL=location.protocol==='file:'||location.hostname==='localhost'||location.hostname==='127.0.0.1';var BASE=IS_LOCAL?'/':'https://aiunites.github.io/';var JSON_URL=IS_LOCAL?'/aiunites-site/data/webring.json':'https://aiunites.com/data/webring.json';var c=document.getElementById('wb-content'),l=document.getElementById('wb-left'),r=document.getElementById('wb-right');function buildBar(sites){sites.forEach(function(s){var a=document.createElement('a');a.href=(IS_LOCAL?BASE+s.repo+'/index.html':BASE+s.repo+'/');a.textContent=s.name;if(location.pathname.indexOf(s.repo)!==-1)a.className='aiunites-bar-active';c.appendChild(a);});setupArrows();}function setupArrows(){if(!c||!l||!r)return;function upd(){var atL=c.scrollLeft<8,atR=c.scrollLeft>=c.scrollWidth-c.clientWidth-8;l.style.opacity=atL?'0':'1';l.style.pointerEvents=atL?'none':'auto';r.style.opacity=atR?'0':'1';r.style.pointerEvents=atR?'none':'auto';}l.onclick=function(){c.scrollBy({left:-220,behavior:'smooth'});};r.onclick=function(){c.scrollBy({left:220,behavior:'smooth'});};c.addEventListener('scroll',upd,{passive:true});upd();}var FB=[{name:'\uD83C\uDF0C COSMOS',repo:'cosmostheopera-site'},{name:'AIZines',repo:'aizines-app'},{name:'AIByJob',repo:'aibyjob-demo'},{name:'Redomy',repo:'redomy-demo'},{name:'VideoBate',repo:'videobate-site'},{name:'\uD83C\uDFA4 VoiceStry',repo:'voicestry-site'},{name:'FurnishThings',repo:'furnishthings-site'},{name:'BizStry',repo:'bizstry-site'},{name:'AI YHWH',repo:'aiyhwh-site'},{name:'Cloudsion',repo:'cloudsion-site'},{name:'Gameatica',repo:'gameatica-site'},{name:'UptownIT',repo:'uptownit-site'},{name:'InThisWorld',repo:'inthisworld-site'},{name:'ERPise',repo:'erpise-site'},{name:'ERPize',repo:'erpize-site'},{name:'AITSQL',repo:'aitsql-site'}];fetch(JSON_URL).then(function(r){return r.json();}).then(buildBar).catch(function(){buildBar(FB);});})()</script>
 
-<!-- Webring -->
-<div class="wb"><div class="wb-c">
-  <a class="wb-brand" href="index.html">◆ AIUNITES</a>
-  <span style="color:rgba(255,255,255,.2)">|</span>
-  <a href="https://aiunites.github.io/aizines-app/">AIZines</a>
-  <a href="https://aiunites.github.io/aibyjob-demo/">AIByJob</a>
-  <a href="https://aiunites.github.io/videobate-site/">VideoBate</a>
-  <a href="https://aiunites.github.io/voicestry-site/">VoiceStry</a>
-  <a href="https://aiunites.github.io/bodspas-site/">💪 BodSpas</a>
-  <a href="https://aiunites.github.io/inthisworld-site/">InThisWorld</a>
-  <a href="https://aiunites.github.io/cosmostheopera-site/">🌌 COSMOS</a>
-</div></div>
-
 <!-- Top bar -->
 <div class="topbar">
-  <div class="topbar-logo">◆ AIUNITES <span class="sub">UMN Studio</span></div>
+  <div class="topbar-logo">◆ AIUNITES <span class="sub">Notation Studio</span></div>
 
   <div class="add-bar">
     <button class="add-btn mnn" onclick="addBlock('MNN')" title="Add body movement notation">
@@ -227,7 +219,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--t
   </div>
 
   <div class="topbar-links">
-    <a href="movement.html">Hub</a>
+    <a href="notation.html">AIUNITES Notation</a>
     <a href="hmn-spec.html">Specs</a>
     <a href="https://aiunites.github.io/inthisworld-site/umm.html" target="_blank">VW Reference</a>
   </div>
@@ -487,7 +479,7 @@ function buildVMN_LSL(st) {
     return `// Multi:${st.cls} @PROGRESS(${pr})\nfloat p = ${pr};\nllSetVehicleFloatParam(VEHICLE_LINEAR_DEFLECTION_EFFICIENCY, 0.5*(1.0-p));\nllSetVehicleFloatParam(VEHICLE_BUOYANCY, p * 1.0);\nllSetVehicleFloatParam(VEHICLE_LINEAR_FRICTION_TIMESCALE, 4.0+(6.0*p));`;
   }
   const vc = VMN_TYPES.find(c=>c.id===st.cls);
-  const lines = [`// @VMN(${st.cls}) — UMN Studio`, `llSetVehicleType(${vc.lsl});`];
+  const lines = [`// @VMN(${st.cls}) — AIUNITES Notation Studio`, `llSetVehicleType(${vc.lsl});`];
   if (st.pit||st.rol||st.yaw) lines.push(`llSetVehicleRotationParam(VEHICLE_REFERENCE_FRAME,\n    llEuler2Rot(<${st.pit}.0,${st.rol}.0,${st.yaw}.0>*DEG_TO_RAD));`);
   if (st.fwd||st.vert) lines.push(`llSetVehicleVectorParam(VEHICLE_LINEAR_MOTOR_DIRECTION,<${st.fwd},0,${st.vert}>);`);
   if (st.cls==='Car') lines.push('llSetVehicleFlags(VEHICLE_FLAG_NO_DEFLECTION_UP);\nllSetVehicleFlags(VEHICLE_FLAG_LIMIT_ROLL_ONLY);');
@@ -1370,7 +1362,7 @@ function renderExamples() {
       <div class="ex-str">${e.str.replace(/\n/g,'<br>')}</div>
     </div>
   `).join('') + `<div style="padding:12px;text-align:center;font-size:.68rem;color:var(--gray)">
-    © 2026 AIUNITES LLC · UMN v1.0<br>
+    © 2026 AIUNITES LLC · AIUNITES Notation Studio v1.0<br>
     <a href="https://aiunites.github.io/inthisworld-site/umm.html" style="color:var(--indigo2)">Virtual World Reference →</a>
   </div>`;
 }
