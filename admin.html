@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="js/local-users.js"></script>
+<script src="js/admin-login.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
@@ -206,19 +206,10 @@ html,body{height:100%;background:var(--bg);color:#e0e7ff;font-family:var(--font-
     <div style="font-size:2.5rem;font-weight:800;color:#a5b4fc;letter-spacing:-.02em">&#9670; AIUNITES</div>
     <div style="font-size:.85rem;color:var(--dimmer);margin-top:6px;font-family:var(--font-mono)">Network Admin Dashboard</div>
   </div>
-  <div style="background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:40px 44px;width:380px;box-shadow:0 24px 60px rgba(0,0,0,.6)">
+  <div style="background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:40px 44px;width:380px;max-width:calc(100vw - 24px);box-shadow:0 24px 60px rgba(0,0,0,.6)">
     <h2 style="font-size:1.3rem;font-weight:700;color:#fff;margin-bottom:6px">Sign in</h2>
-    <p style="color:var(--dim);font-size:.85rem;margin-bottom:28px">Admin credentials required</p>
-    <div style="margin-bottom:16px">
-      <label style="display:block;font-size:.72rem;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--dim);margin-bottom:5px">Username</label>
-      <input type="text" id="lg-user" placeholder="admin" autocomplete="username" style="width:100%;background:rgba(0,0,0,.5);border:1px solid var(--border2);border-radius:8px;padding:11px 14px;color:#fff;font-size:.95rem;outline:none;font-family:var(--font-sans);box-sizing:border-box">
-    </div>
-    <div style="margin-bottom:24px">
-      <label style="display:block;font-size:.72rem;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--dim);margin-bottom:5px">Password</label>
-      <input type="password" id="lg-pass" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" autocomplete="current-password" style="width:100%;background:rgba(0,0,0,.5);border:1px solid var(--border2);border-radius:8px;padding:11px 14px;color:#fff;font-size:.95rem;outline:none;font-family:var(--font-sans);box-sizing:border-box">
-    </div>
-    <button id="lg-btn" style="width:100%;background:#6366f1;border:none;border-radius:8px;padding:13px;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;font-family:var(--font-sans)">Sign In &rarr;</button>
-    <div id="lg-err" style="color:#f87171;font-size:.8rem;margin-top:10px;display:none;text-align:center">Incorrect username or password</div>
+    <p style="color:var(--dim);font-size:.85rem;margin-bottom:24px">We'll email you a one-time code</p>
+    <div id="lg-form"></div>
   </div>
   <div style="margin-top:20px"><a href="index.html" style="color:var(--dimmer);font-size:.78rem;text-decoration:none;font-family:var(--font-mono)">&larr; Back to aiunites.com</a></div>
 </div>
@@ -634,7 +625,6 @@ html,body{height:100%;background:var(--bg);color:#e0e7ff;font-family:var(--font-
 // CONFIG
 // ══════════════════════════════════════════════════════════════════════════
 var STORAGE_KEY = 'aiunites_currentUser';
-var PW_HASH = '9f0f6d9bbe5cac864765bebf60f8fb3daa8429c86601ed7ad8b7b4f0125d52ac';
 var BASE_PATH = 'C:/Users/tombh/Documents/GitHub';
 var IS_LOCAL = (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
 
@@ -706,37 +696,12 @@ function fetchText(key, cb) {
 }
 
 // ══════════════════════════════════════════════════════════════════════════
-// AUTH — SHA-256
+// AUTH — emailed one-time code (js/admin-login.js)
 // ══════════════════════════════════════════════════════════════════════════
-async function sha256(msg) {
-  var buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(msg));
-  return Array.from(new Uint8Array(buf)).map(function(b){ return b.toString(16).padStart(2,'0'); }).join('');
-}
-
-function isAdmin() {
-  try { var u = JSON.parse(localStorage.getItem(STORAGE_KEY)); return u && u.isAdmin === true; }
-  catch(e) { return false; }
-}
-
-// Login
-document.getElementById('lg-btn').addEventListener('click', doLogin);
-document.getElementById('lg-pass').addEventListener('keydown', function(e){ if(e.key==='Enter') doLogin(); });
-
-async function doLogin() {
-  var u = document.getElementById('lg-user').value.trim();
-  var p = document.getElementById('lg-pass').value;
-  var hash = await sha256(p);
-  if (u === 'tom' && hash === PW_HASH) {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({username:'admin',displayName:'Tom',isAdmin:true,loginTime:Date.now()}));
-    showAdmin();
-  } else {
-    document.getElementById('lg-err').style.display = 'block';
-    document.getElementById('lg-pass').value = '';
-  }
-}
+function isAdmin() { return AIUAdmin.isAdmin(); }
 
 document.getElementById('sb-logout').addEventListener('click', function(){
-  if(confirm('Sign out?')){ localStorage.removeItem(STORAGE_KEY); location.reload(); }
+  if(confirm('Sign out?')){ AIUAdmin.signOut().then(function(){ location.reload(); }); }
 });
 
 // ══════════════════════════════════════════════════════════════════════════
@@ -1740,10 +1705,11 @@ async function loadSeoDigestReport(key) {
 
 if (isAdmin()) {
   showAdmin();
+  AIUAdmin.verify().then(function(ok){ if(!ok) location.reload(); });
 } else {
   var lp=document.getElementById('au-login-page');
   if (lp) lp.style.display='flex';
-  setTimeout(function(){ var u=document.getElementById('lg-user'); if(u) u.focus(); },100);
+  AIUAdmin.mount(document.getElementById('lg-form'), showAdmin);
 }
 </script>
 </body>

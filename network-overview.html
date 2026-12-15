@@ -4,16 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <!-- Admin gate -->
+  <!-- Admin gate: emailed one-time code, see js/admin-login.js -->
+  <script src="js/admin-login.js"></script>
   <script>
-    (function(){
-      var ok = false;
-      if (localStorage.getItem('aiunites_stats_auth') === '1') ok = true;
-      if (location.search.indexOf('admin=1') !== -1) { localStorage.setItem('aiunites_stats_auth','1'); ok = true; }
-      var keys = ['aiunites_currentUser','videobate_currentUser','aibyjob_currentUser','redomy_currentUser'];
-      for (var i=0;i<keys.length;i++){ try{var u=JSON.parse(localStorage.getItem(keys[i]));if(u&&u.isAdmin){ok=true;break;}}catch(e){} }
-      if (!ok) location.replace('index.html?admin=login&next=network-overview.html');
-    })();
+    if (!AIUAdmin.isAdmin()) location.replace('index.html?admin=login&next=network-overview.html');
+    else AIUAdmin.verify().then(function(ok) { if (!ok) location.replace('index.html?admin=login&next=network-overview.html'); });
   </script>
   <title>AIUNITES Network Overview</title>
   <style>

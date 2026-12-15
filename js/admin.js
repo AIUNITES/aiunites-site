@@ -4,8 +4,7 @@
  * Triggered by: triple-click on logo, or ?admin=1 URL param
  * Auth stored in localStorage as aiunites_currentUser
  *
- * Local admin credentials are in js/local-users.js (gitignored)
- * Fallback demo admin: username=admin, password=aiunites2026
+ * Sign-in is an emailed one-time code: js/admin-login.js (load it first)
  */
 
 (function() {
@@ -14,19 +13,8 @@
   var STORAGE_KEY = 'aiunites_currentUser';
   var SESSION_KEY = 'aiunites_admin_session';
 
-  function getAdminCreds() {
-    if (typeof LOCAL_USERS !== 'undefined' && LOCAL_USERS.admin) {
-      return LOCAL_USERS.admin;
-    }
-    // No fallback - credentials must be in js/local-users.js
-    return null;
-  }
-
   function isAdmin() {
-    try {
-      var u = JSON.parse(localStorage.getItem(STORAGE_KEY));
-      return u && u.isAdmin === true;
-    } catch(e) { return false; }
+    return !!window.AIUAdmin && AIUAdmin.isAdmin();
   }
 
   function getCurrentUser() {
@@ -46,22 +34,10 @@
     } catch(e) { return false; }
   }
 
-  function login(username, password) {
-    var creds = getAdminCreds();
-    if (!creds) return false;
-    if (username === creds.username && password === creds.password) {
-      var user = { username: creds.username, displayName: creds.displayName || 'Admin', isAdmin: true, loginTime: Date.now() };
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(user));
-      localStorage.setItem(SESSION_KEY, '1');
-      return true;
-    }
-    return false;
-  }
-
   function logout() {
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem(SESSION_KEY);
-    localStorage.removeItem('aiunites_stats_auth');
+    if (window.AIUAdmin) AIUAdmin.signOut();
     hideToolbar();
   }
 
@@ -692,41 +668,20 @@
         '<h2>&#9670; AIUNITES Admin</h2>' +
         '<p>Sign in to access network reports and tools</p>' +
         '<button class="au-demo-btn" id="au-demo-login" style="width:100%;background:rgba(99,102,241,.15);border:1px solid rgba(99,102,241,.35);color:#c4b5fd;border-radius:6px;padding:10px;font-size:13px;font-weight:600;cursor:pointer;margin-bottom:16px;font-family:inherit;">&#128065; Try Demo &#8212; No Account Needed</button>' +
-        '<label>Username</label>' +
-        '<input type="text" id="au-username" placeholder="admin" autocomplete="username">' +
-        '<label>Password</label>' +
-        '<input type="password" id="au-password" placeholder="&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;" autocomplete="current-password">' +
-        '<button class="au-login-btn" id="au-login-submit">Sign In</button>' +
-        '<div class="au-login-err" id="au-login-err">Incorrect username or password</div>' +
+        '<div id="au-login-form"></div>' +
         '<span class="au-cancel" id="au-cancel">Cancel</span>' +
       '</div>';
     document.body.appendChild(overlay);
 
-    var userInput = document.getElementById('au-username');
-    var passInput = document.getElementById('au-password');
-    var errEl     = document.getElementById('au-login-err');
-
-    document.getElementById('au-login-submit').addEventListener('click', function() {
-      if (login(userInput.value.trim(), passInput.value)) {
-        overlay.remove();
-        showToolbar();
-        var nextMatch = window.location.search.match(/[?&]next=([^&]+)/);
-        if (nextMatch) {
-          window.location.href = decodeURIComponent(nextMatch[1]);
-        } else if (window.location.pathname.indexOf('network-stats') !== -1 ||
-                   window.location.pathname.indexOf('network-overview') !== -1) {
-          location.reload();
-        }
-      } else {
-        errEl.style.display = 'block';
-        passInput.value = '';
-        passInput.focus();
-      }
+    AIUAdmin.mount(document.getElementById('au-login-form'), function() {
+      overlay.remove();
+      showToolbar();
+      // Only a page of this site may follow the sign-in
+      var nextMatch = window.location.search.match(/[?&]next=([\w-]+\.html)(?:&|$)/);
+      if (nextMatch) window.location.href = nextMatch[1];
+      else location.reload();
     });
 
-    passInput.addEventListener('keydown', function(e) {
-      if (e.key === 'Enter') document.getElementById('au-login-submit').click();
-    });
     document.getElementById('au-demo-login').addEventListener('click', function() {
       loginAsDemo();
       overlay.remove();
@@ -736,7 +691,6 @@
     });
     document.getElementById('au-cancel').addEventListener('click', function() { overlay.remove(); });
     overlay.addEventListener('click', function(e) { if (e.target === overlay) overlay.remove(); });
-    setTimeout(function() { userInput.focus(); }, 100);
   }
 
   // -------------------------------------------------------
@@ -864,6 +818,7 @@
     injectNavButton();
     if (isAdmin()) {
       showToolbar();
+      AIUAdmin.verify().then(function(ok) { if (!ok) location.reload(); });
     } else {
       setupTrigger();
     }
