@@ -1,17 +1,18 @@
 ﻿# AIUNITES SEO Audit
-Generated: December 12, 2026
+Generated: December 19, 2026
 
 | Site | Score | Pages | Indexed | Issues | Top Problem |
 |------|-------|-------|---------|--------|-------------|
-| Gameatica | 202 | 52 | 18 | 101 | THIN_CONTENT |
+| Gameatica | 204 | 52 | 18 | 102 | THIN_CONTENT |
 | InThisWorld | 202 | 42 | 7 | 116 | NO_SCHEMA |
-| AIUNITES | 101 | 29 | 10 | 58 |  |
-| Redomy | 64 | 15 | 6 | 32 | NO_H1 |
-| COSMOS the OPERA | 23 | 33 | 2 | 16 |  |
+| AIUNITES | 104 | 30 | 10 | 61 |  |
+| Redomy | 64 | 15 | 8 | 32 | NO_H1 |
+| COSMOS the OPERA | 23 | 33 | 3 | 16 |  |
 | AIByJob | 20 | 10 | 4 | 10 | THIN_CONTENT |
 | VoiceStry | 16 | 16 | 16 | 15 | LONG_DESC |
-| BodSpas | 13 | 7 | 2 | 7 | LONG_DESC |
+| BodSpas | 14 | 7 | 2 | 8 | LONG_DESC |
 | VideoBate | 11 | 7 | 5 | 4 | LOW_CONTENT |
+| AI YHWH | 5 | 3 | 2 | 5 | LONG_DESC |
 | UptownIT | 4 | 2 | 2 | 2 | LONG_DESC |
 | Cloudsion | 4 | 3 | 2 | 2 |  |
 | ERPise | 4 | 3 | 2 | 4 |  |
@@ -19,12 +20,11 @@ Generated: December 12, 2026
 | AIZines | 2 | 3 | 3 | 2 | LONG_DESC |
 | FurnishThings | 2 | 6 | 2 | 1 |  |
 | AITSQL | 1 | 2 | 2 | 1 |  |
-| AI YHWH | 1 | 2 | 1 | 1 | LONG_DESC |
 | BizStry | 0 | 1 | 1 | 0 |  |
 
 ## Issues by Site
 
-### Gameatica - Score 202
+### Gameatica - Score 204
 
 **sentences.html** - https://gameatica.com/games/sentences.html
 - [CRITICAL] Thin content: ~82 words (min 300 for indexing)
@@ -163,6 +163,9 @@ Generated: December 12, 2026
 - [CRITICAL] Thin content: ~67 words (min 300 for indexing)
 - [MEDIUM] Meta description too long (488 chars, max 165)
 
+**index.html** - https://gameatica.com/
+- [HIGH] Low word count: ~288 words (recommend 300+)
+
 **analogies.html** - https://gameatica.com/games/analogies.html
 - [CRITICAL] Thin content: ~69 words (min 300 for indexing)
 - [MEDIUM] Meta description too long (716 chars, max 165)
@@ -233,24 +236,24 @@ Generated: December 12, 2026
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~144 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~148 words (min 300 for indexing)
 
 **floor-plans.html** - https://inthisworld.com/studio/floor-plans.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~117 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~121 words (min 300 for indexing)
 
 **holidays.html** - https://inthisworld.com/studio/holidays.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [HIGH] Low word count: ~240 words (recommend 300+)
+- [HIGH] Low word count: ~244 words (recommend 300+)
 
 **media.html** - https://inthisworld.com/studio/media.html
 - [MEDIUM] Missing Google Analytics tag
 - [MEDIUM] No JSON-LD schema markup
-- [HIGH] Low word count: ~212 words (recommend 300+)
+- [HIGH] Low word count: ~216 words (recommend 300+)
 
 **index.html** - https://inthisworld.com/studio/
 - [MEDIUM] Missing Google Analytics tag
@@ -261,24 +264,24 @@ Generated: December 12, 2026
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [HIGH] Low word count: ~212 words (recommend 300+)
+- [HIGH] Low word count: ~216 words (recommend 300+)
 
 **animated-objects.html** - https://inthisworld.com/studio/animated-objects.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~117 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~121 words (min 300 for indexing)
 
 **art.html** - https://inthisworld.com/studio/art.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~118 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~122 words (min 300 for indexing)
 
 **building-parts.html** - https://inthisworld.com/studio/building-parts.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
-- [CRITICAL] Thin content: ~106 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~110 words (min 300 for indexing)
 - [MEDIUM] Title too long (67 chars, max 65)
 - [HIGH] Missing og:image meta tag
 
@@ -289,13 +292,13 @@ Generated: December 12, 2026
 **participate.html** - https://inthisworld.com/studio/participate.html
 - [MEDIUM] Missing Google Analytics tag
 - [MEDIUM] No JSON-LD schema markup
-- [HIGH] Low word count: ~270 words (recommend 300+)
+- [HIGH] Low word count: ~274 words (recommend 300+)
 
 **vehicles.html** - https://inthisworld.com/studio/vehicles.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~151 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~155 words (min 300 for indexing)
 
 **vehicles-gadgets.html** - https://inthisworld.com/studio/vehicles-gadgets.html
 - [MEDIUM] Missing Google Analytics tag
@@ -329,19 +332,19 @@ Generated: December 12, 2026
 **structures.html** - https://inthisworld.com/studio/structures.html
 - [MEDIUM] Missing Google Analytics tag
 - [MEDIUM] No JSON-LD schema markup
-- [HIGH] Low word count: ~293 words (recommend 300+)
+- [HIGH] Low word count: ~297 words (recommend 300+)
 
 **textures.html** - https://inthisworld.com/studio/textures.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~105 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~109 words (min 300 for indexing)
 
 **terrain.html** - https://inthisworld.com/studio/terrain.html
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~117 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~121 words (min 300 for indexing)
 
 **air-race.html** - https://inthisworld.com/games/air-race.html
 - [CRITICAL] Thin content: ~82 words (min 300 for indexing)
@@ -371,7 +374,7 @@ Generated: December 12, 2026
 - [MEDIUM] Multiple H1 tags found (2)
 
 **umm.html** - https://inthisworld.com/umm.html
-- [MEDIUM] Meta description too long (184 chars, max 165)
+- [MEDIUM] Meta description too long (177 chars, max 165)
 
 **mnn-avatar.html** - https://inthisworld.com/mnn-avatar.html
 - [CRITICAL] Thin content: ~72 words (min 300 for indexing)
@@ -400,7 +403,7 @@ Generated: December 12, 2026
 - [MEDIUM] No JSON-LD schema markup
 - [MEDIUM] Missing Google Analytics tag
 - [HIGH] Missing og:image meta tag
-- [CRITICAL] Thin content: ~119 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~123 words (min 300 for indexing)
 
 **space-station.html** - https://inthisworld.com/rooms/space-station.html
 - [CRITICAL] Thin content: ~52 words (min 300 for indexing)
@@ -425,13 +428,13 @@ Generated: December 12, 2026
 - [CRITICAL] Thin content: ~44 words (min 300 for indexing)
 - [HIGH] Title too short (28 chars, min 30)
 
-### AIUNITES - Score 101
+### AIUNITES - Score 104
 
 **legal.html** - https://aiunites.com/legal.html
 - [HIGH] Meta description too short (76 chars, min 80)
 
 **movement.html** - https://aiunites.com/movement.html
-- [MEDIUM] Meta description too long (201 chars, max 165)
+- [MEDIUM] Meta description too long (205 chars, max 165)
 
 **googled9d9a485d256e459.html** - https://aiunites.com/googled9d9a485d256e459.html
 - [CRITICAL] Thin content: ~2 words (min 300 for indexing)
@@ -444,23 +447,28 @@ Generated: December 12, 2026
 - [HIGH] Missing canonical tag
 
 **hmn-spec.html** - https://aiunites.com/hmn-spec.html
-- [MEDIUM] Meta description too long (243 chars, max 165)
+- [MEDIUM] Meta description too long (247 chars, max 165)
 
-**notation-studio.html** - https://aiunites.com/notation-studio.html
-- [CRITICAL] Thin content: ~88 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
+**my-ai-profile-builder.html** - https://aiunites.com/my-ai-profile-builder.html
+- [CRITICAL] Thin content: ~43 words (min 300 for indexing)
+- [MEDIUM] Meta description too long (179 chars, max 165)
+
+**notation.html** - https://aiunites.com/notation.html
+- [MEDIUM] Meta description too long (167 chars, max 165)
+- [MEDIUM] Title too long (73 chars, max 65)
 
 **press.html** - https://aiunites.com/press.html
 - [MEDIUM] Meta description too long (178 chars, max 165)
 - [MEDIUM] Title too long (75 chars, max 65)
 
 **spec.html** - https://aiunites.com/spec.html
-- [MEDIUM] Meta description too long (279 chars, max 165)
-- [MEDIUM] Title too long (85 chars, max 65)
+- [MEDIUM] Meta description too long (283 chars, max 165)
+- [MEDIUM] Title too long (89 chars, max 65)
 
-**my-ai-profile-builder.html** - https://aiunites.com/my-ai-profile-builder.html
-- [CRITICAL] Thin content: ~41 words (min 300 for indexing)
-- [MEDIUM] Meta description too long (179 chars, max 165)
+**notation-studio.html** - https://aiunites.com/notation-studio.html
+- [CRITICAL] Thin content: ~85 words (min 300 for indexing)
+- [HIGH] Missing H1 heading
+- [MEDIUM] Title too long (80 chars, max 65)
 
 **my-ai-profile.html** - https://aiunites.com/my-ai-profile.html
 - [MEDIUM] Meta description too long (197 chars, max 165)
@@ -472,10 +480,6 @@ Generated: December 12, 2026
 - [HIGH] Missing canonical tag
 - [HIGH] Title too short (25 chars, min 30)
 - [HIGH] Meta description too short (65 chars, min 80)
-
-**consulting.html** - https://aiunites.com/consulting.html
-- [MEDIUM] Meta description too long (173 chars, max 165)
-- [MEDIUM] Title too long (67 chars, max 65)
 
 **article-binary-universe.html** - https://aiunites.com/article-binary-universe.html
 - [MEDIUM] Meta description too long (229 chars, max 165)
@@ -508,10 +512,9 @@ Generated: December 12, 2026
 - [HIGH] Missing canonical tag
 - [HIGH] Meta description too short (65 chars, min 80)
 
-**articles.html** - https://aiunites.com/articles.html
-- [CRITICAL] Thin content: ~12 words (min 300 for indexing)
-- [HIGH] Missing H1 heading
-- [HIGH] Meta description too short (65 chars, min 80)
+**article-local-first-architecture.html** - https://aiunites.com/article-local-first-architecture.html
+- [MEDIUM] Meta description too long (250 chars, max 165)
+- [MEDIUM] Title too long (74 chars, max 65)
 
 **automation-live.html** - https://aiunites.com/automation-live.html
 - [CRITICAL] Thin content: ~14 words (min 300 for indexing)
@@ -521,12 +524,14 @@ Generated: December 12, 2026
 **builder.html** - https://aiunites.com/builder.html
 - [HIGH] Missing H1 heading
 
-**article-vrn-vocal-notation.html** - https://aiunites.com/article-vrn-vocal-notation.html
-- [MEDIUM] Meta description too long (288 chars, max 165)
+**consulting.html** - https://aiunites.com/consulting.html
+- [MEDIUM] Meta description too long (173 chars, max 165)
+- [MEDIUM] Title too long (67 chars, max 65)
 
-**article-local-first-architecture.html** - https://aiunites.com/article-local-first-architecture.html
-- [MEDIUM] Meta description too long (250 chars, max 165)
-- [MEDIUM] Title too long (74 chars, max 65)
+**articles.html** - https://aiunites.com/articles.html
+- [CRITICAL] Thin content: ~12 words (min 300 for indexing)
+- [HIGH] Missing H1 heading
+- [HIGH] Meta description too short (65 chars, min 80)
 
 **article-middleware-philosophy.html** - https://aiunites.com/article-middleware-philosophy.html
 - [MEDIUM] Meta description too long (214 chars, max 165)
@@ -534,6 +539,9 @@ Generated: December 12, 2026
 **article-movement-babel.html** - https://aiunites.com/article-movement-babel.html
 - [MEDIUM] Meta description too long (229 chars, max 165)
 - [MEDIUM] Title too long (120 chars, max 65)
+
+**article-vrn-vocal-notation.html** - https://aiunites.com/article-vrn-vocal-notation.html
+- [MEDIUM] Meta description too long (288 chars, max 165)
 
 ### Redomy - Score 64
 
@@ -710,13 +718,14 @@ Generated: December 12, 2026
 **learn.html** - https://voicestry.com/learn.html
 - [MEDIUM] Title too long (68 chars, max 65)
 
-### BodSpas - Score 13
+### BodSpas - Score 14
 
 **press.html** - https://bodspas.com/press.html
-- [MEDIUM] Meta description too long (227 chars, max 165)
+- [MEDIUM] Meta description too long (235 chars, max 165)
+- [MEDIUM] Title too long (69 chars, max 65)
 
 **scrapbook.html** - https://bodspas.com/scrapbook.html
-- [CRITICAL] Thin content: ~177 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~172 words (min 300 for indexing)
 
 **log.html** - https://bodspas.com/log.html
 - [MEDIUM] Multiple H1 tags found (2)
@@ -727,21 +736,34 @@ Generated: December 12, 2026
 - [HIGH] Missing H1 heading
 
 **bodwave.html** - https://bodspas.com/bodwave.html
-- [MEDIUM] Meta description too long (226 chars, max 165)
+- [MEDIUM] Meta description too long (230 chars, max 165)
 
 ### VideoBate - Score 11
 
 **profile.html** - https://videobate.com/profile.html
-- [HIGH] Low word count: ~287 words (recommend 300+)
+- [HIGH] Low word count: ~292 words (recommend 300+)
 
 **quiz.html** - https://videobate.com/quiz.html
 - [CRITICAL] Thin content: ~56 words (min 300 for indexing)
 
 **reset-password.html** - https://videobate.com/reset-password.html
-- [CRITICAL] Thin content: ~66 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~33 words (min 300 for indexing)
 
 **leaderboard.html** - https://videobate.com/leaderboard.html
-- [CRITICAL] Thin content: ~40 words (min 300 for indexing)
+- [CRITICAL] Thin content: ~31 words (min 300 for indexing)
+
+### AI YHWH - Score 5
+
+**qa.html** - https://aiyhwh.com/qa.html
+- [MEDIUM] Meta description too long (168 chars, max 165)
+
+**passages.html** - https://aiyhwh.com/passages.html
+- [MEDIUM] No JSON-LD schema markup
+- [MEDIUM] Meta description too long (215 chars, max 165)
+- [MEDIUM] Title too long (80 chars, max 65)
+
+**index.html** - https://aiyhwh.com/
+- [MEDIUM] Meta description too long (185 chars, max 165)
 
 ### UptownIT - Score 4
 
@@ -789,17 +811,12 @@ Generated: December 12, 2026
 ### FurnishThings - Score 2
 
 **index.html** - https://furnishthings.com/
-- [HIGH] Low word count: ~254 words (recommend 300+)
+- [HIGH] Low word count: ~255 words (recommend 300+)
 
 ### AITSQL - Score 1
 
 **audit.html** - https://aitsql.com/audit.html
 - [MEDIUM] Meta description too long (223 chars, max 165)
-
-### AI YHWH - Score 1
-
-**qa.html** - https://aiyhwh.com/qa.html
-- [MEDIUM] Meta description too long (168 chars, max 165)
 
 ---
 Generated by seo-audit.ps1 | AIUNITES LLC

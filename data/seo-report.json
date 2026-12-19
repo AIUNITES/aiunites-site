@@ -1,18 +1,18 @@
 ﻿{
-    "generated":  "2026-12-12T07:01:37",
-    "generatedFmt":  "Dec 12, 2026 7:01AM",
-    "totalIssues":  375,
+    "generated":  "2026-12-19T07:02:15",
+    "generatedFmt":  "Dec 19, 2026 7:02AM",
+    "totalIssues":  384,
     "sites":  {
                   "aiunites.com":  {
                                        "name":  "AIUNITES",
                                        "domain":  "aiunites.com",
-                                       "totalScore":  101,
-                                       "pageCount":  29,
+                                       "totalScore":  104,
+                                       "pageCount":  30,
                                        "indexed":  10,
-                                       "clicks":  0,
-                                       "impressions":  9,
-                                       "avgPosition":  17.2,
-                                       "topQuery":  "gym",
+                                       "clicks":  1,
+                                       "impressions":  22,
+                                       "avgPosition":  27.8,
+                                       "topQuery":  "webnya mana",
                                        "pages":  [
                                                      {
                                                          "file":  "acp-builder.html",
@@ -288,7 +288,7 @@
                                                                         }
                                                                     ],
                                                          "title":  "HMN Builder — Human Movement Notation | AIUNITES",
-                                                         "desc":  "Build an MNN (Muscular Neuro Notation) string interactively. Pick muscles, set joint angles, choose a movement pattern. Copy the result anywhere."
+                                                         "desc":  "Build an HMN-MNN (Muscular Neuro Notation) string interactively. Pick muscles, set joint angles, choose a movement pattern. Copy the result anywhere."
                                                      },
                                                      {
                                                          "file":  "consulting.html",
@@ -376,11 +376,11 @@
                                                                         {
                                                                             "code":  "LONG_DESC",
                                                                             "sev":  1,
-                                                                            "msg":  "Meta description too long (243 chars, max 165)"
+                                                                            "msg":  "Meta description too long (247 chars, max 165)"
                                                                         }
                                                                     ],
                                                          "title":  "HMN Specification v1.2 — Human Movement Notation | AIUNITES",
-                                                         "desc":  "Human Movement Notation (HMN) v1.2 — the umbrella specification for MNN, VRN, and VNN. Architecture, design principles, shared grammar, Avatar Surface Layer, cross-protocol interoperability, prior art analysis, and implementation requirements."
+                                                         "desc":  "Human Movement Notation (HMN) v1.2 — the umbrella specification for HMN-MNN, VRN, and VNN. Architecture, design principles, shared grammar, Avatar Surface Layer, cross-protocol interoperability, prior art analysis, and implementation requirements."
                                                      },
                                                      {
                                                          "file":  "identity.html",
@@ -424,11 +424,11 @@
                                                                         {
                                                                             "code":  "LONG_DESC",
                                                                             "sev":  1,
-                                                                            "msg":  "Meta description too long (201 chars, max 165)"
+                                                                            "msg":  "Meta description too long (205 chars, max 165)"
                                                                         }
                                                                     ],
                                                          "title":  "HMN — Human Movement Notation | AIUNITES",
-                                                         "desc":  "HMN (Human Movement Notation) is the AIUNITES family of open protocols for encoding human movement as plain text. MNN for body movement, VRN for voice, VNN for AI synthesis. Write once, use everywhere."
+                                                         "desc":  "HMN (Human Movement Notation) is the AIUNITES family of open protocols for encoding human movement as plain text. HMN-MNN for body movement, VRN for voice, VNN for AI synthesis. Write once, use everywhere."
                                                      },
                                                      {
                                                          "file":  "my-ai-profile-builder.html",
@@ -443,7 +443,7 @@
                                                                         {
                                                                             "code":  "THIN_CONTENT",
                                                                             "sev":  3,
-                                                                            "msg":  "Thin content: ~41 words (min 300 for indexing)"
+                                                                            "msg":  "Thin content: ~43 words (min 300 for indexing)"
                                                                         }
                                                                     ],
                                                          "title":  "AI Profile Builder — Free Tool to Personalize Any AI | AIUNITES",
@@ -515,8 +515,13 @@
                                                      {
                                                          "file":  "notation-studio.html",
                                                          "url":  "https://aiunites.com/notation-studio.html",
-                                                         "score":  5,
+                                                         "score":  6,
                                                          "issues":  [
+                                                                        {
+                                                                            "code":  "LONG_TITLE",
+                                                                            "sev":  1,
+                                                                            "msg":  "Title too long (80 chars, max 65)"
+                                                                        },
                                                                         {
                                                                             "code":  "NO_H1",
                                                                             "sev":  2,
@@ -525,11 +530,30 @@
                                                                         {
                                                                             "code":  "THIN_CONTENT",
                                                                             "sev":  3,
-                                                                            "msg":  "Thin content: ~88 words (min 300 for indexing)"
+                                                                            "msg":  "Thin content: ~85 words (min 300 for indexing)"
                                                                         }
                                                                     ],
-                                                         "title":  "UMN Studio — Universal Movement Notation | AIUNITES",
-                                                         "desc":  "Build MNN, FNN, VMN, and VRN notation strings interactively. UMN: Universal Movement Notation — one studio for every kind of movement."
+                                                         "title":  "AIUNITES Notation Studio | Build Body, Face, Voice, Vehicle \u0026amp; World Notation",
+                                                         "desc":  "Build AIUNITES Notation strings interactively: HMN-MNN body, FNN face, VRN voice, VMN vehicles, BEN buildings and ENS environment, in one studio."
+                                                     },
+                                                     {
+                                                         "file":  "notation.html",
+                                                         "url":  "https://aiunites.com/notation.html",
+                                                         "score":  2,
+                                                         "issues":  [
+                                                                        {
+                                                                            "code":  "LONG_TITLE",
+                                                                            "sev":  1,
+                                                                            "msg":  "Title too long (73 chars, max 65)"
+                                                                        },
+                                                                        {
+                                                                            "code":  "LONG_DESC",
+                                                                            "sev":  1,
+                                                                            "msg":  "Meta description too long (167 chars, max 165)"
+                                                                        }
+                                                                    ],
+                                                         "title":  "AIUNITES Notation \u0026mdash; Uniting the World\u0027s Separate Notations, with AI",
+                                                         "desc":  "One plain-text language for how bodies, faces, voices and things move. Joins clinical, motion-capture, FACS, voice and 3D formats; 72-99.8% smaller than JSON or mocap."
                                                      },
                                                      {
                                                          "file":  "press.html",
@@ -558,19 +582,19 @@
                                                                         {
                                                                             "code":  "LONG_TITLE",
                                                                             "sev":  1,
-                                                                            "msg":  "Title too long (85 chars, max 65)"
+                                                                            "msg":  "Title too long (89 chars, max 65)"
                                                                         },
                                                                         {
                                                                             "code":  "LONG_DESC",
                                                                             "sev":  1,
-                                                                            "msg":  "Meta description too long (279 chars, max 165)"
+                                                                            "msg":  "Meta description too long (283 chars, max 165)"
                                                                         }
                                                                     ],
-                                                         "title":  "MNN, VRN \u0026 VNN Notation Specification | AIUNITES — Movement, Voice \u0026 Neural Protocols",
-                                                         "desc":  "Technical specification for MNN (Muscular Neuro Notation), VRN (Vocal Resonance Notation), and VNN (Vocal Neuro Notation). Open text formats for human movement, vocal production, and the cranial nerve pathways that execute them. Machine-parseable, human-readable, vendor-neutral."
+                                                         "title":  "HMN-MNN, VRN \u0026 VNN Notation Specification | AIUNITES — Movement, Voice \u0026 Neural Protocols",
+                                                         "desc":  "Technical specification for HMN-MNN (Muscular Neuro Notation), VRN (Vocal Resonance Notation), and VNN (Vocal Neuro Notation). Open text formats for human movement, vocal production, and the cranial nerve pathways that execute them. Machine-parseable, human-readable, vendor-neutral."
                                                      }
                                                  ],
-                                       "auditDate":  "2026-12-12"
+                                       "auditDate":  "2026-12-19"
                                    },
                   "aibyjob.com":  {
                                       "name":  "AIByJob",
@@ -579,8 +603,8 @@
                                       "pageCount":  10,
                                       "indexed":  4,
                                       "clicks":  0,
-                                      "impressions":  55,
-                                      "avgPosition":  49.1,
+                                      "impressions":  48,
+                                      "avgPosition":  48.6,
                                       "topQuery":  "ai agent brief template",
                                       "pages":  [
                                                     {
@@ -726,7 +750,7 @@
                                                         "desc":  "lead-qualification - AIByJob helps professionals find the right AI tools for their specific job role. Discover AI tools for marketing, legal,"
                                                     }
                                                 ],
-                                      "auditDate":  "2026-12-12"
+                                      "auditDate":  "2026-12-19"
                                   },
                   "aitsql.com":  {
                                      "name":  "AITSQL",
@@ -735,8 +759,8 @@
                                      "pageCount":  2,
                                      "indexed":  2,
                                      "clicks":  0,
-                                     "impressions":  33,
-                                     "avgPosition":  55.7,
+                                     "impressions":  24,
+                                     "avgPosition":  54.6,
                                      "topQuery":  "ai sql server optimisation",
                                      "pages":  [
                                                    {
@@ -764,14 +788,14 @@
                                                        "desc":  "AI SQL optimizer for SQL Server: tune slow T-SQL, read execution plans and fix indexes with scripts built by a working DBA. Faster queries, free to try."
                                                    }
                                                ],
-                                     "auditDate":  "2026-12-12"
+                                     "auditDate":  "2026-12-19"
                                  },
                   "aiyhwh.com":  {
                                      "name":  "AI YHWH",
                                      "domain":  "aiyhwh.com",
-                                     "totalScore":  1,
-                                     "pageCount":  2,
-                                     "indexed":  1,
+                                     "totalScore":  5,
+                                     "pageCount":  3,
+                                     "indexed":  2,
                                      "clicks":  0,
                                      "impressions":  1,
                                      "avgPosition":  5,
@@ -780,12 +804,40 @@
                                                    {
                                                        "file":  "index.html",
                                                        "url":  "https://aiyhwh.com/",
-                                                       "score":  0,
+                                                       "score":  1,
                                                        "issues":  [
-
+                                                                      {
+                                                                          "code":  "LONG_DESC",
+                                                                          "sev":  1,
+                                                                          "msg":  "Meta description too long (185 chars, max 165)"
+                                                                      }
                                                                   ],
-                                                       "title":  "Yahweh AI — Explore the Bible with AI-Powered Insights",
-                                                       "desc":  "Yahweh AI helps you explore the Bible: uncover hidden patterns, cross-references and deeper meaning in Scripture. Free to search, no signup needed."
+                                                       "title":  "Yahweh AI — See What the Bible\u0027s Original Words Mean",
+                                                       "desc":  "Read famous Bible passages side by side with a plain-English rendering, and tap key Hebrew and Greek words to see their full range of meaning and how translators chose. Free, no signup."
+                                                   },
+                                                   {
+                                                       "file":  "passages.html",
+                                                       "url":  "https://aiyhwh.com/passages.html",
+                                                       "score":  3,
+                                                       "issues":  [
+                                                                      {
+                                                                          "code":  "LONG_TITLE",
+                                                                          "sev":  1,
+                                                                          "msg":  "Title too long (80 chars, max 65)"
+                                                                      },
+                                                                      {
+                                                                          "code":  "LONG_DESC",
+                                                                          "sev":  1,
+                                                                          "msg":  "Meta description too long (215 chars, max 165)"
+                                                                      },
+                                                                      {
+                                                                          "code":  "NO_SCHEMA",
+                                                                          "sev":  1,
+                                                                          "msg":  "No JSON-LD schema markup"
+                                                                      }
+                                                                  ],
+                                                       "title":  "Passage Explorer — Hebrew \u0026amp; Greek Words Behind Famous Bible Verses | AI YHWH",
+                                                       "desc":  "Genesis 1, Exodus 3, 6, 20 and 34, Psalm 23, Micah 6:8 and John 1 side by side in the King James Version and plain English. Tap key words to see the Hebrew or Greek, the Strong\u0027s number, and how translations differ."
                                                    },
                                                    {
                                                        "file":  "qa.html",
@@ -802,7 +854,7 @@
                                                        "desc":  "Honest answers to the hardest biblical questions. Communion and cannibalism, the Trinity, hell, contradictions — answered with scholarly rigor and intellectual honesty."
                                                    }
                                                ],
-                                     "auditDate":  "2026-12-12"
+                                     "auditDate":  "2026-12-19"
                                  },
                   "aizines.com":  {
                                       "name":  "AIZines",
@@ -810,9 +862,9 @@
                                       "totalScore":  2,
                                       "pageCount":  3,
                                       "indexed":  3,
-                                      "clicks":  32,
-                                      "impressions":  149,
-                                      "avgPosition":  18.4,
+                                      "clicks":  30,
+                                      "impressions":  156,
+                                      "avgPosition":  23.7,
                                       "topQuery":  "aizine",
                                       "pages":  [
                                                     {
@@ -854,7 +906,7 @@
                                                         "desc":  "Write for AIZines — pitch or submit an article about AI, digital publishing, zines, or the creator economy. Get published, get your byline, and reach a growing AI-curious audience."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-12-12"
+                                      "auditDate":  "2026-12-19"
                                   },
                   "bizstry.com":  {
                                       "name":  "BizStry",
@@ -878,12 +930,12 @@
                                                         "desc":  "Form your LLC in minutes. BizStry makes starting a business simple with fast formation, registered agent services, and ongoing compliance support."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-12-12"
+                                      "auditDate":  "2026-12-19"
                                   },
                   "bodspas.com":  {
                                       "name":  "BodSpas",
                                       "domain":  "bodspas.com",
-                                      "totalScore":  13,
+                                      "totalScore":  14,
                                       "pageCount":  7,
                                       "indexed":  2,
                                       "clicks":  0,
@@ -908,7 +960,7 @@
                                                                        }
                                                                    ],
                                                         "title":  "BodWave Avatar — Muscle Focus Trainer | BodSpas",
-                                                        "desc":  "See exactly which muscles fire during each exercise. BodWave Avatar shows correct vs. compensation muscle activation patterns using MNN notation."
+                                                        "desc":  "See exactly which muscles fire during each exercise. BodWave Avatar shows correct vs. compensation muscle activation patterns using HMN-MNN notation."
                                                     },
                                                     {
                                                         "file":  "bodwave.html",
@@ -918,11 +970,11 @@
                                                                        {
                                                                            "code":  "LONG_DESC",
                                                                            "sev":  1,
-                                                                           "msg":  "Meta description too long (226 chars, max 165)"
+                                                                           "msg":  "Meta description too long (230 chars, max 165)"
                                                                        }
                                                                    ],
                                                         "title":  "BodWave — Mind-Neuro-Muscle Notation | BodSpas",
-                                                        "desc":  "BodWave is powered by MNN (Mind-Neuro-Muscle Notation) — a written system for mind-muscle connection. It tells you exactly which muscle to focus on, how hard to contract, and when. From basic flexing to full-body wave control."
+                                                        "desc":  "BodWave is powered by HMN-MNN (Mind-Neuro-Muscle Notation) — a written system for mind-muscle connection. It tells you exactly which muscle to focus on, how hard to contract, and when. From basic flexing to full-body wave control."
                                                     },
                                                     {
                                                         "file":  "index.html",
@@ -956,16 +1008,21 @@
                                                     {
                                                         "file":  "press.html",
                                                         "url":  "https://bodspas.com/press.html",
-                                                        "score":  1,
+                                                        "score":  2,
                                                         "issues":  [
+                                                                       {
+                                                                           "code":  "LONG_TITLE",
+                                                                           "sev":  1,
+                                                                           "msg":  "Title too long (69 chars, max 65)"
+                                                                       },
                                                                        {
                                                                            "code":  "LONG_DESC",
                                                                            "sev":  1,
-                                                                           "msg":  "Meta description too long (227 chars, max 165)"
+                                                                           "msg":  "Meta description too long (235 chars, max 165)"
                                                                        }
                                                                    ],
-                                                        "title":  "Press — MNN \u0026amp; BodWave: A New Muscle Notation System | BodSpas",
-                                                        "desc":  "Muscular Neuro Notation (MNN) may be the first symbolic notation system for muscle training. To our knowledge, no existing gym language maps muscles to nerves. MNN changes that — for bodybuilding, rehab, virtual worlds, and AI."
+                                                        "title":  "Press — HMN-MNN \u0026amp; BodWave: A New Muscle Notation System | BodSpas",
+                                                        "desc":  "Muscular Neuro Notation (HMN-MNN) may be the first symbolic notation system for muscle training. To our knowledge, no existing gym language maps muscles to nerves. HMN-MNN changes that — for bodybuilding, rehab, virtual worlds, and AI."
                                                     },
                                                     {
                                                         "file":  "scrapbook.html",
@@ -975,7 +1032,7 @@
                                                                        {
                                                                            "code":  "THIN_CONTENT",
                                                                            "sev":  3,
-                                                                           "msg":  "Thin content: ~177 words (min 300 for indexing)"
+                                                                           "msg":  "Thin content: ~172 words (min 300 for indexing)"
                                                                        }
                                                                    ],
                                                         "title":  "Scrapbook | BodSpas - Fitness Inspiration",
@@ -992,7 +1049,7 @@
                                                         "desc":  "Sports massage, Graston/IASTM technique, and soft tissue therapy for bodybuilders and athletes. Learn how to use spa recovery protocols to build muscle faster."
                                                     }
                                                 ],
-                                      "auditDate":  "2026-12-12"
+                                      "auditDate":  "2026-12-19"
                                   },
                   "cloudsion.com":  {
                                         "name":  "Cloudsion",
@@ -1001,8 +1058,8 @@
                                         "pageCount":  3,
                                         "indexed":  2,
                                         "clicks":  0,
-                                        "impressions":  8,
-                                        "avgPosition":  7.2,
+                                        "impressions":  11,
+                                        "avgPosition":  6.7,
                                         "topQuery":  "cloudion",
                                         "pages":  [
                                                       {
@@ -1045,17 +1102,17 @@
                                                           "desc":  "A complete, ready-to-deploy AI web publishing system. Run it on your own machine or subscribe to our hosted cloud platform. White-label available."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-12-12"
+                                        "auditDate":  "2026-12-19"
                                     },
                   "cosmostheopera.com":  {
                                              "name":  "COSMOS the OPERA",
                                              "domain":  "cosmostheopera.com",
                                              "totalScore":  23,
                                              "pageCount":  33,
-                                             "indexed":  2,
+                                             "indexed":  3,
                                              "clicks":  0,
-                                             "impressions":  15,
-                                             "avgPosition":  11.9,
+                                             "impressions":  18,
+                                             "avgPosition":  10,
                                              "topQuery":  "cosmic opera",
                                              "pages":  [
                                                            {
@@ -1455,7 +1512,7 @@
                                                                "desc":  "COSMOS the OPERA - The complete prose poetry, presented as word art. Original words by Tom Sans, 2002-2026."
                                                            }
                                                        ],
-                                             "auditDate":  "2026-12-12"
+                                             "auditDate":  "2026-12-19"
                                          },
                   "erpise.com":  {
                                      "name":  "ERPise",
@@ -1464,8 +1521,8 @@
                                      "pageCount":  3,
                                      "indexed":  2,
                                      "clicks":  0,
-                                     "impressions":  24,
-                                     "avgPosition":  34,
+                                     "impressions":  21,
+                                     "avgPosition":  29.4,
                                      "topQuery":  "continuing ed erp solutions",
                                      "pages":  [
                                                    {
@@ -1513,11 +1570,11 @@
                                                        "issues":  [
 
                                                                   ],
-                                                       "title":  "ERPise — ERP \u0026 SIS Consulting for Continuing \u0026 Higher Ed",
-                                                       "desc":  "ERPise is ERP and SIS consulting for continuing education and higher ed: Banner, Jenzabar, SQL reporting and IPEDS compliance. Modernize your data."
+                                                       "title":  "Continuing Ed ERP Solutions \u0026 SIS Consulting | ERPise",
+                                                       "desc":  "Continuing ed ERP solutions from ERPise: Banner and Jenzabar consulting, SQL reporting and IPEDS compliance, so your college runs on clean, reliable data."
                                                    }
                                                ],
-                                     "auditDate":  "2026-12-12"
+                                     "auditDate":  "2026-12-19"
                                  },
                   "erpize.com":  {
                                      "name":  "ERPize",
@@ -1526,8 +1583,8 @@
                                      "pageCount":  6,
                                      "indexed":  4,
                                      "clicks":  0,
-                                     "impressions":  28,
-                                     "avgPosition":  21.2,
+                                     "impressions":  34,
+                                     "avgPosition":  21.4,
                                      "topQuery":  "alternatieven voor oracle peoplesoft voor universiteit — moderne cloud-erp",
                                      "pages":  [
                                                    {
@@ -1603,7 +1660,7 @@
                                                        "desc":  "Write for ERPize — pitch or submit an article about ERP, SIS, SQL, compliance, automation, or higher education technology. Get published and build your professional profile."
                                                    }
                                                ],
-                                     "auditDate":  "2026-12-12"
+                                     "auditDate":  "2026-12-19"
                                  },
                   "furnishthings.com":  {
                                             "name":  "FurnishThings",
@@ -1612,9 +1669,9 @@
                                             "pageCount":  6,
                                             "indexed":  2,
                                             "clicks":  0,
-                                            "impressions":  13,
-                                            "avgPosition":  10.2,
-                                            "topQuery":  "furnishing",
+                                            "impressions":  17,
+                                            "avgPosition":  22.9,
+                                            "topQuery":  "developer furniture packages",
                                             "pages":  [
                                                           {
                                                               "file":  "apartment.html",
@@ -1664,11 +1721,11 @@
                                                                              {
                                                                                  "code":  "LOW_CONTENT",
                                                                                  "sev":  2,
-                                                                                 "msg":  "Low word count: ~254 words (recommend 300+)"
+                                                                                 "msg":  "Low word count: ~255 words (recommend 300+)"
                                                                              }
                                                                          ],
-                                                              "title":  "FurnishThings - Quality Furniture for Modern Living",
-                                                              "desc":  "Discover beautiful furniture for every room. Sofas, beds, dining sets, and home décor at competitive prices. Free delivery on orders over $500."
+                                                              "title":  "Home Furnishings \u0026 Furniture for Every Room | FurnishThings",
+                                                              "desc":  "Shop home furnishings for every room: sofas, beds, dining sets and décor at fair prices, with easy financing and free delivery on orders over $500."
                                                           },
                                                           {
                                                               "file":  "shoptemplate.html",
@@ -1681,16 +1738,16 @@
                                                               "desc":  "Plan your life in phases. Modular, foldable furniture designed to ship flat and grow with you from dorm to first home. Not just a store — a system."
                                                           }
                                                       ],
-                                            "auditDate":  "2026-12-12"
+                                            "auditDate":  "2026-12-19"
                                         },
                   "gameatica.com":  {
                                         "name":  "Gameatica",
                                         "domain":  "gameatica.com",
-                                        "totalScore":  202,
+                                        "totalScore":  204,
                                         "pageCount":  52,
                                         "indexed":  18,
                                         "clicks":  3,
-                                        "impressions":  94,
+                                        "impressions":  81,
                                         "avgPosition":  27.1,
                                         "topQuery":  "best browser games",
                                         "pages":  [
@@ -1707,9 +1764,13 @@
                                                       {
                                                           "file":  "index.html",
                                                           "url":  "https://gameatica.com/",
-                                                          "score":  0,
+                                                          "score":  2,
                                                           "issues":  [
-
+                                                                         {
+                                                                             "code":  "LOW_CONTENT",
+                                                                             "sev":  2,
+                                                                             "msg":  "Low word count: ~288 words (recommend 300+)"
+                                                                         }
                                                                      ],
                                                           "title":  "Gameatica — Play 2048, Snake, Tetris \u0026amp; Free Online Games",
                                                           "desc":  "Play free online games! Snake, Tetris, 2048, Memory, Trivia, Typing Test, and more. No downloads required. Play instantly in your browser."
@@ -2670,7 +2731,7 @@
                                                           "desc":  "Word Roots teaches the Latin and Greek building blocks that make up a huge proportion of academic English vocabulary. When you know that bio means life, graph means write, and logy means the study of - you can decode biology, biography, bibliography, and dozens of other words instantly. A root is shown on screen. Select its correct meaning then identify a word that uses it. Progress through increasingly rare roots as your score builds. Some rounds reverse the challenge, showing a definition and asking you to identify the root. Vocabulary researchers estimate that learning 20 to 30 key Latin and Greek roots can help you decode over 10,000 English words. This game targets the highest-frequency roots found in SAT and GRE vocabulary lists, academic textbooks, and professional writing."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-12-12"
+                                        "auditDate":  "2026-12-19"
                                     },
                   "inthisworld.com":  {
                                           "name":  "InThisWorld",
@@ -2678,10 +2739,10 @@
                                           "totalScore":  202,
                                           "pageCount":  42,
                                           "indexed":  7,
-                                          "clicks":  60,
-                                          "impressions":  338,
-                                          "avgPosition":  6.8,
-                                          "topQuery":  "in this world maker",
+                                          "clicks":  78,
+                                          "impressions":  495,
+                                          "avgPosition":  7.1,
+                                          "topQuery":  "in this world game",
                                           "pages":  [
                                                         {
                                                             "file":  "avatar-notation.html",
@@ -2694,7 +2755,7 @@
                                                                                "msg":  "Multiple H1 tags found (2)"
                                                                            }
                                                                        ],
-                                                            "title":  "Avatar Body Notation — MNN Clinical Extension | InThisWorld",
+                                                            "title":  "Avatar Body Notation — HMN-MNN Clinical Extension | InThisWorld",
                                                             "desc":  "avatar-notation - InThisWorld is a virtual world sandbox with 3D browser games, virtual chat rooms, and interactive experiences. Explore,"
                                                         },
                                                         {
@@ -2742,7 +2803,7 @@
                                                                                "msg":  "Thin content: ~72 words (min 300 for indexing)"
                                                                            }
                                                                        ],
-                                                            "title":  "MNN Avatar Viewer — AIUNITES / InThisWorld",
+                                                            "title":  "HMN-MNN Avatar Viewer — AIUNITES / InThisWorld",
                                                             "desc":  "mnn-avatar - InThisWorld is a virtual world sandbox with 3D browser games, virtual chat rooms, and interactive experiences. Explore,"
                                                         },
                                                         {
@@ -2753,11 +2814,11 @@
                                                                            {
                                                                                "code":  "LONG_DESC",
                                                                                "sev":  1,
-                                                                               "msg":  "Meta description too long (184 chars, max 165)"
+                                                                               "msg":  "Meta description too long (177 chars, max 165)"
                                                                            }
                                                                        ],
-                                                            "title":  "UMN in Action — Universal Movement Notation | InThisWorld",
-                                                            "desc":  "Universal Movement Notation (UMN) demonstrated through InThisWorld\u0027s virtual environment. Any physical movement — rehab, training, avatar control, NPC behavior — notated as plain text."
+                                                            "title":  "AIUNITES Notation in Action | InThisWorld",
+                                                            "desc":  "AIUNITES Notation demonstrated in InThisWorld\u0027s virtual environment. Avatars, NPCs, pets and vehicles - rehab, training, avatar control and NPC behavior - written as plain text."
                                                         },
                                                         {
                                                             "file":  "world-maker.html",
@@ -3067,7 +3128,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~119 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~123 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3096,7 +3157,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~117 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~121 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3125,7 +3186,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~212 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~216 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3154,7 +3215,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~118 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~122 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3207,7 +3268,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~106 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~110 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3236,7 +3297,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~117 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~121 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3265,7 +3326,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~144 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~148 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3294,7 +3355,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~240 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~244 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3342,7 +3403,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~212 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~216 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3366,7 +3427,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~270 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~274 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3438,7 +3499,7 @@
                                                                            {
                                                                                "code":  "LOW_CONTENT",
                                                                                "sev":  2,
-                                                                               "msg":  "Low word count: ~293 words (recommend 300+)"
+                                                                               "msg":  "Low word count: ~297 words (recommend 300+)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3467,7 +3528,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~117 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~121 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3496,7 +3557,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~105 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~109 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3549,7 +3610,7 @@
                                                                            {
                                                                                "code":  "THIN_CONTENT",
                                                                                "sev":  3,
-                                                                               "msg":  "Thin content: ~151 words (min 300 for indexing)"
+                                                                               "msg":  "Thin content: ~155 words (min 300 for indexing)"
                                                                            },
                                                                            {
                                                                                "code":  "NO_SCHEMA",
@@ -3644,18 +3705,18 @@
                                                             "desc":  ""
                                                         }
                                                     ],
-                                          "auditDate":  "2026-12-12"
+                                          "auditDate":  "2026-12-19"
                                       },
                   "redomy.com":  {
                                      "name":  "Redomy",
                                      "domain":  "redomy.com",
                                      "totalScore":  64,
                                      "pageCount":  15,
-                                     "indexed":  6,
+                                     "indexed":  8,
                                      "clicks":  0,
-                                     "impressions":  13,
-                                     "avgPosition":  19.6,
-                                     "topQuery":  "redemy",
+                                     "impressions":  29,
+                                     "avgPosition":  19,
+                                     "topQuery":  "ai redo",
                                      "pages":  [
                                                    {
                                                        "file":  "ai-room-builder.html",
@@ -3954,7 +4015,7 @@
                                                        "desc":  "Walk through a 3D living room and get renovation tips for sofa, fireplace, TV wall, lighting and more. Plan your living room remodel with Redomy."
                                                    }
                                                ],
-                                     "auditDate":  "2026-12-12"
+                                     "auditDate":  "2026-12-19"
                                  },
                   "uptownit.com":  {
                                        "name":  "UptownIT",
@@ -3963,8 +4024,8 @@
                                        "pageCount":  2,
                                        "indexed":  2,
                                        "clicks":  0,
-                                       "impressions":  10,
-                                       "avgPosition":  26.7,
+                                       "impressions":  11,
+                                       "avgPosition":  34.5,
                                        "topQuery":  "business it solutions uptown",
                                        "pages":  [
                                                      {
@@ -3996,7 +4057,7 @@
                                                          "desc":  "Add AI-powered web publishing to your managed IT service catalog. Deploy for clients using Windows infrastructure — Task Scheduler, PowerShell, GitHub. A new billable managed service for MSPs and IT departments."
                                                      }
                                                  ],
-                                       "auditDate":  "2026-12-12"
+                                       "auditDate":  "2026-12-19"
                                    },
                   "videobate.com":  {
                                         "name":  "VideoBate",
@@ -4005,8 +4066,8 @@
                                         "pageCount":  7,
                                         "indexed":  5,
                                         "clicks":  2,
-                                        "impressions":  35,
-                                        "avgPosition":  42.8,
+                                        "impressions":  31,
+                                        "avgPosition":  46,
                                         "topQuery":  "videobate",
                                         "pages":  [
                                                       {
@@ -4047,7 +4108,7 @@
                                                                          {
                                                                              "code":  "THIN_CONTENT",
                                                                              "sev":  3,
-                                                                             "msg":  "Thin content: ~40 words (min 300 for indexing)"
+                                                                             "msg":  "Thin content: ~31 words (min 300 for indexing)"
                                                                          }
                                                                      ],
                                                           "title":  "Leaderboard | Fallacy Spotter - VideoBate",
@@ -4061,7 +4122,7 @@
                                                                          {
                                                                              "code":  "LOW_CONTENT",
                                                                              "sev":  2,
-                                                                             "msg":  "Low word count: ~287 words (recommend 300+)"
+                                                                             "msg":  "Low word count: ~292 words (recommend 300+)"
                                                                          }
                                                                      ],
                                                           "title":  "My Profile | Fallacy Spotter - VideoBate",
@@ -4089,14 +4150,14 @@
                                                                          {
                                                                              "code":  "THIN_CONTENT",
                                                                              "sev":  3,
-                                                                             "msg":  "Thin content: ~66 words (min 300 for indexing)"
+                                                                             "msg":  "Thin content: ~33 words (min 300 for indexing)"
                                                                          }
                                                                      ],
                                                           "title":  "Password Reset | Fallacy Spotter - VideoBate",
                                                           "desc":  "reset-password - VideoBate is a live video debate platform. Host and participate in structured video debates, discussions, and argumentat"
                                                       }
                                                   ],
-                                        "auditDate":  "2026-12-12"
+                                        "auditDate":  "2026-12-19"
                                     },
                   "voicestry.com":  {
                                         "name":  "VoiceStry",
@@ -4104,9 +4165,9 @@
                                         "totalScore":  16,
                                         "pageCount":  16,
                                         "indexed":  16,
-                                        "clicks":  19,
-                                        "impressions":  318,
-                                        "avgPosition":  9.4,
+                                        "clicks":  18,
+                                        "impressions":  371,
+                                        "avgPosition":  12.5,
                                         "topQuery":  "pitch trainer",
                                         "pages":  [
                                                       {
@@ -4334,7 +4395,7 @@
                                                           "desc":  "The world\u0027s first Vocal Resonance Notation system — 75+ symbols across 8 notation systems for encoding vocal resonance, phonation, breath, formants, vibrato, and timbral color."
                                                       }
                                                   ],
-                                        "auditDate":  "2026-12-12"
+                                        "auditDate":  "2026-12-19"
                                     }
               }
 }
