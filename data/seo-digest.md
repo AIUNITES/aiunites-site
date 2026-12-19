@@ -1,66 +1,54 @@
-# AIUNITES SEO Digest — December 12, 2026
+# AIUNITES SEO Digest — December 19, 2026
 
-> Data is fresh: `seo-report.json` (Dec 12 07:01, 375 issues) and `gsc-stats.json` (Dec 12 07:00, range Nov 14 – Dec 12). `seo-fix.log` last ran Sep 27, so the fixer made no new changes. Today's weekly auto-publish was already queued separately; a second publish has been queued for this run's two edits.
+> Data is fresh: `seo-report.json` (Dec 19 07:02, 384 issues, up from 375) and `gsc-stats.json` (Dec 19 07:01, range Nov 21 – Dec 19). `seo-fix.log` last ran Sep 27, so the fixer made no new changes.
 
 ## Summary
 
-- Sites with GSC traction (impressions > 0): **17** of 18
+- Sites with GSC traction: **17** of 18
 - Sites with 0 impressions: **1** (bodspas.com)
-- Sites with clicks: **5** (inthisworld 60, aizines 32, voicestry 19, gameatica 3, videobate 2). Network total: **116 clicks**, up from 104 last week.
-- Files edited this run: **2** (erpise-site/index.html, furnishthings-site/index.html); auto-publish queued in script-runner.ps1
+- Sites with clicks: **6** (inthisworld 78, aizines 30, voicestry 18, gameatica 3, videobate 2, aiunites 1). Network total: **132 clicks**, up from 116 last week.
+- Files edited this run: **0**. Nothing queued for publish, because no homepage rewrite cleared the "confident it's better" bar.
 
 ## Top Opportunities This Week
 
-1. **voicestry.com (318 impr, 19 clicks, pos 9.4, top query "pitch trainer")**: still the fastest-growing site (219 → 318 impressions) and now on page 1. The top query moved from "voice resonance analyzer" to "pitch trainer". The homepage title already includes "Pitch Trainer", but the dedicated `pitch-trainer.html` is titled just "Pitch Trainer — Practice Pitch Accuracy | VoiceStry" (42 chars). Expanding that title toward "Free Online Pitch Trainer — Practice Singing in Tune | VoiceStry" and giving the page more explanatory text should consolidate the query onto one strong URL. Expected impact: top-5 position for "pitch trainer" and the biggest click gain available in the network.
-2. **inthisworld.com (338 impr, 60 clicks, pos 6.8)**: the network's top click source, and its position improved this week (8.4 → 6.8). 25 of 42 pages are still THIN_CONTENT and 23 lack schema and GA4. Building out the room and game pages is what holds page 1 as the site ranks for broader queries.
-3. **erpise.com (24 impr, 0 clicks, pos 34, "continuing ed erp solutions")**: impressions nearly doubled again (13 → 24), and the query now names the site's niche directly. The title didn't use "solutions", and the `meta name="title"`, og and twitter tags were out of sync with each other. Retitled and rewrote the description around the query (see Changes Made). Expected impact: better query match and a consistent snippet. Position 34 still needs content depth to reach page 1.
-4. **aibyjob.com (55 impr, 0 clicks, pos 49.1, "ai agent brief template")**: same query as last week, and position slipped again (35.6 → 49.1). No page on the site is a brief template, so copy tweaks can't fix this. Building the page (see flags) is the fix.
-5. **furnishthings.com (13 impr, 0 clicks, pos 10.2, "furnishing")**: a page-1-edge position for a generic query, but the title said only "Quality Furniture" and the twitter/og descriptions were truncated stubs. Retitled around "Home Furnishings" (see Changes Made). Low volume, so expected impact is modest, but this is a quick win.
+1. **voicestry.com (371 impr, 18 clicks, pos 12.5, "pitch trainer")**: impressions rose again (318 → 371), but average position slipped from 9.4 to 12.5, off page 1. `pitch-trainer.html` now has explanatory content and is linked from the homepage, so the remaining step is its title, still `Pitch Trainer — Practice Pitch Accuracy | VoiceStry`. Suggested: `Free Online Pitch Trainer — Sing in Tune | VoiceStry`. Expected impact: the largest click gain available in the network.
+2. **inthisworld.com (495 impr, 78 clicks, pos 7.1, "in this world game")**: the top click source and still growing (338 → 495 impressions, 60 → 78 clicks). 25 of 42 pages are THIN_CONTENT and 23 lack schema and GA4. Expected impact: protects and extends page 1 rankings.
+3. **redomy.com (29 impr, 0 clicks, pos 19, "ai redo")**: impressions more than doubled (13 → 29) and the query is now relevant, not a typo. A retitle is on hold pending a product-copy review (see flag 1).
+4. **erpize.com (34 impr, 0 clicks, pos 21.4)**: the top query is still the Dutch PeopleSoft-alternatives search, and impressions are up from 28. This needs content on `compare.html`, not homepage copy.
+5. **aibyjob.com (48 impr, 0 clicks, pos 48.6, "ai agent brief template")**: third week on this query. There is still no page for it. Expected impact: modest until a dedicated page exists.
 
 ## Changes Made
 
-**erpise-site/index.html** (erpise.com, query "continuing ed erp solutions")
-- Title, old: `ERPise — ERP & SIS Consulting for Continuing & Higher Ed` (56)
-- Title, new: `Continuing Ed ERP Solutions & SIS Consulting | ERPise` (53)
-- Desc, old: `ERPise is ERP and SIS consulting for continuing education and higher ed: Banner, Jenzabar, SQL reporting and IPEDS compliance. Modernize your data.`
-- Desc, new: `Continuing ed ERP solutions from ERPise: Banner and Jenzabar consulting, SQL reporting and IPEDS compliance, so your college runs on clean, reliable data.` (154)
-- `meta name="title"` (was "Continuing Ed ERP Systems & SIS Consulting | ERPise"), og:title/og:description and twitter:title/twitter:description (were the older "…for Higher Education" copy) synced to the new copy. JSON-LD and H1 left alone.
+None.
 
-**furnishthings-site/index.html** (furnishthings.com, query "furnishing")
-- Title, old: `FurnishThings - Quality Furniture for Modern Living` (51)
-- Title, new: `Home Furnishings & Furniture for Every Room | FurnishThings` (59)
-- Desc, old: `Discover beautiful furniture for every room. Sofas, beds, dining sets, and home décor at competitive prices. Free delivery on orders over $500.`
-- Desc, new: `Shop home furnishings for every room: sofas, beds, dining sets and décor at fair prices, with easy financing and free delivery on orders over $500.` (147). Offers (financing, $500 free delivery) are taken from the page's existing copy.
-- `meta name="title"`, og and twitter title/description synced. JSON-LD and H1 left alone.
+**Category A sites reviewed and left alone:**
+- **aibyjob.com**: no brief template exists on the site, so putting the phrase in the title would promise something the page doesn't have.
+- **erpize.com**: Dutch long-tail query against an English homepage.
+- **redomy.com**: on hold, see flag 1.
+- **aitsql.com** (24 impr, pos 54.6, "ai sql server optimisation"): the title already matches. Ranking problem, not copy.
+- **erpise.com** (21 impr, pos 29.4, "continuing ed erp solutions"): retitled Dec 12; position moved 34 → 29.4. One week is too soon to judge or change again.
+- **cosmostheopera.com** (18 impr, pos 10, "cosmic opera"): the title already has the query, and position improved from 11.9.
+- **furnishthings.com** (17 impr, pos 22.9, "developer furniture packages"): retitled Dec 12. Position fell from 10.2, but the top query also changed, and the 28-day window is mostly pre-change. The site offers no developer packages, so the query isn't a fit. Recheck next week.
+- **uptownit.com** (11 impr, pos 34.5, "business it solutions uptown"): the title already leads with "Business IT Solutions". Position slipped from 26.7; the homepage is THIN_CONTENT.
+- **cloudsion.com** (11 impr, pos 6.7, "cloudion"): a misspelling or another brand.
 
-**scripts/script-runner.ps1**: added an active `auto-publish.ps1` entry at the top of the one-shot queue (it comments itself out after running).
+**Category B:** no homepage with traction has WRONG_CANONICAL or NO_DESC. NO_DESC appears only on aiunites' Google verification file and inthisworld's `wm_main_fragment.html`, neither a real landing page. THIN_CONTENT: gameatica (50 of 52 pages), inthisworld (25), aiunites (8), redomy (7), aibyjob (4), videobate (3), cosmostheopera (2), uptownit homepage (1).
 
-Note: viewed from the Linux side, `git diff` on furnishthings shows every line changed because of CRLF/LF line endings already in the working tree. The real change is 7 lines (`git diff --ignore-cr-at-eol`). Git on Windows should show just those 7.
-
-**Not edited (category A, reviewed):**
-- **aitsql.com** (33 impr, pos 55.7, "ai sql server optimisation"): the title "AI SQL Optimizer & Query Tool for SQL Server" already matches (Google treats optimisation/optimization as the same). At page 6 this is a ranking problem, not a copy problem.
-- **erpize.com** (28 impr, pos 21.2): the top query is still the Dutch "alternatieven voor oracle peoplesoft voor universiteit" long-tail. Rewriting the English homepage won't help (see flags).
-- **cosmostheopera.com** (15 impr, pos 11.9, "cosmic opera"): the title already leads with the query, retitled two weeks ago. Stable. Leave it.
-- **redomy.com** (13 impr, pos 19.6, "redemy"): a misspelling or a different brand. Not worth targeting.
-- **uptownit.com** (10 impr, pos 26.7): retitled last week; impressions up 8 → 10. Give it time.
-- **aiunites.com** (9 impr, "gym"): an off-topic query. Leave it.
-- **cloudsion.com** (8 impr, pos 7.2, "cloudion"): a misspelling or a different brand. The homepage title is SHORT_TITLE, though: see flags.
-
-**Category B:** no site with traction has WRONG_CANONICAL or NO_DESC on its homepage. The only NO_DESC issues are aiunites' Google verification file and one inthisworld page. THIN_CONTENT persists on gameatica (50/52), inthisworld (25/42), aiunites (8, including `acp*.html` at ~4 words), redomy (7), aibyjob (4), videobate (3), cosmostheopera (2), bodspas (2) and the uptownit homepage.
-
-**Category C (pos 6–15):** inthisworld (6.8), cloudsion (7.2, brand typo), voicestry (9.4: the priority), furnishthings (10.2, edited), cosmostheopera (11.9).
+**Category C (pos 6–15):** cloudsion 6.7 (brand typo), inthisworld 7.1 (thin subpages), cosmostheopera 10 (thin or low-content subpages), voicestry 12.5 (tool page title). seo-fix has patched nothing since Sep 27.
 
 ## Flags for Manual Review
 
-1. **voicestry.com `pitch-trainer.html`**: expand the title and description and add 300+ words (how to use it, what pitch accuracy means, exercises). Link to it from the homepage with "pitch trainer" anchor text. Last week's `voice-analyzer.html` retitle (LONG_TITLE, 60+ chars) is also still open.
-2. **aibyjob.com, "ai agent brief template"**: build `agents/templates/agent-brief-template.html` (what an agent brief is, a fill-in template, a worked example). The homepage MULTI_H1 is also still open. Position has fallen two weeks running.
-3. **erpize.com `compare.html`**: give it real PeopleSoft-alternatives content (cloud ERP options for universities, fit by institution size). A short Dutch-language summary section could capture the query that keeps appearing.
-4. **gameatica.com, "best browser games"** (94 impr, pos 27.1): a "Best Browser Games" roundup page linking to each game would target this directly. 50 of 52 pages are thin.
-5. **videobate.com**: position for its own brand ("videobate") is 42.8. Check in Search Console which URL ranks for the brand and request indexing of the homepage.
-6. **cloudsion.com**: SHORT_TITLE on the homepage, and it sits at pos 7.2. A fuller title (e.g. "Cloudsion — Free Website Hosting, Publish Your Site Instantly") could pick up hosting queries. Not edited because the current query is a typo, not a real target.
-7. **aiunites-site `acp.html` / `acp-builder.html`**: still no title and ~4 words. Build them out or noindex them. seo-fix.ps1 hasn't run since Sep 27; consider re-queuing it.
-8. **bodspas.com**: still the only site at 0 impressions. Needs internal links from indexed network sites and a URL inspection request in Search Console.
+1. **redomy.com**: review the AI and photo wording in the title, description and tool pages against what the tools currently do before targeting "ai redo". The Open Graph and Twitter tags also still carry older copy.
+2. **voicestry.com `pitch-trainer.html`**: apply the title above. `voice-analyzer.html` also has a long title (72 chars) and description (190).
+3. **aibyjob.com**: build a real agent brief template page (what a brief is, a fill-in template, a worked example). The homepage MULTI_H1 is still open.
+4. **erpize.com `compare.html`**: add a PeopleSoft-alternatives section, and consider a short Dutch summary.
+5. **gameatica.com** (81 impr, pos 27.1, "best browser games"): a roundup page linking to each game would target this directly.
+6. **videobate.com**: position for its own brand name is 46 (was 42.8). Check in Search Console which URL ranks.
+7. **uptownit.com**: expand the homepage copy; it is the only homepage flagged THIN_CONTENT.
+8. **aiunites-site `acp.html` / `acp-builder.html`**: still no title and almost no text. Build out or noindex.
+9. **bodspas.com**: still 0 impressions. Needs internal links and a URL inspection request.
+10. **Data quality**: `page-rank-report.md` gives page-level impressions that exceed the site totals in `gsc-stats.json` (gameatica `simon.html` 282 vs 81 for the whole site), so it appears to mix date ranges. It was not used for rankings here.
 
 ## Next Week Focus
 
-Build out voicestry's `pitch-trainer.html` around "pitch trainer": it's the network's top query by impressions growth, already on page 1, and one strong dedicated page could make VoiceStry the second-biggest click source.
+Retitle voicestry's `pitch-trainer.html` around "free online pitch trainer" to win back page 1 for the network's fastest-growing query.
