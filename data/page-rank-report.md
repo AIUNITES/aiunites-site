@@ -1,121 +1,132 @@
 ﻿# AIUNITES Page Rank Report
-Generated: Dec 19, 2026 7:02AM | Range: 2026-11-21 to 2026-12-19
+Generated: Dec 26, 2026 7:01AM | Range: 2026-11-28 to 2026-12-26
 
 ## Summary
 | Site | Pages w/ Impressions | Top 10 | Top 50 | Buried (>50) | Best Page | Best Pos |
 |------|----------------------|--------|--------|--------------|-----------|----------|
-| AIByJob | 4 | 7 | 3 | 7 | /agents/webbuilder.html | 8 |
-| AITSQL | 2 | 0 | 2 | 0 | / | 45.3 |
+| AIByJob | 4 | 7 | 3 | 7 | /agents/webbuilder.html | 3 |
+| AITSQL | 2 | 0 | 2 | 0 | / | 46.5 |
 | AIUNITES | 10 | 7 | 10 | 0 | /movement.html | 8.4 |
-| AI YHWH | 2 | 2 | 2 | 0 | / | 1 |
-| AIZines | 3 | 7 | 3 | 0 | /write-for-us.html | 26.4 |
-| BizStry | 1 | 7 | 7 | 0 | / | 3.4 |
-| BodSpas | 2 | 2 | 2 | 0 | /bodwave.html | 5.5 |
-| Cloudsion | 2 | 2 | 2 | 0 | /turnkey-ai-web-publishing.html | 4.9 |
-| COSMOS the OPERA | 3 | 2 | 3 | 0 | /composition.html | 7.2 |
+| AI YHWH | 7 | 7 | 7 | 0 | /#features | 2.3 |
+| AIZines | 3 | 0 | 3 | 0 | /compare.html | 14.4 |
+| BizStry | 1 | 7 | 7 | 0 | / | 8.4 |
+| BodSpas | 2 | 7 | 2 | 0 | /bodwave.html | 5.7 |
+| Cloudsion | 3 | 3 | 3 | 0 | /turnkey-ai-web-publishing.html | 5.1 |
+| COSMOS the OPERA | 3 | 2 | 3 | 0 | /composition.html | 8 |
 | ERPise | 2 | 7 | 2 | 0 | / | 1 |
-| ERPize | 4 | 0 | 4 | 0 | /audit-series.html | 25.6 |
-| FurnishThings | 2 | 7 | 2 | 0 | /home.html | 12.9 |
-| Gameatica | 18 | 3 | 18 | 0 | /games/grammar.html | 9.5 |
-| InThisWorld | 7 | 5 | 7 | 0 | /rooms/gym.html | 4.3 |
-| Redomy | 8 | 5 | 8 | 0 | /rooms/backyard.html | 11 |
-| UptownIT | 2 | 0 | 2 | 0 | /managed-ai-publishing-service.html | 20.2 |
+| ERPize | 4 | 0 | 4 | 0 | /audit-series.html | 22.9 |
+| FurnishThings | 2 | 0 | 2 | 0 | /home.html | 12.9 |
+| Gameatica | 20 | 3 | 20 | 0 | /games/punctuation.html | 26 |
+| InThisWorld | 8 | 5 | 8 | 0 | / | 6.5 |
+| Redomy | 7 | 3 | 7 | 0 | /rooms/ | 21.3 |
+| UptownIT | 5 | 3 | 5 | 0 | /#solutions | 5 |
 | VideoBate | 5 | 2 | 4 | 7 | /leaderboard.html | 2.7 |
-| VoiceStry | 16 | 5 | 16 | 0 | /ai-neuro.html | 11.1 |
+| VoiceStry | 16 | 9 | 16 | 0 | /ai-vrn.html | 12.6 |
 
 ## All Ranked Pages (sorted by position)
 | # | Site | URL | Position | Clicks | Impressions | CTR |
 |---|------|-----|----------|--------|-------------|-----|
-| 1 | Redomy | / | 1 +++ | 0 | 2 | 0% |
-| 2 | Redomy | / | 9.2 ++ | 0 | 45 | 0% |
-| 3 | InThisWorld | /rooms/space-station.html | 9.7 ++ | 0 | 7 | 0% |
-| 4 | InThisWorld | /rooms/gym.html | 4.3 ++ | 0 | 6 | 0% |
-| 5 | InThisWorld | /rooms/living-room.html | 6.2 ++ | 0 | 9 | 0% |
-| 6 | Redomy | /ai-room-builder.html | 8.3 ++ | 0 | 27 | 0% |
-| 7 | Redomy | /rooms/garage.html | 3 +++ | 0 | 1 | 0% |
-| 8 | Redomy | /rooms/kitchen.html | 2 +++ | 0 | 1 | 0% |
-| 9 | Redomy | /rooms/backyard.html | 11 + | 0 | 1 | 0% |
-| 10 | Redomy | /room-visualizer.html | 24.4 | 0 | 5 | 0% |
-| 11 | Redomy | /rooms/ | 19 + | 0 | 8 | 0% |
-| 12 | InThisWorld | / | 6.5 ++ | 0 | 2 | 0% |
-| 13 | Gameatica | /games/startrader.html | 37.0 | 0 | 27 | 0% |
-| 14 | Gameatica | /games/sudoku.html | 16 + | 0 | 2 | 0% |
-| 15 | Gameatica | /games/literature.html | 44 | 0 | 17 | 0% |
-| 16 | Gameatica | /games/fractions.html | 39.2 | 0 | 24 | 0% |
-| 17 | Gameatica | /games/grammar.html | 9.5 ++ | 0 | 12 | 0% |
-| 18 | Gameatica | /games/trivia.html | 13.4 + | 0 | 21 | 0% |
-| 19 | InThisWorld | /rooms/index.html | 13.2 + | 30 | 223 | 13.5% |
-| 20 | InThisWorld | /games/world-explorer.html | 7.4 ++ | 2 | 34 | 5.9% |
-| 21 | InThisWorld | / | 13.2 + | 287 | 2155 | 13.3% |
-| 22 | Gameatica | /games/typing.html | 29 | 0 | 6 | 0% |
-| 23 | Gameatica | /games/wordroots.html | 48.7 | 0 | 25 | 0% |
-| 24 | VoiceStry | /vocal-gym.html | 11.1 + | 1 | 72 | 1.4% |
-| 25 | VoiceStry | /voice-lab.html | 15.5 + | 1 | 51 | 2.0% |
-| 26 | VoiceStry | /sight-reading.html | 17.5 + | 1 | 29 | 3.4% |
-| 27 | VoiceStry | /5-gears.html | 11.5 + | 1 | 47 | 2.1% |
-| 28 | VoiceStry | /karaoke.html | 8.6 ++ | 1 | 16 | 6.2% |
-| 29 | VoiceStry | /ai-neuro.html | 11.1 + | 0 | 30 | 0% |
-| 30 | VoiceStry | /sonic-portrait.html | 6.8 ++ | 0 | 17 | 0% |
-| 31 | VoiceStry | /vrn-method.html | 11.4 + | 0 | 108 | 0% |
-| 32 | VoiceStry | /press.html | 29.1 | 0 | 9 | 0% |
-| 33 | VoiceStry | /ai-vrn.html | 13.8 + | 0 | 24 | 0% |
-| 34 | VoiceStry | /learn.html | 7.8 ++ | 0 | 49 | 0% |
-| 35 | VoiceStry | /pitch-trainer.html | 9.2 ++ | 8 | 440 | 1.8% |
-| 36 | VideoBate | /compare.html | 3.7 ++ | 0 | 15 | 0% |
-| 37 | VideoBate | /fallacies.html | 25.9 | 0 | 40 | 0% |
-| 38 | VideoBate | / | 10.5 + | 2 | 31 | 6.5% |
-| 39 | UptownIT | / | 14.5 + | 3 | 39 | 7.7% |
-| 40 | UptownIT | /managed-ai-publishing-service.html | 20.2 | 0 | 19 | 0% |
-| 41 | VideoBate | /leaderboard.html | 2.7 +++ | 0 | 11 | 0% |
-| 42 | VoiceStry | /vocalist-match.html | 8.2 ++ | 15 | 190 | 7.9% |
-| 43 | VoiceStry | /resonance-live.html | 11.3 + | 12 | 108 | 11.1% |
-| 44 | VoiceStry | /voice-analyzer.html | 13.8 + | 35 | 297 | 11.8% |
-| 45 | VideoBate | /quiz.html | 69.5 | 0 | 13 | 0% |
-| 46 | VoiceStry | / | 26.2 | 60 | 915 | 6.6% |
-| 47 | Gameatica | /games/2048.html | 25.0 | 0 | 91 | 0% |
-| 48 | AITSQL | / | 45.3 | 0 | 123 | 0% |
-| 49 | AI YHWH | / | 4.2 ++ | 3 | 78 | 3.8% |
-| 50 | AITSQL | /audit.html | 18.4 + | 1 | 5 | 20.0% |
-| 51 | AIByJob | /agents/webbuilder.html | 8 ++ | 0 | 1 | 0% |
-| 52 | AIByJob | /help.html | 41 | 0 | 5 | 0% |
-| 53 | AI YHWH | / | 1 +++ | 0 | 1 | 0% |
-| 54 | BizStry | / | 3.4 ++ | 0 | 7 | 0% |
-| 55 | BodSpas | / | 5.5 ++ | 0 | 2 | 0% |
-| 56 | AIZines | /write-for-us.html | 26.4 | 0 | 9 | 0% |
-| 57 | AIZines | / | 9.7 ++ | 36 | 293 | 12.3% |
-| 58 | AIZines | /compare.html | 13 + | 0 | 17 | 0% |
-| 59 | AIByJob | /agents/templates/ | 61.3 | 0 | 61 | 0% |
-| 60 | AIUNITES | /hmn-spec.html | 22.4 | 0 | 9 | 0% |
-| 61 | AIUNITES | /identity.html | 9.6 ++ | 0 | 11 | 0% |
-| 62 | AIUNITES | /data.html | 33 | 0 | 12 | 0% |
-| 63 | AIUNITES | / | 5.7 ++ | 1 | 30 | 3.3% |
-| 64 | AIUNITES | /consulting.html | 3.8 ++ | 0 | 6 | 0% |
-| 65 | AIUNITES | /legal.html | 5.4 ++ | 0 | 8 | 0% |
-| 66 | AIUNITES | /press.html | 4.5 ++ | 0 | 2 | 0% |
-| 67 | AIByJob | / | 18.9 + | 0 | 13 | 0% |
-| 68 | AIUNITES | /notation-studio.html | 7.5 ++ | 0 | 11 | 0% |
-| 69 | AIUNITES | /movement.html | 8.4 ++ | 0 | 8 | 0% |
-| 70 | AIUNITES | /my-ai-profile.html | 21.7 | 0 | 24 | 0% |
-| 71 | Gameatica | / | 9.9 ++ | 7 | 117 | 6.0% |
-| 72 | Gameatica | /games/affixes.html | 14.8 + | 5 | 42 | 11.9% |
-| 73 | Gameatica | /games/simon.html | 28.4 | 27 | 282 | 9.6% |
-| 74 | FurnishThings | / | 6.9 ++ | 1 | 42 | 2.4% |
-| 75 | FurnishThings | /home.html | 12.9 + | 1 | 8 | 12.5% |
-| 76 | Gameatica | /games/essay.html | 9.7 ++ | 4 | 25 | 16.0% |
-| 77 | Gameatica | /games/punctuation.html | 21 | 1 | 5 | 20.0% |
-| 78 | Gameatica | /games/statistics.html | 22.4 | 1 | 21 | 4.8% |
-| 79 | Gameatica | /games/mathspeed.html | 35.9 | 1 | 87 | 1.1% |
-| 80 | Gameatica | /compare.html | 21.1 | 2 | 54 | 3.7% |
-| 81 | Gameatica | /games/etymology.html | 10.1 + | 1 | 37 | 2.7% |
-| 82 | ERPize | /compare.html | 30.3 | 0 | 296 | 0% |
-| 83 | COSMOS the OPERA | / | 8.7 ++ | 0 | 47 | 0% |
-| 84 | COSMOS the OPERA | /composer.html | 47 | 0 | 2 | 0% |
-| 85 | Cloudsion | /turnkey-ai-web-publishing.html | 4.9 ++ | 0 | 9 | 0% |
-| 86 | BodSpas | /bodwave.html | 5.5 ++ | 0 | 2 | 0% |
-| 87 | Cloudsion | / | 6.0 ++ | 0 | 36 | 0% |
-| 88 | COSMOS the OPERA | /composition.html | 7.2 ++ | 0 | 6 | 0% |
-| 89 | ERPize | / | 30.2 | 0 | 49 | 0% |
-| 90 | ERPize | /audit-series.html | 25.6 | 0 | 9 | 0% |
-| 91 | ERPize | /write-for-us.html | 29.3 | 3 | 35 | 8.6% |
-| 92 | ERPise | / | 32.0 | 2 | 77 | 2.6% |
-| 93 | ERPise | / | 1 +++ | 0 | 1 | 0% |
+| 1 | InThisWorld | / | 6.5 ++ | 0 | 2 | 0% |
+| 2 | InThisWorld | /rooms/living-room.html | 5.5 ++ | 0 | 11 | 0% |
+| 3 | InThisWorld | /rooms/space-station.html | 14 + | 0 | 4 | 0% |
+| 4 | InThisWorld | /games/index.html | 9.1 ++ | 8 | 78 | 10.3% |
+| 5 | InThisWorld | /games/world-explorer.html | 8.6 ++ | 2 | 47 | 4.3% |
+| 6 | InThisWorld | /rooms/gym.html | 3.8 ++ | 1 | 8 | 12.5% |
+| 7 | Redomy | / | 1 +++ | 0 | 2 | 0% |
+| 8 | Redomy | /rooms/ | 21.3 | 0 | 7 | 0% |
+| 9 | Redomy | /rooms/garage.html | 4.5 ++ | 0 | 2 | 0% |
+| 10 | Redomy | /rooms/kitchen.html | 2 +++ | 0 | 1 | 0% |
+| 11 | Redomy | / | 12.8 + | 0 | 36 | 0% |
+| 12 | Redomy | /ai-room-builder.html | 13.2 + | 0 | 34 | 0% |
+| 13 | Redomy | /room-visualizer.html | 35.8 | 0 | 6 | 0% |
+| 14 | Gameatica | /games/match3.html | 8 ++ | 0 | 1 | 0% |
+| 15 | Gameatica | /games/punctuation.html | 26 | 0 | 4 | 0% |
+| 16 | Gameatica | /games/startrader.html | 35.1 | 0 | 28 | 0% |
+| 17 | Gameatica | /games/fractions.html | 35.6 | 0 | 27 | 0% |
+| 18 | Gameatica | /games/grammar.html | 11.2 + | 0 | 10 | 0% |
+| 19 | Gameatica | /games/literature.html | 49.2 | 0 | 21 | 0% |
+| 20 | Gameatica | /games/statistics.html | 22 | 0 | 18 | 0% |
+| 21 | Gameatica | /games/wordroots.html | 49.1 | 0 | 24 | 0% |
+| 22 | InThisWorld | / | 12.2 + | 343 | 2688 | 12.8% |
+| 23 | InThisWorld | /rooms/index.html | 17.9 + | 30 | 348 | 8.6% |
+| 24 | Gameatica | /games/sudoku.html | 11.3 + | 0 | 3 | 0% |
+| 25 | Gameatica | /games/trivia.html | 10.3 + | 0 | 43 | 0% |
+| 26 | Gameatica | /games/typing.html | 17.5 + | 0 | 6 | 0% |
+| 27 | VoiceStry | /karaoke.html | 7.2 ++ | 1 | 23 | 4.3% |
+| 28 | VoiceStry | /voice-lab.html | 13.8 + | 1 | 58 | 1.7% |
+| 29 | VoiceStry | /5-gears.html | 9.5 ++ | 0 | 70 | 0% |
+| 30 | VoiceStry | /pitch-trainer.html | 9.0 ++ | 15 | 608 | 2.5% |
+| 31 | VoiceStry | /resonance-live.html | 9.6 ++ | 12 | 122 | 9.8% |
+| 32 | VoiceStry | /sight-reading.html | 16.8 + | 3 | 41 | 7.3% |
+| 33 | VoiceStry | /ai-neuro.html | 8.9 ++ | 0 | 60 | 0% |
+| 34 | VoiceStry | /sonic-portrait.html | 8.3 ++ | 0 | 15 | 0% |
+| 35 | VoiceStry | /vocal-gym.html | 12.3 + | 0 | 59 | 0% |
+| 36 | VoiceStry | /vrn-method.html | 8.8 ++ | 0 | 144 | 0% |
+| 37 | VoiceStry | /ai-vrn.html | 12.6 + | 0 | 29 | 0% |
+| 38 | VoiceStry | /learn.html | 7.7 ++ | 0 | 53 | 0% |
+| 39 | VoiceStry | /press.html | 35.1 | 0 | 14 | 0% |
+| 40 | UptownIT | /#solutions | 5 ++ | 0 | 2 | 0% |
+| 41 | UptownIT | /managed-ai-publishing-service.html | 17 + | 0 | 16 | 0% |
+| 42 | VideoBate | / | 10.8 + | 3 | 29 | 10.3% |
+| 43 | UptownIT | / | 14.9 + | 2 | 35 | 5.7% |
+| 44 | UptownIT | /#contact | 5 ++ | 0 | 2 | 0% |
+| 45 | UptownIT | /#services | 5 ++ | 0 | 2 | 0% |
+| 46 | VideoBate | /compare.html | 3.7 ++ | 0 | 17 | 0% |
+| 47 | VoiceStry | / | 25.0 | 59 | 900 | 6.6% |
+| 48 | VoiceStry | /voice-analyzer.html | 11.4 + | 50 | 370 | 13.5% |
+| 49 | VoiceStry | /vocalist-match.html | 7.6 ++ | 23 | 292 | 7.9% |
+| 50 | VideoBate | /fallacies.html | 30.4 | 0 | 35 | 0% |
+| 51 | VideoBate | /leaderboard.html | 2.7 +++ | 0 | 11 | 0% |
+| 52 | VideoBate | /quiz.html | 68.2 | 0 | 12 | 0% |
+| 53 | AI YHWH | / | 4.2 ++ | 3 | 89 | 3.4% |
+| 54 | AI YHWH | / | 1.3 +++ | 0 | 3 | 0% |
+| 55 | AI YHWH | /#about | 2.3 +++ | 0 | 3 | 0% |
+| 56 | AIByJob | /help.html | 49 | 0 | 4 | 0% |
+| 57 | AITSQL | /audit.html | 13.6 + | 1 | 7 | 14.3% |
+| 58 | AITSQL | / | 46.5 | 0 | 98 | 0% |
+| 59 | AI YHWH | /#contact | 2.5 +++ | 0 | 2 | 0% |
+| 60 | AIZines | / | 10.4 + | 33 | 287 | 11.5% |
+| 61 | AIZines | /write-for-us.html | 16.3 + | 1 | 15 | 6.7% |
+| 62 | AIZines | /compare.html | 14.4 + | 0 | 16 | 0% |
+| 63 | AI YHWH | /#features | 2.3 +++ | 0 | 3 | 0% |
+| 64 | AI YHWH | /passages.html | 2.3 +++ | 0 | 3 | 0% |
+| 65 | AI YHWH | /qa.html | 2.3 +++ | 0 | 3 | 0% |
+| 66 | AIUNITES | /hmn-spec.html | 18.2 + | 0 | 12 | 0% |
+| 67 | AIUNITES | /identity.html | 9.4 ++ | 0 | 11 | 0% |
+| 68 | AIUNITES | /legal.html | 5.4 ++ | 0 | 7 | 0% |
+| 69 | AIUNITES | / | 6.0 ++ | 1 | 26 | 3.8% |
+| 70 | AIUNITES | /consulting.html | 2.8 +++ | 0 | 4 | 0% |
+| 71 | AIUNITES | /data.html | 33.3 | 0 | 11 | 0% |
+| 72 | AIUNITES | /movement.html | 8.4 ++ | 0 | 8 | 0% |
+| 73 | AIByJob | / | 21.4 | 0 | 10 | 0% |
+| 74 | AIByJob | /agents/templates/ | 62.6 | 0 | 46 | 0% |
+| 75 | AIByJob | /agents/webbuilder.html | 3 +++ | 0 | 3 | 0% |
+| 76 | AIUNITES | /my-ai-profile.html | 22.1 | 0 | 23 | 0% |
+| 77 | AIUNITES | /notation-studio.html | 7.4 ++ | 0 | 11 | 0% |
+| 78 | AIUNITES | /press.html | 4.5 ++ | 0 | 2 | 0% |
+| 79 | FurnishThings | /home.html | 12.9 + | 1 | 8 | 12.5% |
+| 80 | Gameatica | /games/simon.html | 27.3 | 35 | 281 | 12.5% |
+| 81 | Gameatica | / | 9.3 ++ | 7 | 119 | 5.9% |
+| 82 | ERPize | /audit-series.html | 22.9 | 0 | 11 | 0% |
+| 83 | ERPize | /compare.html | 41.9 | 0 | 810 | 0% |
+| 84 | FurnishThings | / | 10.6 + | 1 | 77 | 1.3% |
+| 85 | Gameatica | /games/essay.html | 9.1 ++ | 5 | 28 | 17.9% |
+| 86 | Gameatica | /games/mathspeed.html | 39.5 | 1 | 73 | 1.4% |
+| 87 | Gameatica | /games/2048.html | 24.6 | 0 | 56 | 0% |
+| 88 | Gameatica | /games/figurative.html | 28.2 | 0 | 4 | 0% |
+| 89 | Gameatica | /games/affixes.html | 11.6 + | 4 | 40 | 10.0% |
+| 90 | Gameatica | /compare.html | 20.6 | 1 | 57 | 1.8% |
+| 91 | Gameatica | /games/etymology.html | 10.9 + | 1 | 31 | 3.2% |
+| 92 | Cloudsion | / | 1 +++ | 0 | 1 | 0% |
+| 93 | Cloudsion | / | 6.5 ++ | 0 | 34 | 0% |
+| 94 | Cloudsion | /turnkey-ai-web-publishing.html | 5.1 ++ | 0 | 9 | 0% |
+| 95 | BizStry | / | 8.4 ++ | 0 | 9 | 0% |
+| 96 | BodSpas | / | 11.2 + | 0 | 11 | 0% |
+| 97 | BodSpas | /bodwave.html | 5.7 ++ | 0 | 3 | 0% |
+| 98 | COSMOS the OPERA | / | 8.6 ++ | 0 | 54 | 0% |
+| 99 | ERPise | / | 1 +++ | 0 | 1 | 0% |
+| 100 | ERPize | /write-for-us.html | 27 | 2 | 38 | 5.3% |
+| 101 | ERPize | / | 31.1 | 0 | 60 | 0% |
+| 102 | COSMOS the OPERA | /composer.html | 22.8 | 0 | 5 | 0% |
+| 103 | COSMOS the OPERA | /composition.html | 8 ++ | 0 | 15 | 0% |
+| 104 | ERPise | / | 40 | 1 | 153 | 0.7% |

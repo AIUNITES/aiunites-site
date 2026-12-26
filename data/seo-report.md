@@ -1,20 +1,20 @@
 ﻿# AIUNITES SEO Audit
-Generated: December 19, 2026
+Generated: December 26, 2026
 
 | Site | Score | Pages | Indexed | Issues | Top Problem |
 |------|-------|-------|---------|--------|-------------|
-| Gameatica | 204 | 52 | 18 | 102 | THIN_CONTENT |
-| InThisWorld | 202 | 42 | 7 | 116 | NO_SCHEMA |
+| Gameatica | 204 | 52 | 20 | 102 | THIN_CONTENT |
+| InThisWorld | 202 | 42 | 8 | 116 | NO_SCHEMA |
 | AIUNITES | 104 | 30 | 10 | 61 |  |
-| Redomy | 64 | 15 | 8 | 32 | NO_H1 |
+| Redomy | 64 | 15 | 7 | 32 | NO_H1 |
 | COSMOS the OPERA | 23 | 33 | 3 | 16 |  |
 | AIByJob | 20 | 10 | 4 | 10 | THIN_CONTENT |
 | VoiceStry | 16 | 16 | 16 | 15 | LONG_DESC |
 | BodSpas | 14 | 7 | 2 | 8 | LONG_DESC |
 | VideoBate | 11 | 7 | 5 | 4 | LOW_CONTENT |
-| AI YHWH | 5 | 3 | 2 | 5 | LONG_DESC |
-| UptownIT | 4 | 2 | 2 | 2 | LONG_DESC |
-| Cloudsion | 4 | 3 | 2 | 2 |  |
+| AI YHWH | 5 | 3 | 7 | 5 | LONG_DESC |
+| UptownIT | 4 | 2 | 5 | 2 | LONG_DESC |
+| Cloudsion | 4 | 3 | 3 | 2 |  |
 | ERPise | 4 | 3 | 2 | 4 |  |
 | ERPize | 3 | 6 | 4 | 3 |  |
 | AIZines | 2 | 3 | 3 | 2 | LONG_DESC |
