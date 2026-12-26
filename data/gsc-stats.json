@@ -1,7 +1,7 @@
 ﻿{
-    "updated":  "2026-12-24T02:34:06",
-    "updatedFmt":  "Dec 24, 2026 2:34AM",
-    "dateRange":  "2026-11-26 to 2026-12-24",
+    "updated":  "2026-12-25T02:33:53",
+    "updatedFmt":  "Dec 25, 2026 2:33AM",
+    "dateRange":  "2026-11-27 to 2026-12-25",
     "sites":  {
                   "uptownit.com":  {
                                        "name":  "UptownIT",
@@ -13,19 +13,19 @@
                                        "ctr":  0,
                                        "avgPosition":  33.6,
                                        "topQuery":  "business it solutions uptown",
-                                       "lastFetched":  "Dec 24, 2026 2:34AM"
+                                       "lastFetched":  "Dec 25, 2026 2:33AM"
                                    },
                   "voicestry.com":  {
                                         "name":  "VoiceStry",
                                         "gsc":  "https://voicestry.com/",
                                         "indexed":  16,
                                         "indexMsg":  "ok",
-                                        "clicks":  26,
-                                        "impressions":  461,
-                                        "ctr":  50.7,
-                                        "avgPosition":  6.3,
+                                        "clicks":  27,
+                                        "impressions":  483,
+                                        "ctr":  51.1,
+                                        "avgPosition":  6.2,
                                         "topQuery":  "pitch trainer",
-                                        "lastFetched":  "Dec 24, 2026 2:34AM"
+                                        "lastFetched":  "Dec 25, 2026 2:33AM"
                                     },
                   "gameatica.com":  {
                                         "name":  "Gameatica",
@@ -33,11 +33,11 @@
                                         "indexed":  18,
                                         "indexMsg":  "ok",
                                         "clicks":  2,
-                                        "impressions":  64,
-                                        "ctr":  1.7,
-                                        "avgPosition":  29.8,
+                                        "impressions":  66,
+                                        "ctr":  1.6,
+                                        "avgPosition":  30.6,
                                         "topQuery":  "best browser games",
-                                        "lastFetched":  "Dec 24, 2026 2:33AM"
+                                        "lastFetched":  "Dec 25, 2026 2:33AM"
                                     },
                   "videobate.com":  {
                                         "name":  "VideoBate",
@@ -45,11 +45,11 @@
                                         "indexed":  5,
                                         "indexMsg":  "ok",
                                         "clicks":  3,
-                                        "impressions":  32,
+                                        "impressions":  33,
                                         "ctr":  2.1,
-                                        "avgPosition":  46.3,
+                                        "avgPosition":  45.9,
                                         "topQuery":  "videobate",
-                                        "lastFetched":  "Dec 24, 2026 2:34AM"
+                                        "lastFetched":  "Dec 25, 2026 2:33AM"
                                     },
                   "aizines.com":  {
                                       "name":  "AIZines",
@@ -57,23 +57,23 @@
                                       "indexed":  3,
                                       "indexMsg":  "ok",
                                       "clicks":  29,
-                                      "impressions":  162,
+                                      "impressions":  166,
                                       "ctr":  3.7,
-                                      "avgPosition":  24,
+                                      "avgPosition":  27.2,
                                       "topQuery":  "aizine",
-                                      "lastFetched":  "Dec 24, 2026 2:33AM"
+                                      "lastFetched":  "Dec 25, 2026 2:33AM"
                                   },
                   "inthisworld.com":  {
                                           "name":  "InThisWorld",
                                           "gsc":  "sc-domain:inthisworld.com",
                                           "indexed":  8,
                                           "indexMsg":  "ok",
-                                          "clicks":  107,
-                                          "impressions":  614,
-                                          "ctr":  37,
-                                          "avgPosition":  5.4,
+                                          "clicks":  113,
+                                          "impressions":  652,
+                                          "ctr":  24.8,
+                                          "avgPosition":  7,
                                           "topQuery":  "in this world game",
-                                          "lastFetched":  "Dec 24, 2026 2:34AM"
+                                          "lastFetched":  "Dec 25, 2026 2:33AM"
                                       },
                   "cloudsion.com":  {
                                         "name":  "Cloudsion",
@@ -81,23 +81,23 @@
                                         "indexed":  3,
                                         "indexMsg":  "ok",
                                         "clicks":  0,
-                                        "impressions":  11,
+                                        "impressions":  12,
                                         "ctr":  0,
-                                        "avgPosition":  6.7,
+                                        "avgPosition":  6.6,
                                         "topQuery":  "cloudion",
-                                        "lastFetched":  "Dec 24, 2026 2:33AM"
+                                        "lastFetched":  "Dec 25, 2026 2:33AM"
                                     },
                   "aibyjob.com":  {
                                       "name":  "AIByJob",
                                       "gsc":  "sc-domain:aibyjob.com",
-                                      "indexed":  3,
+                                      "indexed":  4,
                                       "indexMsg":  "ok",
                                       "clicks":  0,
-                                      "impressions":  40,
+                                      "impressions":  37,
                                       "ctr":  0,
                                       "avgPosition":  43,
                                       "topQuery":  "ai agent brief template",
-                                      "lastFetched":  "Dec 24, 2026 2:33AM"
+                                      "lastFetched":  "Dec 25, 2026 2:33AM"
                                   },
                   "bodspas.com":  {
                                       "name":  "BodSpas",
@@ -105,11 +105,11 @@
                                       "indexed":  2,
                                       "indexMsg":  "ok",
                                       "clicks":  0,
-                                      "impressions":  1,
+                                      "impressions":  2,
                                       "ctr":  0,
-                                      "avgPosition":  73,
+                                      "avgPosition":  40.5,
                                       "topQuery":  "bodyspace",
-                                      "lastFetched":  "Dec 24, 2026 2:33AM"
+                                      "lastFetched":  "Dec 25, 2026 2:33AM"
                                   },
                   "erpise.com":  {
                                      "name":  "ERPise",
@@ -117,23 +117,23 @@
                                      "indexed":  2,
                                      "indexMsg":  "ok",
                                      "clicks":  0,
-                                     "impressions":  29,
+                                     "impressions":  34,
                                      "ctr":  0,
-                                     "avgPosition":  33.6,
+                                     "avgPosition":  33.8,
                                      "topQuery":  "continuing ed erp solutions",
-                                     "lastFetched":  "Dec 24, 2026 2:33AM"
+                                     "lastFetched":  "Dec 25, 2026 2:33AM"
                                  },
                   "aiyhwh.com":  {
                                      "name":  "AI YHWH",
                                      "gsc":  "sc-domain:aiyhwh.com",
-                                     "indexed":  2,
+                                     "indexed":  7,
                                      "indexMsg":  "ok",
                                      "clicks":  0,
                                      "impressions":  2,
                                      "ctr":  0,
                                      "avgPosition":  7,
                                      "topQuery":  "aiyh",
-                                     "lastFetched":  "Dec 24, 2026 2:33AM"
+                                     "lastFetched":  "Dec 25, 2026 2:33AM"
                                  },
                   "bizstry.com":  {
                                       "name":  "BizStry",
@@ -145,7 +145,7 @@
                                       "ctr":  0,
                                       "avgPosition":  24.5,
                                       "topQuery":  "bizstory",
-                                      "lastFetched":  "Dec 24, 2026 2:33AM"
+                                      "lastFetched":  "Dec 25, 2026 2:33AM"
                                   },
                   "furnishthings.com":  {
                                             "name":  "FurnishThings",
@@ -153,11 +153,11 @@
                                             "indexed":  2,
                                             "indexMsg":  "ok",
                                             "clicks":  0,
-                                            "impressions":  28,
+                                            "impressions":  31,
                                             "ctr":  0,
-                                            "avgPosition":  24.1,
+                                            "avgPosition":  24.2,
                                             "topQuery":  "developer furniture packages",
-                                            "lastFetched":  "Dec 24, 2026 2:33AM"
+                                            "lastFetched":  "Dec 25, 2026 2:33AM"
                                         },
                   "cosmostheopera.com":  {
                                              "name":  "COSMOS the OPERA",
@@ -167,9 +167,9 @@
                                              "clicks":  0,
                                              "impressions":  16,
                                              "ctr":  0,
-                                             "avgPosition":  8.4,
+                                             "avgPosition":  8.6,
                                              "topQuery":  "bare composer online",
-                                             "lastFetched":  "Dec 24, 2026 2:33AM"
+                                             "lastFetched":  "Dec 25, 2026 2:33AM"
                                          },
                   "aitsql.com":  {
                                      "name":  "AITSQL",
@@ -177,11 +177,11 @@
                                      "indexed":  2,
                                      "indexMsg":  "ok",
                                      "clicks":  0,
-                                     "impressions":  21,
+                                     "impressions":  17,
                                      "ctr":  0,
-                                     "avgPosition":  60.1,
+                                     "avgPosition":  63.5,
                                      "topQuery":  "ai sql server optimisation",
-                                     "lastFetched":  "Dec 24, 2026 2:33AM"
+                                     "lastFetched":  "Dec 25, 2026 2:33AM"
                                  },
                   "redomy.com":  {
                                      "name":  "Redomy",
@@ -189,11 +189,11 @@
                                      "indexed":  8,
                                      "indexMsg":  "ok",
                                      "clicks":  0,
-                                     "impressions":  29,
+                                     "impressions":  30,
                                      "ctr":  0,
-                                     "avgPosition":  19,
+                                     "avgPosition":  23.9,
                                      "topQuery":  "ai redo",
-                                     "lastFetched":  "Dec 24, 2026 2:34AM"
+                                     "lastFetched":  "Dec 25, 2026 2:33AM"
                                  },
                   "aiunites.com":  {
                                        "name":  "AIUNITES",
@@ -205,7 +205,7 @@
                                        "ctr":  16.7,
                                        "avgPosition":  27.8,
                                        "topQuery":  "webnya mana",
-                                       "lastFetched":  "Dec 24, 2026 2:33AM"
+                                       "lastFetched":  "Dec 25, 2026 2:33AM"
                                    },
                   "erpize.com":  {
                                      "name":  "ERPize",
@@ -213,11 +213,11 @@
                                      "indexed":  4,
                                      "indexMsg":  "ok",
                                      "clicks":  0,
-                                     "impressions":  41,
+                                     "impressions":  43,
                                      "ctr":  0,
-                                     "avgPosition":  21.8,
+                                     "avgPosition":  22.1,
                                      "topQuery":  "alternatieven voor oracle peoplesoft voor universiteit — moderne cloud-erp",
-                                     "lastFetched":  "Dec 24, 2026 2:33AM"
+                                     "lastFetched":  "Dec 25, 2026 2:33AM"
                                  }
               }
 }
